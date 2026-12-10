@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lingomap: Polish-speaking services in New Jersey</title>
+<meta name="description" content="Recommended Polish services, kids activities and events near you.">
+<link rel="canonical" href="https://lingomap.net/en/">
+<link rel="alternate" hreflang="pl" href="https://lingomap.net/">
+<link rel="alternate" hreflang="en" href="https://lingomap.net/en/">
+<link rel="alternate" hreflang="x-default" href="https://lingomap.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lingomap">
+<meta property="og:title" content="Lingomap: Polish-speaking services in New Jersey">
+<meta property="og:description" content="Recommended Polish services, kids activities and events near you.">
+<meta property="og:url" content="https://lingomap.net/en/">
+<meta property="og:image" content="https://lingomap.net/assets/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4ebdf">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/leaflet.css?v=1796943253"><link rel="stylesheet" href="/assets/maplibre-gl.css?v=1796943253">
+<link rel="stylesheet" href="/assets/site.css?v=1796943253">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Lingomap", "url": "https://lingomap.net/en/", "inLanguage": "en", "description": "Recommended Polish services, kids activities and events near you."}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/en/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Lingomap</span></a>
+  <nav class="nav" aria-label="Menu">
+    <a href="/en/">Map</a><a href="/en/#miasta">Towns</a><a href="/en/board/">Board</a><a href="/en/for-business/">For businesses</a><a class="addbiz" href="https://docs.google.com/forms/d/e/1FAIpQLSd1GU1pfnUwP9_TG4X5CRQFxcqirA94A5tpXsqgaCgxAIUvMw/viewform" target="_blank" rel="noopener">Add business</a>
+    <a class="lang" href="/" hreflang="pl" lang="pl">Polski</a>
+  </nav>
+</header>
+<main class="home">
+  <section class="hero"><h1>Get it done in Polish</h1><p>Recommended Polish services, kids activities and events near you.</p><p class="contactline">Most places list a phone and website, so you can reach them in one click.</p><p class="addline">Missing your service? Click <a href="https://docs.google.com/forms/d/e/1FAIpQLSd1GU1pfnUwP9_TG4X5CRQFxcqirA94A5tpXsqgaCgxAIUvMw/viewform" target="_blank" rel="noopener">“Add business”</a> and get on the map. You don’t need a big business, just a service you offer in Polish.</p></section>
+  <section class="board"><div class="boardhead"><div><h2>Board</h2><p>Latest posts from local Polish services and businesses</p></div><div class="bh-acts"><a href="https://docs.google.com/forms/d/e/1FAIpQLScvd7rxNu66Ek9ImYGzEJTOPUyqQsb7ZVn7pRpbvRfjtfTB0Q/viewform" target="_blank" rel="noopener">Add your post for free →</a><a href="/en/board/">All posts</a></div></div>
+  <div class="carousel" data-carousel><button class="cbtn prev" type="button" aria-label="‹">‹</button><div class="track" data-live="slide" data-csv="https://docs.google.com/spreadsheets/d/e/2PACX-1vQrYdSgj3c32EQAB5zWNey-KiQNqbVs6PcKdx4PJs6W7tXj3F2__MVM9F3FgYsBtHSE-T7h_ZMOR734/pub?gid=1484498705&single=true&output=csv" data-l="en"><article class="slide invite"><div class="pbody"><h3>Your post could be here</h3><p>Have a deal, open slots or new classes? Add a short post with a photo or a video link. Free.</p><div class="acts"><a class="btn gold" href="https://docs.google.com/forms/d/e/1FAIpQLScvd7rxNu66Ek9ImYGzEJTOPUyqQsb7ZVn7pRpbvRfjtfTB0Q/viewform" target="_blank" rel="noopener">Add your post for free →</a></div></div></article><article class="slide invite alt"><div class="pbody"><h3>Offer something from home?</h3><p>Cakes, sewing, makeup, nails, tutoring, Santa visits. Show your neighbors on Lingomap.</p><div class="acts"><a class="btn gold" href="https://docs.google.com/forms/d/e/1FAIpQLSd1GU1pfnUwP9_TG4X5CRQFxcqirA94A5tpXsqgaCgxAIUvMw/viewform" target="_blank" rel="noopener">Add yourself for free →</a></div></div></article></div><button class="cbtn next" type="button" aria-label="›">›</button></div></section>
+  <section class="feat"><a class="ftile" href="/en/category/kids-activities/" style="--c:#e8cf7f"><h3>Kids activities</h3><p>Saturday schools, dance, scouts, sports and family activities.</p><span>10 places</span></a><a class="ftile" href="/en/category/home-based-services/" style="--c:#f0a7a0"><h3>Home-based services</h3><p>Cakes, sewing, makeup, nails, tutoring and Santa visits, made at home by neighbors.</p><span>Be the first to join →</span></a></section>
+  <section class="explore">
+    <div class="mapbox"><div id="map" role="region" aria-label="Map"></div><p class="note">Some pins are approximate; use the Google Maps link on each listing for directions.</p></div>
+    <div class="side">
+      <input class="search" id="q" type="search" placeholder="Search: name, specialty, street…" aria-label="Search: name, specialty, street…">
+      <div class="chips" id="chips"></div>
+      <div class="row"><select id="town" aria-label="All towns"></select>
+        <label class="chk"><input type="checkbox" id="only"> Confirmed Polish only</label><span class="count" id="count"></span></div>
+      <div class="list" id="list"><article class="card" data-id="dr-krystyna-szewczyk-szczech">
+  <h3><a href="/en/place/dr-krystyna-szewczyk-szczech/">Dr Krystyna Szewczyk-Szczech</a></h3>
+  <div class="meta">Internal medicine · 1033 Clifton Ave, Ste 210, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Ste+210,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734734400">(973) 473-4400</a></div>
+</article><article class="card" data-id="dr-michal-dusza">
+  <h3><a href="/en/place/dr-michal-dusza/">Dr Michał Dusza</a></h3>
+  <div class="meta">Family medicine · 1033 Clifton Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734734400">(973) 473-4400</a></div>
+</article><article class="card" data-id="urszula-poweska">
+  <h3><a href="/en/place/urszula-poweska/">Urszula Poweska</a></h3>
+  <div class="meta">Clifton Wallington Medical Group · 1033 Clifton Ave, Ste 210, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Ste+210,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734734400">(973) 473-4400</a></div>
+</article><article class="card" data-id="dr-ewa-czyzewski">
+  <h3><a href="/en/place/dr-ewa-czyzewski/">Dr Ewa Czyzewski</a></h3>
+  <div class="meta">Internal medicine · 1033 Clifton Ave, Ste 108, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Ste+108,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="dr-piotr-huskowski">
+  <h3><a href="/en/place/dr-piotr-huskowski/">Dr Piotr Huskowski</a></h3>
+  <div class="meta">Gastroenterology · 1005 Clifton Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1005+Clifton+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737787882">(973) 778-7882</a></div>
+</article><article class="card" data-id="dr-violetta-zaleska">
+  <h3><a href="/en/place/dr-violetta-zaleska/">Dr Violetta Zaleska</a></h3>
+  <div class="meta">Allergy · 970 Clifton Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=970+Clifton+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734742505">(973) 474-2505</a></div>
+</article><article class="card" data-id="dr-kinga-budnicka">
+  <h3><a href="/en/place/dr-kinga-budnicka/">Dr Kinga Budnicka</a></h3>
+  <div class="meta">Internal medicine · 600 Midland Ave, Ste 3, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=600+Midland+Ave,+Ste+3,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9733654477">(973) 365-4477</a></div>
+</article><article class="card" data-id="dr-tadeusz-pyz">
+  <h3><a href="/en/place/dr-tadeusz-pyz/">Dr Tadeusz Pyz</a></h3>
+  <div class="meta">Family medicine · 379 Main Ave, Ste 3, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=379+Main+Ave,+Ste+3,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737792277">(973) 779-2277</a></div>
+</article><article class="card" data-id="dr-chester-klimek-dpm">
+  <h3><a href="/en/place/dr-chester-klimek-dpm/">Dr Chester Klimek, DPM</a></h3>
+  <div class="meta">Podiatry · 379 Main Ave, Ste 3, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=379+Main+Ave,+Ste+3,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:2016556617">(201) 655-6617</a></div>
+</article><article class="card" data-id="dr-alicja-uczkowska">
+  <h3><a href="/en/place/dr-alicja-uczkowska/">Dr Alicja Uczkowska</a></h3>
+  <div class="meta">Pediatrics · 54 Plauderville Ave, Ste 3, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=54+Plauderville+Ave,+Ste+3,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737720262">(973) 772-0262</a></div>
+</article><article class="card" data-id="dr-christopha-rozdeba">
+  <h3><a href="/en/place/dr-christopha-rozdeba/">Dr Christopha Rozdeba</a></h3>
+  <div class="meta">Pediatrics · 42 Locust Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=42+Locust+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737770090">(973) 777-0090</a></div>
+</article><article class="card" data-id="dr-stanislaw-sliwowski">
+  <h3><a href="/en/place/dr-stanislaw-sliwowski/">Dr Stanisław Śliwowski</a></h3>
+  <div class="meta">Pediatrics · 42 Locust Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=42+Locust+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734734033">(973) 473-4033</a></div>
+</article><article class="card" data-id="dr-mariola-perkowska-dds">
+  <h3><a href="/en/place/dr-mariola-perkowska-dds/">Dr Mariola Perkowska, DDS</a></h3>
+  <div class="meta">Dentist, incl. children · 287 Parker Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#8fb3d9">Dentists</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=287+Parker+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9733406886">(973) 340-6886</a></div>
+</article><article class="card" data-id="dr-ewa-ciecierega-dmd">
+  <h3><a href="/en/place/dr-ewa-ciecierega-dmd/">Dr Ewa Ciecierega, DMD</a></h3>
+  <div class="meta">Dentist · 935 Allwood Rd, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#8fb3d9">Dentists</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=935+Allwood+Rd,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9739285005">(973) 928-5005</a></div>
+</article><article class="card" data-id="prosynergy-physical-therapy">
+  <h3><a href="/en/place/prosynergy-physical-therapy/">ProSynergy Physical Therapy</a></h3>
+  <div class="meta">Physical therapy, rehab · 1033 Clifton Ave, Ste 207, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#9cc8a8">Physical therapy</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Ste+207,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734342161">(973) 434-2161</a></div>
+</article><article class="card" data-id="theraphysical">
+  <h3><a href="/en/place/theraphysical/">TheraPhysical</a></h3>
+  <div class="meta">Physical therapy · 259 Paterson Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#9cc8a8">Physical therapy</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=259+Paterson+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9733151106">(973) 315-1106</a></div>
+</article><article class="card" data-id="piast-meats-provisions-zamek">
+  <h3><a href="/en/place/piast-meats-provisions-zamek/">Piast Meats &amp; Provisions „Zamek”</a></h3>
+  <div class="meta">Polish deli and catering, on-site parties · 1 Passaic St, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#d9a77a">Catering</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1+Passaic+St,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9736141315">(973) 614-1315</a></div>
+</article><article class="card" data-id="piast-polish-deli">
+  <h3><a href="/en/place/piast-polish-deli/">Piast Polish Deli</a></h3>
+  <div class="meta">Polish deli &amp; grocery · 800 River Dr, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#efb98a">Stores &amp; delis</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=800+River+Dr,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9733404722">(973) 340-4722</a></div>
+</article><article class="card" data-id="bratek-deli">
+  <h3><a href="/en/place/bratek-deli/">Bratek Deli</a></h3>
+  <div class="meta">Polish &amp; Slavic food · 75 River Dr, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#efb98a">Stores &amp; delis</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=75+River+Dr,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737325134">(973) 732-5134</a></div>
+</article><article class="card" data-id="krakus-foods">
+  <h3><a href="/en/place/krakus-foods/">Krakus Foods</a></h3>
+  <div class="meta">Polish deli, bakery · 125 River Dr, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#efb98a">Stores &amp; delis</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=125+River+Dr,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737778200">(973) 777-8200</a></div>
+</article><article class="card" data-id="adam-s-food-market">
+  <h3><a href="/en/place/adam-s-food-market/">Adam&#x27;s Food Market</a></h3>
+  <div class="meta">Polish butcher &amp; deli · 168 Maple Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#efb98a">Stores &amp; delis</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=168+Maple+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="polish-slavic-fcu-wallington">
+  <h3><a href="/en/place/polish-slavic-fcu-wallington/">Polish &amp; Slavic FCU (Wallington)</a></h3>
+  <div class="meta">Polish credit union · 375 Paterson Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#c9a24a">Banks &amp; credit unions</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=375+Paterson+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:2015311430">(201) 531-1430</a></div>
+</article><article class="card" data-id="polska-szkola-im-sw-stanislawa-kostki">
+  <h3><a href="/en/place/polska-szkola-im-sw-stanislawa-kostki/">Polska Szkoła im. św. Stanisława Kostki</a></h3>
+  <div class="meta">Polish school: language, history · 127 Paterson Ave (parafia Most Sacred Heart), Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=127+Paterson+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737787405">(973) 778-7405</a></div>
+</article><article class="card" data-id="zwiazek-podhalan-polish-highlanders-alliance-of-nj">
+  <h3><a href="/en/place/zwiazek-podhalan-polish-highlanders-alliance-of-nj/">Związek Podhalan – Polish Highlanders Alliance of NJ</a></h3>
+  <div class="meta">Kids folk group „Podhalanie” · 1476 Van Houten Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1476+Van+Houten+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="wallington-cub-scout-pack-67">
+  <h3><a href="/en/place/wallington-cub-scout-pack-67/">Wallington Cub Scout Pack 67</a></h3>
+  <div class="meta">Cub Scouts, grades 1–5 · Wallington Civic Center, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Wallington+Civic+Center,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="dr-dariusz-nowak">
+  <h3><a href="/en/place/dr-dariusz-nowak/">Dr Dariusz Nowak</a></h3>
+  <div class="meta">Endocrinology, internal medicine · 515 N Wood Ave, Ste 302, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=515+N+Wood+Ave,+Ste+302,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9089253300">(908) 925-3300</a></div>
+</article><article class="card" data-id="dr-ewa-czyzewski-linden">
+  <h3><a href="/en/place/dr-ewa-czyzewski-linden/">Dr Ewa Czyzewski</a></h3>
+  <div class="meta">Internal medicine · 515 N Wood Ave, Ste 302, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=515+N+Wood+Ave,+Ste+302,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9089253300">(908) 925-3300</a></div>
+</article><article class="card" data-id="dr-zygmunt-wawrzyniak">
+  <h3><a href="/en/place/dr-zygmunt-wawrzyniak/">Dr Zygmunt Wawrzyniak</a></h3>
+  <div class="meta">Physician · 911 N Wood Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=911+N+Wood+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9089257425">(908) 925-7425</a></div>
+</article><article class="card" data-id="dr-jacek-grzybowski">
+  <h3><a href="/en/place/dr-jacek-grzybowski/">Dr Jacek Grzybowski</a></h3>
+  <div class="meta">Pediatrics · 812 N Wood Ave, Ste 201, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=812+N+Wood+Ave,+Ste+201,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9085879611">(908) 587-9611</a></div>
+</article><article class="card" data-id="borowski-borowski-mds">
+  <h3><a href="/en/place/borowski-borowski-mds/">Borowski &amp; Borowski MDs</a></h3>
+  <div class="meta">Internal medicine · 812 N Wood Ave, Ste 101, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=812+N+Wood+Ave,+Ste+101,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9084863366">(908) 486-3366</a></div>
+</article><article class="card" data-id="hmh-pulmonology-internal-medicine">
+  <h3><a href="/en/place/hmh-pulmonology-internal-medicine/">HMH Pulmonology &amp; Internal Medicine</a></h3>
+  <div class="meta">Pulmonology, internal medicine · 812 N Wood Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#e08a96">Doctors</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=812+N+Wood+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="prosynergy-physical-therapy-cranford">
+  <h3><a href="/en/place/prosynergy-physical-therapy-cranford/">ProSynergy Physical Therapy</a></h3>
+  <div class="meta">Physical therapy, rehab · 45 South Ave W, Ste 101, Cranford</div>
+  <div class="tags"><span class="tag" style="--c:#9cc8a8">Physical therapy</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=45+South+Ave+W,+Ste+101,+Cranford,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9087097300">(908) 709-7300</a></div>
+</article><article class="card" data-id="pulaski-meat-products">
+  <h3><a href="/en/place/pulaski-meat-products/">Pulaski Meat Products</a></h3>
+  <div class="meta">Polish meats &amp; deli · 123 N Wood Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#efb98a">Stores &amp; delis</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=123+N+Wood+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9089255380">(908) 925-5380</a></div>
+</article><article class="card" data-id="syrena-polish-deli">
+  <h3><a href="/en/place/syrena-polish-deli/">Syrena Polish Deli</a></h3>
+  <div class="meta">Polish deli, bakery, hot food · 1117 W St Georges Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#efb98a">Stores &amp; delis</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=1117+W+St+Georges+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9084860677">(908) 486-0677</a></div>
+</article><article class="card" data-id="polonez-deli">
+  <h3><a href="/en/place/polonez-deli/">Polonez Deli</a></h3>
+  <div class="meta">Polish deli · 225 W St Georges Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#efb98a">Stores &amp; delis</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=225+W+St+Georges+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="zabka-polska">
+  <h3><a href="/en/place/zabka-polska/">Żabka Polska</a></h3>
+  <div class="meta">Polish store · 333 W St Georges Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#efb98a">Stores &amp; delis</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=333+W+St+Georges+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="polska-szkola-im-karola-wojtyly">
+  <h3><a href="/en/place/polska-szkola-im-karola-wojtyly/">Polska Szkoła im. Karola Wojtyły</a></h3>
+  <div class="meta">Polish school · Linden (adres do potwierdzenia), Linden</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Linden,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="polska-szkola-doksztalcajaca-im-kazimierza-pulaskiego">
+  <h3><a href="/en/place/polska-szkola-doksztalcajaca-im-kazimierza-pulaskiego/">Polska Szkoła Dokształcająca im. Kazimierza Pułaskiego</a></h3>
+  <div class="meta">Polish Saturday school · Garfield (adres do potwierdzenia), Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Garfield,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="polska-szkola-jagiellonow">
+  <h3><a href="/en/place/polska-szkola-jagiellonow/">Polska Szkoła Jagiellonów</a></h3>
+  <div class="meta">Polish Saturday school · Passaic (adres do potwierdzenia), Passaic</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Passaic,+Passaic,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="polska-szkola-sw-michala">
+  <h3><a href="/en/place/polska-szkola-sw-michala/">Polska Szkoła św. Michała</a></h3>
+  <div class="meta">Polish Saturday school · Lyndhurst (przy parafii św. Michała, adres do potwierdzenia), Lyndhurst</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Lyndhurst,+Lyndhurst,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="szkola-im-mikolaja-kopernika">
+  <h3><a href="/en/place/szkola-im-mikolaja-kopernika/">Szkoła im. Mikołaja Kopernika</a></h3>
+  <div class="meta">Polish Saturday school · Mahwah (adres do potwierdzenia), Mahwah</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Mahwah,+Mahwah,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="psd-im-sw-kazimierza-krolewicza">
+  <h3><a href="/en/place/psd-im-sw-kazimierza-krolewicza/">PSD im. św. Kazimierza Królewicza</a></h3>
+  <div class="meta">Polish Saturday school, grades K–8 · Newark (adres do potwierdzenia), Newark</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Newark,+Newark,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9733427289">(973) 342-7289</a></div>
+</article><article class="card" data-id="polska-szkola-im-wladyslawa-reymonta">
+  <h3><a href="/en/place/polska-szkola-im-wladyslawa-reymonta/">Polska Szkoła im. Władysława Reymonta</a></h3>
+  <div class="meta">Polish Saturday school · Bayonne (adres do potwierdzenia), Bayonne</div>
+  <div class="tags"><span class="tag" style="--c:#e8cf7f">Kids activities</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Bayonne,+Bayonne,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="polish-festival-linden">
+  <h3><a href="/en/place/polish-festival-linden/">Polish Festival – Linden</a></h3>
+  <div class="meta">Family festival, kids activities (September) · 301 N Wood Ave (przed ratuszem), Linden</div>
+  <div class="tags"><span class="tag" style="--c:#e6a1b8">Festivals &amp; events</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=301+N+Wood+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="35-final-wosp-garfield">
+  <h3><a href="/en/place/35-final-wosp-garfield/">35. Finał WOŚP – Garfield</a></h3>
+  <div class="meta">Family charity event: 35th WOŚP finale, Jan 31, 2027 in Poland; NJ events usually the same weekend · Garfield (miejsce do potwierdzenia), Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#e6a1b8">Festivals &amp; events</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Garfield,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="teofil-glebocki-polish-lawyer-s-office">
+  <h3><a href="/en/place/teofil-glebocki-polish-lawyer-s-office/">Teofil Głębocki, Polish Lawyer&#x27;s Office</a></h3>
+  <div class="meta">Attorney, Polish &amp; US matters · 19 Rodgers Pl, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#9a8fc4">Lawyers</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=19+Rodgers+Pl,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9739772271">(973) 977-2271</a></div>
+</article><article class="card" data-id="welt-kuzemczak-llc">
+  <h3><a href="/en/place/welt-kuzemczak-llc/">Welt &amp; Kuzemczak, LLC</a></h3>
+  <div class="meta">Law firm, real estate · 990 Clifton Ave, 2 piętro, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#9a8fc4">Lawyers</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=990+Clifton+Ave,+2+piętro,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737739800">(973) 773-9800</a></div>
+</article><article class="card" data-id="kiczek-rachinsky-llc">
+  <h3><a href="/en/place/kiczek-rachinsky-llc/">Kiczek &amp; Rachinsky, LLC</a></h3>
+  <div class="meta">Law firm, estates, real estate · 29 W 8th St, Bayonne</div>
+  <div class="tags"><span class="tag" style="--c:#9a8fc4">Lawyers</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=29+W+8th+St,+Bayonne,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:2014378787">(201) 437-8787</a></div>
+</article><article class="card" data-id="g-michael-brucki-esq">
+  <h3><a href="/en/place/g-michael-brucki-esq/">G. Michael Brucki, Esq.</a></h3>
+  <div class="meta">Attorney, criminal cases · 911 N Wood Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#9a8fc4">Lawyers</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=911+N+Wood+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:8666278254">(866) 627-8254</a></div>
+</article><article class="card" data-id="pol-tax-llc">
+  <h3><a href="/en/place/pol-tax-llc/">Pol Tax LLC</a></h3>
+  <div class="meta">Tax preparation, ITIN · 795 Clifton Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#7fb8b0">Accounting &amp; taxes</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=795+Clifton+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9735463333">(973) 546-3333</a></div>
+</article><article class="card" data-id="polskie-biuro">
+  <h3><a href="/en/place/polskie-biuro/">Polskie Biuro</a></h3>
+  <div class="meta">Taxes, paperwork · 130 Locust Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#7fb8b0">Accounting &amp; taxes</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=130+Locust+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737777711">(973) 777-7711</a></div>
+</article><article class="card" data-id="polamer-wallington">
+  <h3><a href="/en/place/polamer-wallington/">Polamer, Wallington</a></h3>
+  <div class="meta">Flights to Poland, parcels · 130 Main Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#86b6d8">Travel &amp; parcels to Poland</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=130+Main+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737796613">(973) 779-6613</a></div>
+</article><article class="card" data-id="wawel-travel">
+  <h3><a href="/en/place/wawel-travel/">Wawel Travel</a></h3>
+  <div class="meta">Travel, taxes, money transfers · 445 N Wood Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#86b6d8">Travel &amp; parcels to Poland</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=445+N+Wood+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:7326092163">(732) 609-2163</a></div>
+</article><article class="card" data-id="polish-slavic-fcu-garfield">
+  <h3><a href="/en/place/polish-slavic-fcu-garfield/">Polish &amp; Slavic FCU (Garfield)</a></h3>
+  <div class="meta">Polish credit union · 75 River Dr, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#c9a24a">Banks &amp; credit unions</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=75+River+Dr,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737774234">(973) 777-4234</a></div>
+</article><article class="card" data-id="polish-slavic-fcu-clifton">
+  <h3><a href="/en/place/polish-slavic-fcu-clifton/">Polish &amp; Slavic FCU (Clifton)</a></h3>
+  <div class="meta">Polish credit union · 990 Clifton Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#c9a24a">Banks &amp; credit unions</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=990+Clifton+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734724404">(973) 472-4404</a></div>
+</article><article class="card" data-id="polish-slavic-fcu-linden">
+  <h3><a href="/en/place/polish-slavic-fcu-linden/">Polish &amp; Slavic FCU (Linden)</a></h3>
+  <div class="meta">Polish credit union · 619 W Edgar Rd, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#c9a24a">Banks &amp; credit unions</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=619+W+Edgar+Rd,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9088626448">(908) 862-6448</a></div>
+</article><article class="card" data-id="tatra-haus">
+  <h3><a href="/en/place/tatra-haus/">Tatra Haus</a></h3>
+  <div class="meta">Polish Highlander restaurant · 115 Main Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e3a27c">Restaurants &amp; venues</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=115+Main+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:2013932400">(201) 393-2400</a></div>
+</article><article class="card" data-id="krakus-restaurant">
+  <h3><a href="/en/place/krakus-restaurant/">Krakus Restaurant</a></h3>
+  <div class="meta">Polish restaurant &amp; bar · 208 Main Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e3a27c">Restaurants &amp; venues</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=208+Main+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737791922">(973) 779-1922</a></div>
+</article><article class="card" data-id="wallington-exchange">
+  <h3><a href="/en/place/wallington-exchange/">Wallington Exchange</a></h3>
+  <div class="meta">Restaurant &amp; banquet hall · 365 Main Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e3a27c">Restaurants &amp; venues</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=365+Main+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734725457">(973) 472-5457</a></div>
+</article><article class="card" data-id="banas-bakery">
+  <h3><a href="/en/place/banas-bakery/">Banas Bakery</a></h3>
+  <div class="meta">Polish bakery · 84 Wallington Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e9b3a0">Bakeries &amp; home baking</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=84+Wallington+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737792165">(973) 779-2165</a></div>
+</article><article class="card" data-id="homemade-pirogi">
+  <h3><a href="/en/place/homemade-pirogi/">Homemade Pirogi</a></h3>
+  <div class="meta">Pierogi, 18 kinds · 295 Main Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#e3a27c">Restaurants &amp; venues</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=295+Main+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="polonia-bakery">
+  <h3><a href="/en/place/polonia-bakery/">Polonia Bakery</a></h3>
+  <div class="meta">Polish bakery, pączki · 204 Monroe St, Passaic</div>
+  <div class="tags"><span class="tag" style="--c:#e9b3a0">Bakeries &amp; home baking</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=204+Monroe+St,+Passaic,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="most-sacred-heart-of-jesus">
+  <h3><a href="/en/place/most-sacred-heart-of-jesus/">Most Sacred Heart of Jesus</a></h3>
+  <div class="meta">Daily Mass in Polish · 127 Paterson Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#d8b4a0">Parishes, Polish Mass</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=127+Paterson+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737787405">(973) 778-7405</a></div>
+</article><article class="card" data-id="st-joseph-sw-jozefa">
+  <h3><a href="/en/place/st-joseph-sw-jozefa/">St. Joseph (Św. Józefa)</a></h3>
+  <div class="meta">Polish Mass, parish since 1892 · 7 Parker Ave, Passaic</div>
+  <div class="tags"><span class="tag" style="--c:#d8b4a0">Parishes, Polish Mass</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=7+Parker+Ave,+Passaic,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9734732822">(973) 473-2822</a></div>
+</article><article class="card" data-id="st-stanislaus-kostka">
+  <h3><a href="/en/place/st-stanislaus-kostka/">St. Stanislaus Kostka</a></h3>
+  <div class="meta">Polish parish · 184 Ray St, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#d8b4a0">Parishes, Polish Mass</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=184+Ray+St,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737727922">(973) 772-7922</a></div>
+</article><article class="card" data-id="st-john-kanty">
+  <h3><a href="/en/place/st-john-kanty/">St. John Kanty</a></h3>
+  <div class="meta">Polish parish · 49 Speer Ave, Clifton</div>
+  <div class="tags"><span class="tag" style="--c:#d8b4a0">Parishes, Polish Mass</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=49+Speer+Ave,+Clifton,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737794102">(973) 779-4102</a></div>
+</article><article class="card" data-id="st-theresa-sw-teresy">
+  <h3><a href="/en/place/st-theresa-sw-teresy/">St. Theresa (Św. Teresy)</a></h3>
+  <div class="meta">Polish Mass, St. John Paul II Shrine · 131 E Edgar Rd, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#d8b4a0">Parishes, Polish Mass</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=131+E+Edgar+Rd,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9088621116">(908) 862-1116</a></div>
+</article><article class="card" data-id="krowicki-mccracken-funeral-home">
+  <h3><a href="/en/place/krowicki-mccracken-funeral-home/">Krowicki McCracken Funeral Home</a></h3>
+  <div class="meta">Funeral home, Polish-speaking staff · 2124 E St Georges Ave, Linden</div>
+  <div class="tags"><span class="tag" style="--c:#9aa3ad">Funeral homes</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=2124+E+St+Georges+Ave,+Linden,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9083529190">(908) 352-9190</a></div>
+</article><article class="card" data-id="kamienski-funeral-homes">
+  <h3><a href="/en/place/kamienski-funeral-homes/">Kamienski Funeral Homes</a></h3>
+  <div class="meta">Funeral home · 106 Locust Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#9aa3ad">Funeral homes</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=106+Locust+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737791967">(973) 779-1967</a></div>
+</article><article class="card" data-id="warner-wozniak-funeral-service">
+  <h3><a href="/en/place/warner-wozniak-funeral-service/">Warner-Wozniak Funeral Service</a></h3>
+  <div class="meta">Funeral home · 80 Midland Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#9aa3ad">Funeral homes</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=80+Midland+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737794664">(973) 779-4664</a></div>
+</article><article class="card" data-id="evolution-european-beauty-salon">
+  <h3><a href="/en/place/evolution-european-beauty-salon/">Evolution European Beauty Salon</a></h3>
+  <div class="meta">Hair &amp; beauty salon · 51 Passaic St, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#d4a5d6">Salons</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=51+Passaic+St,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737734360">(973) 773-4360</a></div>
+</article><article class="card" data-id="prestige-european-salon-spa">
+  <h3><a href="/en/place/prestige-european-salon-spa/">Prestige European Salon &amp; Spa</a></h3>
+  <div class="meta">Polish hair salon &amp; spa · 2343 St Georges Ave, Rahway</div>
+  <div class="tags"><span class="tag" style="--c:#d4a5d6">Salons</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=2343+St+Georges+Ave,+Rahway,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="salon-enessa">
+  <h3><a href="/en/place/salon-enessa/">Salon Enessa</a></h3>
+  <div class="meta">Hair &amp; nails · 160 Lanza Ave, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#d4a5d6">Salons</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=160+Lanza+Ave,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="la-salon">
+  <h3><a href="/en/place/la-salon/">La Salon</a></h3>
+  <div class="meta">Hair salon · 70 Outwater Ln #3, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#d4a5d6">Salons</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=70+Outwater+Ln+#3,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="monika-mazurkiewicz-european-nail-art-studio">
+  <h3><a href="/en/place/monika-mazurkiewicz-european-nail-art-studio/">Monika Mazurkiewicz European Nail Art Studio</a></h3>
+  <div class="meta">Nails, nail art · 42 Locust Ave #4, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#d4a5d6">Salons</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=42+Locust+Ave+#4,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="goldilocks-children-learning-center">
+  <h3><a href="/en/place/goldilocks-children-learning-center/">Goldilocks Children Learning Center</a></h3>
+  <div class="meta">Polish-American preschool and daycare, 6 mo–13 yrs; Polish Saturday program · 259 Paterson Ave, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#f2c46d">Preschools &amp; daycare</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=259+Paterson+Ave,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737774730">973-777-4730</a></div>
+</article><article class="card" data-id="goldilocks-learning-center-rutherford">
+  <h3><a href="/en/place/goldilocks-learning-center-rutherford/">Goldilocks Learning Center – Rutherford</a></h3>
+  <div class="meta">Polish-American preschool and daycare · 110 Jackson Ave, Rutherford</div>
+  <div class="tags"><span class="tag" style="--c:#f2c46d">Preschools &amp; daycare</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=110+Jackson+Ave,+Rutherford,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:9737774730">973-777-4730</a></div>
+</article><article class="card" data-id="happy-times-daycare">
+  <h3><a href="/en/place/happy-times-daycare/">Happy Times Daycare</a></h3>
+  <div class="meta">Preschool for Polish-speaking families, from 2.5 yrs · 62 Lanza Ave, Garfield</div>
+  <div class="tags"><span class="tag" style="--c:#f2c46d">Preschools &amp; daycare</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=62+Lanza+Ave,+Garfield,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:2016159740">(201) 615-9740</a></div>
+</article><article class="card" data-id="polstar-djs">
+  <h3><a href="/en/place/polstar-djs/">PolStar DJs</a></h3>
+  <div class="meta">Wedding &amp; party DJ, bilingual Polish/English MC · Dojazd na imprezę, Saddle Brook</div>
+  <div class="tags"><span class="tag" style="--c:#c9a3e0">Parties &amp; entertainers</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Dojazd+na+imprezę,+Saddle+Brook,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="alpine-entertainment">
+  <h3><a href="/en/place/alpine-entertainment/">Alpine Entertainment</a></h3>
+  <div class="meta">DJ for Polish-American weddings and parties · Dojazd na imprezę, Elmwood Park</div>
+  <div class="tags"><span class="tag" style="--c:#c9a3e0">Parties &amp; entertainers</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Dojazd+na+imprezę,+Elmwood+Park,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="ladyslipperposy-floral-couture">
+  <h3><a href="/en/place/ladyslipperposy-floral-couture/">LadyslipperPosy Floral Couture</a></h3>
+  <div class="meta">Wedding &amp; event florist, Polish spoken · 55 Passaic Ave, West Caldwell</div>
+  <div class="tags"><span class="tag" style="--c:#a8cf8e">Florists</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=55+Passaic+Ave,+West+Caldwell,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:8568233201">(856) 823-3201</a></div>
+</article><article class="card" data-id="puzio-brothers-llc">
+  <h3><a href="/en/place/puzio-brothers-llc/">Puzio Brothers LLC</a></h3>
+  <div class="meta">General contractor, remodeling. Polish service to be confirmed · 32 1st St, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#c2a98a">Contractors &amp; renovations</span><span class="tag chk">to be confirmed</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=32+1st+St,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a><a class="tel" href="tel:2018358789">(201) 835-8789</a></div>
+</article><article class="card" data-id="sylwester-z-dj-em-kubaskiem-wallington">
+  <h3><a href="/en/place/sylwester-z-dj-em-kubaskiem-wallington/">Sylwester z DJ-em Kubaskiem – Wallington</a></h3>
+  <div class="meta">Polish New Year&#x27;s Eve party, Dec 31, 2026 · Knights of Columbus, 67 Hathaway St, Wallington</div>
+  <div class="tags"><span class="tag" style="--c:#e6a1b8">Festivals &amp; events</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Knights+of+Columbus,+67+Hathaway+St,+Wallington,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article><article class="card" data-id="piotr-rubik-koncert-swiateczny-newark">
+  <h3><a href="/en/place/piotr-rubik-koncert-swiateczny-newark/">Piotr Rubik – koncert świąteczny, Newark</a></h3>
+  <div class="meta">Polish Christmas concert, Jan 8, 2027 · Parafia św. Kazimierza, 91 Pulaski St, Newark</div>
+  <div class="tags"><span class="tag" style="--c:#e6a1b8">Festivals &amp; events</span><span class="tag ok">speaks Polish</span></div>
+  <div class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Parafia+św.+Kazimierza,+91+Pulaski+St,+Newark,+NJ" target="_blank" rel="noopener">Google Maps ↗</a></div>
+</article></div>
+    </div>
+  </section>
+  <section class="band" id="miasta"><h2>Towns</h2><div class="chips"><a class="chip" href="/en/town/bayonne/">Bayonne <small>2</small></a><a class="chip" href="/en/town/clifton/">Clifton <small>16</small></a><a class="chip" href="/en/town/cranford/">Cranford <small>1</small></a><a class="chip" href="/en/town/elmwood-park/">Elmwood Park <small>1</small></a><a class="chip" href="/en/town/garfield/">Garfield <small>14</small></a><a class="chip" href="/en/town/linden/">Linden <small>17</small></a><a class="chip" href="/en/town/lyndhurst/">Lyndhurst <small>1</small></a><a class="chip" href="/en/town/mahwah/">Mahwah <small>1</small></a><a class="chip" href="/en/town/newark/">Newark <small>2</small></a><a class="chip" href="/en/town/passaic/">Passaic <small>3</small></a><a class="chip" href="/en/town/rahway/">Rahway <small>1</small></a><a class="chip" href="/en/town/rutherford/">Rutherford <small>1</small></a><a class="chip" href="/en/town/saddle-brook/">Saddle Brook <small>1</small></a><a class="chip" href="/en/town/wallington/">Wallington <small>22</small></a><a class="chip" href="/en/town/west-caldwell/">West Caldwell <small>1</small></a></div>
+    <h2 style="margin-top:22px">Category</h2><div class="chips"><a class="chip" href="/en/category/kids-activities/"><span class="dot" style="background:#e8cf7f"></span>Kids activities</a><a class="chip" href="/en/category/home-based-services/"><span class="dot" style="background:#f0a7a0"></span>Home-based services</a><a class="chip" href="/en/category/festivals/"><span class="dot" style="background:#e6a1b8"></span>Festivals &amp; events</a><a class="chip" href="/en/category/doctors/"><span class="dot" style="background:#e08a96"></span>Doctors</a><a class="chip" href="/en/category/dentists/"><span class="dot" style="background:#8fb3d9"></span>Dentists</a><a class="chip" href="/en/category/physical-therapy/"><span class="dot" style="background:#9cc8a8"></span>Physical therapy</a><a class="chip" href="/en/category/salons/"><span class="dot" style="background:#d4a5d6"></span>Salons</a><a class="chip" href="/en/category/polish-stores/"><span class="dot" style="background:#efb98a"></span>Stores &amp; delis</a><a class="chip" href="/en/category/restaurants-bakeries/"><span class="dot" style="background:#e3a27c"></span>Restaurants &amp; venues</a><a class="chip" href="/en/category/lawyers/"><span class="dot" style="background:#9a8fc4"></span>Lawyers</a><a class="chip" href="/en/category/accounting-taxes/"><span class="dot" style="background:#7fb8b0"></span>Accounting &amp; taxes</a><a class="chip" href="/en/category/banks/"><span class="dot" style="background:#c9a24a"></span>Banks &amp; credit unions</a><a class="chip" href="/en/category/travel-parcels/"><span class="dot" style="background:#86b6d8"></span>Travel &amp; parcels to Poland</a><a class="chip" href="/en/category/auto-repair/"><span class="dot" style="background:#a7a7a7"></span>Auto repair</a><a class="chip" href="/en/category/contractors/"><span class="dot" style="background:#c2a98a"></span>Contractors &amp; renovations</a><a class="chip" href="/en/category/parishes/"><span class="dot" style="background:#d8b4a0"></span>Parishes, Polish Mass</a><a class="chip" href="/en/category/funeral-homes/"><span class="dot" style="background:#9aa3ad"></span>Funeral homes</a><a class="chip" href="/en/category/parties/"><span class="dot" style="background:#c9a3e0"></span>Parties &amp; entertainers</a><a class="chip" href="/en/category/bakeries/"><span class="dot" style="background:#e9b3a0"></span>Bakeries &amp; home baking</a><a class="chip" href="/en/category/catering/"><span class="dot" style="background:#d9a77a"></span>Catering</a><a class="chip" href="/en/category/alterations/"><span class="dot" style="background:#b8c4e6"></span>Seamstresses &amp; alterations</a><a class="chip" href="/en/category/florists/"><span class="dot" style="background:#a8cf8e"></span>Florists</a><a class="chip" href="/en/category/preschools/"><span class="dot" style="background:#f2c46d"></span>Preschools &amp; daycare</a></div></section>
+</main>
+<script id="data" type="application/json">[{"id": "dr-krystyna-szewczyk-szczech", "k": "doc", "n": "Dr Krystyna Szewczyk-Szczech", "s": "Internal medicine", "a": "1033 Clifton Ave, Ste 210", "t": "Clifton", "p": "(973) 473-4400", "v": true, "lat": 40.8655, "lng": -74.157, "u": "/en/place/dr-krystyna-szewczyk-szczech/", "g": "https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Ste+210,+Clifton,+NJ"}, {"id": "dr-michal-dusza", "k": "doc", "n": "Dr Michał Dusza", "s": "Family medicine", "a": "1033 Clifton Ave", "t": "Clifton", "p": "(973) 473-4400", "v": true, "lat": 40.8659, "lng": -74.1562, "u": "/en/place/dr-michal-dusza/", "g": "https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Clifton,+NJ"}, {"id": "urszula-poweska", "k": "doc", "n": "Urszula Poweska", "s": "Clifton Wallington Medical Group", "a": "1033 Clifton Ave, Ste 210", "t": "Clifton", "p": "(973) 473-4400", "v": true, "lat": 40.865, "lng": -74.1577, "u": "/en/place/urszula-poweska/", "g": "https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Ste+210,+Clifton,+NJ"}, {"id": "dr-ewa-czyzewski", "k": "doc", "n": "Dr Ewa Czyzewski", "s": "Internal medicine", "a": "1033 Clifton Ave, Ste 108", "t": "Clifton", "p": "", "v": true, "lat": 40.8662, "lng": -74.158, "u": "/en/place/dr-ewa-czyzewski/", "g": "https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Ste+108,+Clifton,+NJ"}, {"id": "dr-piotr-huskowski", "k": "doc", "n": "Dr Piotr Huskowski", "s": "Gastroenterology", "a": "1005 Clifton Ave", "t": "Clifton", "p": "(973) 778-7882", "v": true, "lat": 40.8642, "lng": -74.1588, "u": "/en/place/dr-piotr-huskowski/", "g": "https://www.google.com/maps/search/?api=1&query=1005+Clifton+Ave,+Clifton,+NJ"}, {"id": "dr-violetta-zaleska", "k": "doc", "n": "Dr Violetta Zaleska", "s": "Allergy", "a": "970 Clifton Ave", "t": "Clifton", "p": "(973) 474-2505", "v": false, "lat": 40.8628, "lng": -74.1595, "u": "/en/place/dr-violetta-zaleska/", "g": "https://www.google.com/maps/search/?api=1&query=970+Clifton+Ave,+Clifton,+NJ"}, {"id": "dr-kinga-budnicka", "k": "doc", "n": "Dr Kinga Budnicka", "s": "Internal medicine", "a": "600 Midland Ave, Ste 3", "t": "Garfield", "p": "(973) 365-4477", "v": true, "lat": 40.8893, "lng": -74.1068, "u": "/en/place/dr-kinga-budnicka/", "g": "https://www.google.com/maps/search/?api=1&query=600+Midland+Ave,+Ste+3,+Garfield,+NJ"}, {"id": "dr-tadeusz-pyz", "k": "doc", "n": "Dr Tadeusz Pyz", "s": "Family medicine", "a": "379 Main Ave, Ste 3", "t": "Wallington", "p": "(973) 779-2277", "v": true, "lat": 40.8549, "lng": -74.1047, "u": "/en/place/dr-tadeusz-pyz/", "g": "https://www.google.com/maps/search/?api=1&query=379+Main+Ave,+Ste+3,+Wallington,+NJ"}, {"id": "dr-chester-klimek-dpm", "k": "doc", "n": "Dr Chester Klimek, DPM", "s": "Podiatry", "a": "379 Main Ave, Ste 3", "t": "Wallington", "p": "(201) 655-6617", "v": true, "lat": 40.8543, "lng": -74.104, "u": "/en/place/dr-chester-klimek-dpm/", "g": "https://www.google.com/maps/search/?api=1&query=379+Main+Ave,+Ste+3,+Wallington,+NJ"}, {"id": "dr-alicja-uczkowska", "k": "doc", "n": "Dr Alicja Uczkowska", "s": "Pediatrics", "a": "54 Plauderville Ave, Ste 3", "t": "Garfield", "p": "(973) 772-0262", "v": false, "lat": 40.8872, "lng": -74.1128, "u": "/en/place/dr-alicja-uczkowska/", "g": "https://www.google.com/maps/search/?api=1&query=54+Plauderville+Ave,+Ste+3,+Garfield,+NJ"}, {"id": "dr-christopha-rozdeba", "k": "doc", "n": "Dr Christopha Rozdeba", "s": "Pediatrics", "a": "42 Locust Ave", "t": "Wallington", "p": "(973) 777-0090", "v": false, "lat": 40.8566, "lng": -74.1086, "u": "/en/place/dr-christopha-rozdeba/", "g": "https://www.google.com/maps/search/?api=1&query=42+Locust+Ave,+Wallington,+NJ"}, {"id": "dr-stanislaw-sliwowski", "k": "doc", "n": "Dr Stanisław Śliwowski", "s": "Pediatrics", "a": "42 Locust Ave", "t": "Wallington", "p": "(973) 473-4033", "v": false, "lat": 40.8561, "lng": -74.1079, "u": "/en/place/dr-stanislaw-sliwowski/", "g": "https://www.google.com/maps/search/?api=1&query=42+Locust+Ave,+Wallington,+NJ"}, {"id": "dr-mariola-perkowska-dds", "k": "den", "n": "Dr Mariola Perkowska, DDS", "s": "Dentist, incl. children", "a": "287 Parker Ave", "t": "Clifton", "p": "(973) 340-6886", "v": true, "lat": 40.8735, "lng": -74.145, "u": "/en/place/dr-mariola-perkowska-dds/", "g": "https://www.google.com/maps/search/?api=1&query=287+Parker+Ave,+Clifton,+NJ"}, {"id": "dr-ewa-ciecierega-dmd", "k": "den", "n": "Dr Ewa Ciecierega, DMD", "s": "Dentist", "a": "935 Allwood Rd", "t": "Clifton", "p": "(973) 928-5005", "v": false, "lat": 40.859, "lng": -74.1335, "u": "/en/place/dr-ewa-ciecierega-dmd/", "g": "https://www.google.com/maps/search/?api=1&query=935+Allwood+Rd,+Clifton,+NJ"}, {"id": "prosynergy-physical-therapy", "k": "pt", "n": "ProSynergy Physical Therapy", "s": "Physical therapy, rehab", "a": "1033 Clifton Ave, Ste 207", "t": "Clifton", "p": "(973) 434-2161", "v": true, "lat": 40.8647, "lng": -74.1555, "u": "/en/place/prosynergy-physical-therapy/", "g": "https://www.google.com/maps/search/?api=1&query=1033+Clifton+Ave,+Ste+207,+Clifton,+NJ"}, {"id": "theraphysical", "k": "pt", "n": "TheraPhysical", "s": "Physical therapy", "a": "259 Paterson Ave", "t": "Wallington", "p": "(973) 315-1106", "v": false, "lat": 40.8582, "lng": -74.1142, "u": "/en/place/theraphysical/", "g": "https://www.google.com/maps/search/?api=1&query=259+Paterson+Ave,+Wallington,+NJ"}, {"id": "piast-meats-provisions-zamek", "k": "cat", "n": "Piast Meats & Provisions „Zamek”", "s": "Polish deli and catering, on-site parties", "a": "1 Passaic St", "t": "Garfield", "p": "(973) 614-1315", "v": true, "lat": 40.8768, "lng": -74.1108, "u": "/en/place/piast-meats-provisions-zamek/", "g": "https://www.google.com/maps/search/?api=1&query=1+Passaic+St,+Garfield,+NJ"}, {"id": "piast-polish-deli", "k": "shop", "n": "Piast Polish Deli", "s": "Polish deli & grocery", "a": "800 River Dr", "t": "Garfield", "p": "(973) 340-4722", "v": true, "lat": 40.8842, "lng": -74.1163, "u": "/en/place/piast-polish-deli/", "g": "https://www.google.com/maps/search/?api=1&query=800+River+Dr,+Garfield,+NJ"}, {"id": "bratek-deli", "k": "shop", "n": "Bratek Deli", "s": "Polish & Slavic food", "a": "75 River Dr", "t": "Garfield", "p": "(973) 732-5134", "v": true, "lat": 40.8775, "lng": -74.114, "u": "/en/place/bratek-deli/", "g": "https://www.google.com/maps/search/?api=1&query=75+River+Dr,+Garfield,+NJ"}, {"id": "krakus-foods", "k": "shop", "n": "Krakus Foods", "s": "Polish deli, bakery", "a": "125 River Dr", "t": "Garfield", "p": "(973) 777-8200", "v": true, "lat": 40.8783, "lng": -74.1148, "u": "/en/place/krakus-foods/", "g": "https://www.google.com/maps/search/?api=1&query=125+River+Dr,+Garfield,+NJ"}, {"id": "adam-s-food-market", "k": "shop", "n": "Adam's Food Market", "s": "Polish butcher & deli", "a": "168 Maple Ave", "t": "Wallington", "p": "", "v": true, "lat": 40.8528, "lng": -74.1062, "u": "/en/place/adam-s-food-market/", "g": "https://www.google.com/maps/search/?api=1&query=168+Maple+Ave,+Wallington,+NJ"}, {"id": "polish-slavic-fcu-wallington", "k": "bank", "n": "Polish & Slavic FCU (Wallington)", "s": "Polish credit union", "a": "375 Paterson Ave", "t": "Wallington", "p": "(201) 531-1430", "v": true, "lat": 40.8602, "lng": -74.113, "u": "/en/place/polish-slavic-fcu-wallington/", "g": "https://www.google.com/maps/search/?api=1&query=375+Paterson+Ave,+Wallington,+NJ"}, {"id": "polska-szkola-im-sw-stanislawa-kostki", "k": "kid", "n": "Polska Szkoła im. św. Stanisława Kostki", "s": "Polish school: language, history", "a": "127 Paterson Ave (parafia Most Sacred Heart)", "t": "Wallington", "p": "(973) 778-7405", "v": true, "lat": 40.8536, "lng": -74.1135, "u": "/en/place/polska-szkola-im-sw-stanislawa-kostki/", "g": "https://www.google.com/maps/search/?api=1&query=127+Paterson+Ave,+Wallington,+NJ"}, {"id": "zwiazek-podhalan-polish-highlanders-alliance-of-nj", "k": "kid", "n": "Związek Podhalan – Polish Highlanders Alliance of NJ", "s": "Kids folk group „Podhalanie”", "a": "1476 Van Houten Ave", "t": "Clifton", "p": "", "v": false, "lat": 40.8482, "lng": -74.17, "u": "/en/place/zwiazek-podhalan-polish-highlanders-alliance-of-nj/", "g": "https://www.google.com/maps/search/?api=1&query=1476+Van+Houten+Ave,+Clifton,+NJ"}, {"id": "wallington-cub-scout-pack-67", "k": "kid", "n": "Wallington Cub Scout Pack 67", "s": "Cub Scouts, grades 1–5", "a": "Wallington Civic Center", "t": "Wallington", "p": "", "v": false, "lat": 40.8522, "lng": -74.109, "u": "/en/place/wallington-cub-scout-pack-67/", "g": "https://www.google.com/maps/search/?api=1&query=Wallington+Civic+Center,+Wallington,+NJ"}, {"id": "dr-dariusz-nowak", "k": "doc", "n": "Dr Dariusz Nowak", "s": "Endocrinology, internal medicine", "a": "515 N Wood Ave, Ste 302", "t": "Linden", "p": "(908) 925-3300", "v": true, "lat": 40.629, "lng": -74.2475, "u": "/en/place/dr-dariusz-nowak/", "g": "https://www.google.com/maps/search/?api=1&query=515+N+Wood+Ave,+Ste+302,+Linden,+NJ"}, {"id": "dr-ewa-czyzewski-linden", "k": "doc", "n": "Dr Ewa Czyzewski", "s": "Internal medicine", "a": "515 N Wood Ave, Ste 302", "t": "Linden", "p": "(908) 925-3300", "v": true, "lat": 40.6294, "lng": -74.2469, "u": "/en/place/dr-ewa-czyzewski-linden/", "g": "https://www.google.com/maps/search/?api=1&query=515+N+Wood+Ave,+Ste+302,+Linden,+NJ"}, {"id": "dr-zygmunt-wawrzyniak", "k": "doc", "n": "Dr Zygmunt Wawrzyniak", "s": "Physician", "a": "911 N Wood Ave", "t": "Linden", "p": "(908) 925-7425", "v": true, "lat": 40.6346, "lng": -74.2514, "u": "/en/place/dr-zygmunt-wawrzyniak/", "g": "https://www.google.com/maps/search/?api=1&query=911+N+Wood+Ave,+Linden,+NJ"}, {"id": "dr-jacek-grzybowski", "k": "doc", "n": "Dr Jacek Grzybowski", "s": "Pediatrics", "a": "812 N Wood Ave, Ste 201", "t": "Linden", "p": "(908) 587-9611", "v": true, "lat": 40.6332, "lng": -74.2496, "u": "/en/place/dr-jacek-grzybowski/", "g": "https://www.google.com/maps/search/?api=1&query=812+N+Wood+Ave,+Ste+201,+Linden,+NJ"}, {"id": "borowski-borowski-mds", "k": "doc", "n": "Borowski & Borowski MDs", "s": "Internal medicine", "a": "812 N Wood Ave, Ste 101", "t": "Linden", "p": "(908) 486-3366", "v": true, "lat": 40.6327, "lng": -74.2503, "u": "/en/place/borowski-borowski-mds/", "g": "https://www.google.com/maps/search/?api=1&query=812+N+Wood+Ave,+Ste+101,+Linden,+NJ"}, {"id": "hmh-pulmonology-internal-medicine", "k": "doc", "n": "HMH Pulmonology & Internal Medicine", "s": "Pulmonology, internal medicine", "a": "812 N Wood Ave", "t": "Linden", "p": "", "v": true, "lat": 40.6337, "lng": -74.249, "u": "/en/place/hmh-pulmonology-internal-medicine/", "g": "https://www.google.com/maps/search/?api=1&query=812+N+Wood+Ave,+Linden,+NJ"}, {"id": "prosynergy-physical-therapy-cranford", "k": "pt", "n": "ProSynergy Physical Therapy", "s": "Physical therapy, rehab", "a": "45 South Ave W, Ste 101", "t": "Cranford", "p": "(908) 709-7300", "v": true, "lat": 40.656, "lng": -74.3045, "u": "/en/place/prosynergy-physical-therapy-cranford/", "g": "https://www.google.com/maps/search/?api=1&query=45+South+Ave+W,+Ste+101,+Cranford,+NJ"}, {"id": "pulaski-meat-products", "k": "shop", "n": "Pulaski Meat Products", "s": "Polish meats & deli", "a": "123 N Wood Ave", "t": "Linden", "p": "(908) 925-5380", "v": true, "lat": 40.624, "lng": -74.244, "u": "/en/place/pulaski-meat-products/", "g": "https://www.google.com/maps/search/?api=1&query=123+N+Wood+Ave,+Linden,+NJ"}, {"id": "syrena-polish-deli", "k": "shop", "n": "Syrena Polish Deli", "s": "Polish deli, bakery, hot food", "a": "1117 W St Georges Ave", "t": "Linden", "p": "(908) 486-0677", "v": true, "lat": 40.6115, "lng": -74.267, "u": "/en/place/syrena-polish-deli/", "g": "https://www.google.com/maps/search/?api=1&query=1117+W+St+Georges+Ave,+Linden,+NJ"}, {"id": "polonez-deli", "k": "shop", "n": "Polonez Deli", "s": "Polish deli", "a": "225 W St Georges Ave", "t": "Linden", "p": "", "v": true, "lat": 40.6206, "lng": -74.251, "u": "/en/place/polonez-deli/", "g": "https://www.google.com/maps/search/?api=1&query=225+W+St+Georges+Ave,+Linden,+NJ"}, {"id": "zabka-polska", "k": "shop", "n": "Żabka Polska", "s": "Polish store", "a": "333 W St Georges Ave", "t": "Linden", "p": "", "v": true, "lat": 40.6194, "lng": -74.2532, "u": "/en/place/zabka-polska/", "g": "https://www.google.com/maps/search/?api=1&query=333+W+St+Georges+Ave,+Linden,+NJ"}, {"id": "polska-szkola-im-karola-wojtyly", "k": "kid", "n": "Polska Szkoła im. Karola Wojtyły", "s": "Polish school", "a": "Linden (adres do potwierdzenia)", "t": "Linden", "p": "", "v": true, "lat": 40.6248, "lng": -74.2368, "u": "/en/place/polska-szkola-im-karola-wojtyly/", "g": "https://www.google.com/maps/search/?api=1&query=Linden,+Linden,+NJ"}, {"id": "polska-szkola-doksztalcajaca-im-kazimierza-pulaskiego", "k": "kid", "n": "Polska Szkoła Dokształcająca im. Kazimierza Pułaskiego", "s": "Polish Saturday school", "a": "Garfield (adres do potwierdzenia)", "t": "Garfield", "p": "", "v": true, "lat": 40.881, "lng": -74.113, "u": "/en/place/polska-szkola-doksztalcajaca-im-kazimierza-pulaskiego/", "g": "https://www.google.com/maps/search/?api=1&query=Garfield,+Garfield,+NJ"}, {"id": "polska-szkola-jagiellonow", "k": "kid", "n": "Polska Szkoła Jagiellonów", "s": "Polish Saturday school", "a": "Passaic (adres do potwierdzenia)", "t": "Passaic", "p": "", "v": false, "lat": 40.857, "lng": -74.13, "u": "/en/place/polska-szkola-jagiellonow/", "g": "https://www.google.com/maps/search/?api=1&query=Passaic,+Passaic,+NJ"}, {"id": "polska-szkola-sw-michala", "k": "kid", "n": "Polska Szkoła św. Michała", "s": "Polish Saturday school", "a": "Lyndhurst (przy parafii św. Michała, adres do potwierdzenia)", "t": "Lyndhurst", "p": "", "v": true, "lat": 40.812, "lng": -74.124, "u": "/en/place/polska-szkola-sw-michala/", "g": "https://www.google.com/maps/search/?api=1&query=Lyndhurst,+Lyndhurst,+NJ"}, {"id": "szkola-im-mikolaja-kopernika", "k": "kid", "n": "Szkoła im. Mikołaja Kopernika", "s": "Polish Saturday school", "a": "Mahwah (adres do potwierdzenia)", "t": "Mahwah", "p": "", "v": true, "lat": 41.0887, "lng": -74.1438, "u": "/en/place/szkola-im-mikolaja-kopernika/", "g": "https://www.google.com/maps/search/?api=1&query=Mahwah,+Mahwah,+NJ"}, {"id": "psd-im-sw-kazimierza-krolewicza", "k": "kid", "n": "PSD im. św. Kazimierza Królewicza", "s": "Polish Saturday school, grades K–8", "a": "Newark (adres do potwierdzenia)", "t": "Newark", "p": "(973) 342-7289", "v": true, "lat": 40.7357, "lng": -74.1724, "u": "/en/place/psd-im-sw-kazimierza-krolewicza/", "g": "https://www.google.com/maps/search/?api=1&query=Newark,+Newark,+NJ"}, {"id": "polska-szkola-im-wladyslawa-reymonta", "k": "kid", "n": "Polska Szkoła im. Władysława Reymonta", "s": "Polish Saturday school", "a": "Bayonne (adres do potwierdzenia)", "t": "Bayonne", "p": "", "v": true, "lat": 40.6687, "lng": -74.1143, "u": "/en/place/polska-szkola-im-wladyslawa-reymonta/", "g": "https://www.google.com/maps/search/?api=1&query=Bayonne,+Bayonne,+NJ"}, {"id": "polish-festival-linden", "k": "fest", "n": "Polish Festival – Linden", "s": "Family festival, kids activities (September)", "a": "301 N Wood Ave (przed ratuszem)", "t": "Linden", "p": "", "v": true, "lat": 40.6265, "lng": -74.2455, "u": "/en/place/polish-festival-linden/", "g": "https://www.google.com/maps/search/?api=1&query=301+N+Wood+Ave,+Linden,+NJ"}, {"id": "35-final-wosp-garfield", "k": "fest", "n": "35. Finał WOŚP – Garfield", "s": "Family charity event: 35th WOŚP finale, Jan 31, 2027 in Poland; NJ events usually the same weekend", "a": "Garfield (miejsce do potwierdzenia)", "t": "Garfield", "p": "", "v": true, "lat": 40.883, "lng": -74.11, "u": "/en/place/35-final-wosp-garfield/", "g": "https://www.google.com/maps/search/?api=1&query=Garfield,+Garfield,+NJ"}, {"id": "teofil-glebocki-polish-lawyer-s-office", "k": "law", "n": "Teofil Głębocki, Polish Lawyer's Office", "s": "Attorney, Polish & US matters", "a": "19 Rodgers Pl", "t": "Clifton", "p": "(973) 977-2271", "v": true, "lat": 40.8742, "lng": -74.1585, "u": "/en/place/teofil-glebocki-polish-lawyer-s-office/", "g": "https://www.google.com/maps/search/?api=1&query=19+Rodgers+Pl,+Clifton,+NJ"}, {"id": "welt-kuzemczak-llc", "k": "law", "n": "Welt & Kuzemczak, LLC", "s": "Law firm, real estate", "a": "990 Clifton Ave, 2 piętro", "t": "Clifton", "p": "(973) 773-9800", "v": true, "lat": 40.8662, "lng": -74.1552, "u": "/en/place/welt-kuzemczak-llc/", "g": "https://www.google.com/maps/search/?api=1&query=990+Clifton+Ave,+2+piętro,+Clifton,+NJ"}, {"id": "kiczek-rachinsky-llc", "k": "law", "n": "Kiczek & Rachinsky, LLC", "s": "Law firm, estates, real estate", "a": "29 W 8th St", "t": "Bayonne", "p": "(201) 437-8787", "v": true, "lat": 40.6652, "lng": -74.1142, "u": "/en/place/kiczek-rachinsky-llc/", "g": "https://www.google.com/maps/search/?api=1&query=29+W+8th+St,+Bayonne,+NJ"}, {"id": "g-michael-brucki-esq", "k": "law", "n": "G. Michael Brucki, Esq.", "s": "Attorney, criminal cases", "a": "911 N Wood Ave", "t": "Linden", "p": "(866) 627-8254", "v": false, "lat": 40.6392, "lng": -74.2428, "u": "/en/place/g-michael-brucki-esq/", "g": "https://www.google.com/maps/search/?api=1&query=911+N+Wood+Ave,+Linden,+NJ"}, {"id": "pol-tax-llc", "k": "tax", "n": "Pol Tax LLC", "s": "Tax preparation, ITIN", "a": "795 Clifton Ave", "t": "Clifton", "p": "(973) 546-3333", "v": true, "lat": 40.8712, "lng": -74.1522, "u": "/en/place/pol-tax-llc/", "g": "https://www.google.com/maps/search/?api=1&query=795+Clifton+Ave,+Clifton,+NJ"}, {"id": "polskie-biuro", "k": "tax", "n": "Polskie Biuro", "s": "Taxes, paperwork", "a": "130 Locust Ave", "t": "Wallington", "p": "(973) 777-7711", "v": true, "lat": 40.8576, "lng": -74.1074, "u": "/en/place/polskie-biuro/", "g": "https://www.google.com/maps/search/?api=1&query=130+Locust+Ave,+Wallington,+NJ"}, {"id": "polamer-wallington", "k": "travel", "n": "Polamer, Wallington", "s": "Flights to Poland, parcels", "a": "130 Main Ave", "t": "Wallington", "p": "(973) 779-6613", "v": true, "lat": 40.8492, "lng": -74.1055, "u": "/en/place/polamer-wallington/", "g": "https://www.google.com/maps/search/?api=1&query=130+Main+Ave,+Wallington,+NJ"}, {"id": "wawel-travel", "k": "travel", "n": "Wawel Travel", "s": "Travel, taxes, money transfers", "a": "445 N Wood Ave", "t": "Linden", "p": "(732) 609-2163", "v": true, "lat": 40.6276, "lng": -74.2446, "u": "/en/place/wawel-travel/", "g": "https://www.google.com/maps/search/?api=1&query=445+N+Wood+Ave,+Linden,+NJ"}, {"id": "polish-slavic-fcu-garfield", "k": "bank", "n": "Polish & Slavic FCU (Garfield)", "s": "Polish credit union", "a": "75 River Dr", "t": "Garfield", "p": "(973) 777-4234", "v": true, "lat": 40.8777, "lng": -74.1144, "u": "/en/place/polish-slavic-fcu-garfield/", "g": "https://www.google.com/maps/search/?api=1&query=75+River+Dr,+Garfield,+NJ"}, {"id": "polish-slavic-fcu-clifton", "k": "bank", "n": "Polish & Slavic FCU (Clifton)", "s": "Polish credit union", "a": "990 Clifton Ave", "t": "Clifton", "p": "(973) 472-4404", "v": true, "lat": 40.8664, "lng": -74.1556, "u": "/en/place/polish-slavic-fcu-clifton/", "g": "https://www.google.com/maps/search/?api=1&query=990+Clifton+Ave,+Clifton,+NJ"}, {"id": "polish-slavic-fcu-linden", "k": "bank", "n": "Polish & Slavic FCU (Linden)", "s": "Polish credit union", "a": "619 W Edgar Rd", "t": "Linden", "p": "(908) 862-6448", "v": true, "lat": 40.6207, "lng": -74.2523, "u": "/en/place/polish-slavic-fcu-linden/", "g": "https://www.google.com/maps/search/?api=1&query=619+W+Edgar+Rd,+Linden,+NJ"}, {"id": "tatra-haus", "k": "food", "n": "Tatra Haus", "s": "Polish Highlander restaurant", "a": "115 Main Ave", "t": "Wallington", "p": "(201) 393-2400", "v": true, "lat": 40.8482, "lng": -74.1058, "u": "/en/place/tatra-haus/", "g": "https://www.google.com/maps/search/?api=1&query=115+Main+Ave,+Wallington,+NJ"}, {"id": "krakus-restaurant", "k": "food", "n": "Krakus Restaurant", "s": "Polish restaurant & bar", "a": "208 Main Ave", "t": "Wallington", "p": "(973) 779-1922", "v": true, "lat": 40.8506, "lng": -74.1051, "u": "/en/place/krakus-restaurant/", "g": "https://www.google.com/maps/search/?api=1&query=208+Main+Ave,+Wallington,+NJ"}, {"id": "wallington-exchange", "k": "food", "n": "Wallington Exchange", "s": "Restaurant & banquet hall", "a": "365 Main Ave", "t": "Wallington", "p": "(973) 472-5457", "v": false, "lat": 40.8544, "lng": -74.1046, "u": "/en/place/wallington-exchange/", "g": "https://www.google.com/maps/search/?api=1&query=365+Main+Ave,+Wallington,+NJ"}, {"id": "banas-bakery", "k": "cake", "n": "Banas Bakery", "s": "Polish bakery", "a": "84 Wallington Ave", "t": "Wallington", "p": "(973) 779-2165", "v": true, "lat": 40.8536, "lng": -74.1104, "u": "/en/place/banas-bakery/", "g": "https://www.google.com/maps/search/?api=1&query=84+Wallington+Ave,+Wallington,+NJ"}, {"id": "homemade-pirogi", "k": "food", "n": "Homemade Pirogi", "s": "Pierogi, 18 kinds", "a": "295 Main Ave", "t": "Clifton", "p": "", "v": false, "lat": 40.8668, "lng": -74.1296, "u": "/en/place/homemade-pirogi/", "g": "https://www.google.com/maps/search/?api=1&query=295+Main+Ave,+Clifton,+NJ"}, {"id": "polonia-bakery", "k": "cake", "n": "Polonia Bakery", "s": "Polish bakery, pączki", "a": "204 Monroe St", "t": "Passaic", "p": "", "v": false, "lat": 40.8606, "lng": -74.1218, "u": "/en/place/polonia-bakery/", "g": "https://www.google.com/maps/search/?api=1&query=204+Monroe+St,+Passaic,+NJ"}, {"id": "most-sacred-heart-of-jesus", "k": "church", "n": "Most Sacred Heart of Jesus", "s": "Daily Mass in Polish", "a": "127 Paterson Ave", "t": "Wallington", "p": "(973) 778-7405", "v": true, "lat": 40.8594, "lng": -74.1066, "u": "/en/place/most-sacred-heart-of-jesus/", "g": "https://www.google.com/maps/search/?api=1&query=127+Paterson+Ave,+Wallington,+NJ"}, {"id": "st-joseph-sw-jozefa", "k": "church", "n": "St. Joseph (Św. Józefa)", "s": "Polish Mass, parish since 1892", "a": "7 Parker Ave", "t": "Passaic", "p": "(973) 473-2822", "v": true, "lat": 40.8611, "lng": -74.1226, "u": "/en/place/st-joseph-sw-jozefa/", "g": "https://www.google.com/maps/search/?api=1&query=7+Parker+Ave,+Passaic,+NJ"}, {"id": "st-stanislaus-kostka", "k": "church", "n": "St. Stanislaus Kostka", "s": "Polish parish", "a": "184 Ray St", "t": "Garfield", "p": "(973) 772-7922", "v": true, "lat": 40.8795, "lng": -74.1088, "u": "/en/place/st-stanislaus-kostka/", "g": "https://www.google.com/maps/search/?api=1&query=184+Ray+St,+Garfield,+NJ"}, {"id": "st-john-kanty", "k": "church", "n": "St. John Kanty", "s": "Polish parish", "a": "49 Speer Ave", "t": "Clifton", "p": "(973) 779-4102", "v": false, "lat": 40.8648, "lng": -74.1418, "u": "/en/place/st-john-kanty/", "g": "https://www.google.com/maps/search/?api=1&query=49+Speer+Ave,+Clifton,+NJ"}, {"id": "st-theresa-sw-teresy", "k": "church", "n": "St. Theresa (Św. Teresy)", "s": "Polish Mass, St. John Paul II Shrine", "a": "131 E Edgar Rd", "t": "Linden", "p": "(908) 862-1116", "v": true, "lat": 40.6262, "lng": -74.2377, "u": "/en/place/st-theresa-sw-teresy/", "g": "https://www.google.com/maps/search/?api=1&query=131+E+Edgar+Rd,+Linden,+NJ"}, {"id": "krowicki-mccracken-funeral-home", "k": "fun", "n": "Krowicki McCracken Funeral Home", "s": "Funeral home, Polish-speaking staff", "a": "2124 E St Georges Ave", "t": "Linden", "p": "(908) 352-9190", "v": true, "lat": 40.6366, "lng": -74.2276, "u": "/en/place/krowicki-mccracken-funeral-home/", "g": "https://www.google.com/maps/search/?api=1&query=2124+E+St+Georges+Ave,+Linden,+NJ"}, {"id": "kamienski-funeral-homes", "k": "fun", "n": "Kamienski Funeral Homes", "s": "Funeral home", "a": "106 Locust Ave", "t": "Wallington", "p": "(973) 779-1967", "v": false, "lat": 40.8572, "lng": -74.1081, "u": "/en/place/kamienski-funeral-homes/", "g": "https://www.google.com/maps/search/?api=1&query=106+Locust+Ave,+Wallington,+NJ"}, {"id": "warner-wozniak-funeral-service", "k": "fun", "n": "Warner-Wozniak Funeral Service", "s": "Funeral home", "a": "80 Midland Ave", "t": "Wallington", "p": "(973) 779-4664", "v": false, "lat": 40.8616, "lng": -74.1036, "u": "/en/place/warner-wozniak-funeral-service/", "g": "https://www.google.com/maps/search/?api=1&query=80+Midland+Ave,+Wallington,+NJ"}, {"id": "evolution-european-beauty-salon", "k": "sal", "n": "Evolution European Beauty Salon", "s": "Hair & beauty salon", "a": "51 Passaic St", "t": "Garfield", "p": "(973) 773-4360", "v": true, "lat": 40.8771, "lng": -74.1086, "u": "/en/place/evolution-european-beauty-salon/", "g": "https://www.google.com/maps/search/?api=1&query=51+Passaic+St,+Garfield,+NJ"}, {"id": "prestige-european-salon-spa", "k": "sal", "n": "Prestige European Salon & Spa", "s": "Polish hair salon & spa", "a": "2343 St Georges Ave", "t": "Rahway", "p": "", "v": true, "lat": 40.6113, "lng": -74.2768, "u": "/en/place/prestige-european-salon-spa/", "g": "https://www.google.com/maps/search/?api=1&query=2343+St+Georges+Ave,+Rahway,+NJ"}, {"id": "salon-enessa", "k": "sal", "n": "Salon Enessa", "s": "Hair & nails", "a": "160 Lanza Ave", "t": "Garfield", "p": "", "v": false, "lat": 40.8838, "lng": -74.1052, "u": "/en/place/salon-enessa/", "g": "https://www.google.com/maps/search/?api=1&query=160+Lanza+Ave,+Garfield,+NJ"}, {"id": "la-salon", "k": "sal", "n": "La Salon", "s": "Hair salon", "a": "70 Outwater Ln #3", "t": "Garfield", "p": "", "v": true, "lat": 40.8842, "lng": -74.0988, "u": "/en/place/la-salon/", "g": "https://www.google.com/maps/search/?api=1&query=70+Outwater+Ln+#3,+Garfield,+NJ"}, {"id": "monika-mazurkiewicz-european-nail-art-studio", "k": "sal", "n": "Monika Mazurkiewicz European Nail Art Studio", "s": "Nails, nail art", "a": "42 Locust Ave #4", "t": "Wallington", "p": "", "v": true, "lat": 40.8566, "lng": -74.1087, "u": "/en/place/monika-mazurkiewicz-european-nail-art-studio/", "g": "https://www.google.com/maps/search/?api=1&query=42+Locust+Ave+#4,+Wallington,+NJ"}, {"id": "goldilocks-children-learning-center", "k": "pre", "n": "Goldilocks Children Learning Center", "s": "Polish-American preschool and daycare, 6 mo–13 yrs; Polish Saturday program", "a": "259 Paterson Ave", "t": "Wallington", "p": "973-777-4730", "v": true, "lat": 40.8492, "lng": -74.1122, "u": "/en/place/goldilocks-children-learning-center/", "g": "https://www.google.com/maps/search/?api=1&query=259+Paterson+Ave,+Wallington,+NJ"}, {"id": "goldilocks-learning-center-rutherford", "k": "pre", "n": "Goldilocks Learning Center – Rutherford", "s": "Polish-American preschool and daycare", "a": "110 Jackson Ave", "t": "Rutherford", "p": "973-777-4730", "v": true, "lat": 40.8262, "lng": -74.104, "u": "/en/place/goldilocks-learning-center-rutherford/", "g": "https://www.google.com/maps/search/?api=1&query=110+Jackson+Ave,+Rutherford,+NJ"}, {"id": "happy-times-daycare", "k": "pre", "n": "Happy Times Daycare", "s": "Preschool for Polish-speaking families, from 2.5 yrs", "a": "62 Lanza Ave", "t": "Garfield", "p": "(201) 615-9740", "v": true, "lat": 40.8738, "lng": -74.1041, "u": "/en/place/happy-times-daycare/", "g": "https://www.google.com/maps/search/?api=1&query=62+Lanza+Ave,+Garfield,+NJ"}, {"id": "polstar-djs", "k": "party", "n": "PolStar DJs", "s": "Wedding & party DJ, bilingual Polish/English MC", "a": "Dojazd na imprezę", "t": "Saddle Brook", "p": "", "v": true, "lat": 40.899, "lng": -74.0926, "u": "/en/place/polstar-djs/", "g": "https://www.google.com/maps/search/?api=1&query=Dojazd+na+imprezę,+Saddle+Brook,+NJ"}, {"id": "alpine-entertainment", "k": "party", "n": "Alpine Entertainment", "s": "DJ for Polish-American weddings and parties", "a": "Dojazd na imprezę", "t": "Elmwood Park", "p": "", "v": true, "lat": 40.904, "lng": -74.1185, "u": "/en/place/alpine-entertainment/", "g": "https://www.google.com/maps/search/?api=1&query=Dojazd+na+imprezę,+Elmwood+Park,+NJ"}, {"id": "ladyslipperposy-floral-couture", "k": "flow", "n": "LadyslipperPosy Floral Couture", "s": "Wedding & event florist, Polish spoken", "a": "55 Passaic Ave", "t": "West Caldwell", "p": "(856) 823-3201", "v": true, "lat": 40.8407, "lng": -74.301, "u": "/en/place/ladyslipperposy-floral-couture/", "g": "https://www.google.com/maps/search/?api=1&query=55+Passaic+Ave,+West+Caldwell,+NJ"}, {"id": "puzio-brothers-llc", "k": "build", "n": "Puzio Brothers LLC", "s": "General contractor, remodeling. Polish service to be confirmed", "a": "32 1st St", "t": "Wallington", "p": "(201) 835-8789", "v": false, "lat": 40.8555, "lng": -74.109, "u": "/en/place/puzio-brothers-llc/", "g": "https://www.google.com/maps/search/?api=1&query=32+1st+St,+Wallington,+NJ"}, {"id": "sylwester-z-dj-em-kubaskiem-wallington", "k": "fest", "n": "Sylwester z DJ-em Kubaskiem – Wallington", "s": "Polish New Year's Eve party, Dec 31, 2026", "a": "Knights of Columbus, 67 Hathaway St", "t": "Wallington", "p": "", "v": true, "lat": 40.8531, "lng": -74.1118, "u": "/en/place/sylwester-z-dj-em-kubaskiem-wallington/", "g": "https://www.google.com/maps/search/?api=1&query=Knights+of+Columbus,+67+Hathaway+St,+Wallington,+NJ"}, {"id": "piotr-rubik-koncert-swiateczny-newark", "k": "fest", "n": "Piotr Rubik – koncert świąteczny, Newark", "s": "Polish Christmas concert, Jan 8, 2027", "a": "Parafia św. Kazimierza, 91 Pulaski St", "t": "Newark", "p": "", "v": true, "lat": 40.7287, "lng": -74.1533, "u": "/en/place/piotr-rubik-koncert-swiateczny-newark/", "g": "https://www.google.com/maps/search/?api=1&query=Parafia+św.+Kazimierza,+91+Pulaski+St,+Newark,+NJ"}]</script>
+<script id="ui" type="application/json">{"L": "en", "cats": {"kid": {"n": "Kids activities", "c": "#e8cf7f"}, "dom": {"n": "Home-based services", "c": "#f0a7a0"}, "fest": {"n": "Festivals & events", "c": "#e6a1b8"}, "doc": {"n": "Doctors", "c": "#e08a96"}, "den": {"n": "Dentists", "c": "#8fb3d9"}, "pt": {"n": "Physical therapy", "c": "#9cc8a8"}, "sal": {"n": "Salons", "c": "#d4a5d6"}, "shop": {"n": "Stores & delis", "c": "#efb98a"}, "food": {"n": "Restaurants & venues", "c": "#e3a27c"}, "law": {"n": "Lawyers", "c": "#9a8fc4"}, "tax": {"n": "Accounting & taxes", "c": "#7fb8b0"}, "bank": {"n": "Banks & credit unions", "c": "#c9a24a"}, "travel": {"n": "Travel & parcels to Poland", "c": "#86b6d8"}, "auto": {"n": "Auto repair", "c": "#a7a7a7"}, "build": {"n": "Contractors & renovations", "c": "#c2a98a"}, "svc": {"n": "Other services", "c": "#b3a6dd"}, "church": {"n": "Parishes, Polish Mass", "c": "#d8b4a0"}, "fun": {"n": "Funeral homes", "c": "#9aa3ad"}, "party": {"n": "Parties & entertainers", "c": "#c9a3e0"}, "cake": {"n": "Bakeries & home baking", "c": "#e9b3a0"}, "cat": {"n": "Catering", "c": "#d9a77a"}, "sew": {"n": "Seamstresses & alterations", "c": "#b8c4e6"}, "flow": {"n": "Florists", "c": "#a8cf8e"}, "pre": {"n": "Preschools & daycare", "c": "#f2c46d"}}, "ok": "speaks Polish", "chk": "to be confirmed", "gmaps": "Google Maps", "none": "Nothing matches the filters.", "all": "All", "allTowns": "All towns", "one": "1 place", "few": "2 places", "many": "5 places"}</script>
+<script src="/assets/leaflet.js?v=1796943253" defer></script><script src="/assets/maplibre-gl.js?v=1796943253" defer></script><script src="/assets/leaflet-maplibre-gl.js?v=1796943253" defer></script>
+<section class="nl"><div><h3>What’s on this weekend?</h3><p>One short weekly email: kids activities, events and new Polish services nearby.</p></div><form class="nlform" data-ok="Thank you! See you in your inbox 💛"><input type="email" required name="em" placeholder="Your email" aria-label="e-mail"><button class="btn gold" type="submit">Sign up</button></form><p class="small">Unsubscribe anytime.</p></section>
+<footer class="foot"><p>Lingomap is an independent guide to services in your language. Listings are free. Featured listings will be clearly marked.</p><p class="small">© 2026 Lingomap · <a href="https://www.instagram.com/lingomap.us/" rel="me noopener" target="_blank">Instagram @lingomap.us</a> · <a href="/llms.txt">llms.txt</a> · <a href="/places.json">places.json</a></p></footer>
+<script src="/assets/app.js?v=1796943253" defer></script>
+</body>
+</html>

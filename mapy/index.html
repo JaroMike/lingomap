@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Warianty mapy | Lingomap</title><link rel="stylesheet" href="/assets/maplibre-gl.css?v=1796943253">
+<style>body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;background:#faf7f2;color:#3a3330}h1{font:600 26px Georgia,serif;margin:18px 16px 4px}p{margin:0 16px 14px;color:#6b625c}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;padding:0 16px 30px}.v{background:#fff;border:1px solid #e3d6c3;border-radius:14px;overflow:hidden}
+.v h2{font:600 18px Georgia,serif;margin:0;padding:10px 14px}.m{height:380px}.v a{display:block;padding:8px 14px 12px;color:#9a7440;font-weight:600;text-decoration:none}
+.pin{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.35)}</style></head><body>
+<h1>Warianty mapy</h1><p>Wybierz literę A, B, C albo D. Mapę można przesuwać i przybliżać.</p><div class="g" id="g"></div>
+<script src="/assets/maplibre-gl.js?v=1796943253"></script><script>
+const PAL={
+ a:{n:'Naturalna',bg:'#f4f1e8',land:'#efeadc',park:'#c6e2ad',water:'#9ccbec',ww:'#8fc2e6',mw:'#f6b66e',mwc:'#e39a4c',pr:'#fff3c4',prc:'#e2c98a',bd:'#c9bfa8',lab:'#2f3a33',rl:'#5b5446'},
+ b:{n:'Świeża zieleń',bg:'#f5f8f2',land:'#eef4ea',park:'#b7dfae',water:'#8cc8ea',ww:'#7fbfe6',mw:'#fcd27d',mwc:'#e8b04d',pr:'#ffffff',prc:'#c9d6cc',bd:'#b9c9bb',lab:'#24403a',rl:'#4a5d55'},
+ c:{n:'Lawenda i zieleń',bg:'#f6f2fa',land:'#f1ecf7',park:'#cde7bf',water:'#a3cdf2',ww:'#93c3ee',mw:'#c6a6ea',mwc:'#a684d1',pr:'#ffffff',prc:'#d6c8ea',bd:'#c7b6e2',lab:'#3b2858',rl:'#5e4c7d'},
+ d:{n:'Ciepła brzoskwinia',bg:'#fbf5ec',land:'#f7efe2',park:'#cde5b2',water:'#93c9ea',ww:'#86c0e6',mw:'#f5a88a',mwc:'#df8a6c',pr:'#ffe7c2',prc:'#ecc795',bd:'#d9c3a6',lab:'#4a3426',rl:'#6b5040'}};
+const MQ=(location.search.match(/[?&]mapa=([a-d])/)||[])[1];
+const PK=MQ||document.documentElement.dataset.mapa||'a';
+const tune=(g,key)=>{const C=PAL[key||PK]||PAL.a;try{(g.getStyle().layers||[]).forEach(l=>{const sl=l['source-layer'],id=l.id;
+  const hide=()=>g.setLayoutProperty(id,'visibility','none');
+  if(sl==='building'||sl==='aeroway'||sl==='housenumber'||sl==='poi'||sl==='aerodrome_label'||sl==='mountain_peak')return hide();
+  if(sl==='landuse'&&/residential|suburb|neighbourhood|commercial|industrial|retail|railway|cemetery|hospital|school|stadium|pitch|track/.test(id))return hide();
+  if(sl==='transportation'&&/minor|service|track|path|pedestrian|rail|transit|ferry|aerialway|pier|secondary|tertiary|link|bridge-(?!motorway|major|trunk|primary)|tunnel-(?!motorway|major|trunk|primary)/.test(id))return hide();
+  if(l.type==='symbol'&&sl==='transportation_name'&&!/major|motorway|trunk|primary/.test(id))return hide();
+  if(l.type==='symbol'&&/shield/.test(id))return hide();
+  if(l.type==='symbol'&&sl==='place'&&/village|hamlet|suburb|neighbourhood|other|isolated/.test(id))return hide();
+  const P=(k,v)=>{try{g.setPaintProperty(id,k,v)}catch(e){}};
+  if(l.type==='background')P('background-color',C.bg);
+  if(l.type==='fill'){P('fill-pattern',undefined);
+   if(sl==='water')P('fill-color',C.water);
+   else if(sl==='park'||(sl==='landcover'&&/wood|grass|park|forest|scrub|wetland/.test(id))||/park|wood|grass/.test(id))P('fill-color',C.park);
+   else P('fill-color',C.land);
+   P('fill-outline-color','rgba(0,0,0,0)')}
+  if(l.type==='line'){
+   if(sl==='waterway')P('line-color',C.ww);
+   else if(sl==='transportation'){const cs=/casing/.test(id);P('line-color',/motorway|trunk/.test(id)?(cs?C.mwc:C.mw):(cs?C.prc:C.pr))}
+   else if(sl==='boundary')P('line-color',C.bd)}
+  if(l.type==='symbol'&&sl==='place'){P('text-color',C.lab);P('text-halo-color','#ffffff');P('text-halo-width',1.6)}
+  if(l.type==='symbol'&&(sl==='transportation_name'||sl==='water_name')){P('text-color',C.rl);P('text-halo-color','#ffffff')}
+ });const ce=document.querySelector('.leaflet-container');if(ce)ce.style.background=C.bg}catch(e){}};
+
+const pts=[[-74.1638,40.8584,'#e07b8a'],[-74.1179,40.8601,'#7fa8d9'],[-74.1235,40.8807,'#d9a0d6'],[-74.1335,40.8576,'#f0b47a'],[-74.2449,40.6340,'#e6a1b8'],[-74.1146,40.8726,'#e5cf6e'],[-74.1501,40.8810,'#8fc49b']];
+Object.keys(PAL).forEach(k=>{const d=document.createElement('div');d.className='v';d.innerHTML='<h2>'+k.toUpperCase()+' · '+PAL[k].n+'</h2><div class="m" id="m'+k+'"></div><a href="/?mapa='+k+'">Zobacz na całej stronie →</a>';document.getElementById('g').appendChild(d);
+ const g=new maplibregl.Map({container:'m'+k,style:'https://tiles.openfreemap.org/styles/liberty',center:[-74.14,40.84],zoom:11.3,attributionControl:{compact:true}});
+ let done=false;const run=()=>{if(done)return;done=true;tune(g,k)};
+ g.on('styledata',()=>{if(g.isStyleLoaded())run()});g.on('load',run);
+ pts.forEach(p=>{const e=document.createElement('div');e.className='pin';e.style.background=p[2];new maplibregl.Marker({element:e}).setLngLat([p[0],p[1]]).addTo(g)})});
+</script></body></html>
