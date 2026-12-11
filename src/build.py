@@ -431,6 +431,7 @@ for L in ("pl", "en"):
     write(b["path"], page(L, f'{b["h"]} | Lingomap', b["page_d"], b["path"], body, BT[O]["path"]))
     sitemap.append(b["path"])
 if os.path.isdir("place_img"): shutil.copytree("place_img", os.path.join(OUT, "zdjecia"), dirs_exist_ok=True)
+if os.path.isdir("social_img"): shutil.copytree("social_img", os.path.join(OUT, "social"), dirs_exist_ok=True)
 if os.path.isdir("posts_img"): shutil.copytree("posts_img", os.path.join(OUT, "posts"), dirs_exist_ok=True)
 
 open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
@@ -447,5 +448,5 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL
  if(r.mode==='navigate'){e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r).then(m=>m||caches.match('/'))));return}
  e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r,{ignoreSearch:true})))});
 """)
-open(f"{OUT}/_headers", "w").write("/assets/*\n  Cache-Control: public, max-age=300\n/sw.js\n  Cache-Control: no-cache\n")
+open(f"{OUT}/_headers", "w").write("/assets/*\n  Cache-Control: public, max-age=300\n/social/*\n  Access-Control-Allow-Origin: *\n/sw.js\n  Cache-Control: no-cache\n")
 print(len(places), "miejsc,", len(sitemap), "stron")

@@ -1,4 +1,6 @@
 /assets/*
   Cache-Control: public, max-age=300
+/social/*
+  Access-Control-Allow-Origin: *
 /sw.js
   Cache-Control: no-cache
