@@ -1,0 +1,431 @@
+#!/usr/bin/env python3
+"""Generator strony Lingomap: z raw.json buduje statyczną stronę w dist/ (PL + EN)."""
+import json, os, re, shutil, unicodedata, html
+from datetime import date
+
+SITE = "https://lingomap.net"
+TODAY = date.today().isoformat()
+CHECKED = "12.2026"
+OUT = "dist"
+
+POSTS_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQrYdSgj3c32EQAB5zWNey-KiQNqbVs6PcKdx4PJs6W7tXj3F2__MVM9F3FgYsBtHSE-T7h_ZMOR734/pub?gid=1484498705&single=true&output=csv"
+POST_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScvd7rxNu66Ek9ImYGzEJTOPUyqQsb7ZVn7pRpbvRfjtfTB0Q/viewform"
+FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSd1GU1pfnUwP9_TG4X5CRQFxcqirA94A5tpXsqgaCgxAIUvMw/viewform"
+
+INV = {
+ "auto": {"pl": "Prowadzisz warsztat samochodowy, gdzie obsługujecie po polsku?", "en": "Run an auto repair shop with Polish-speaking service?"},
+ "build": {"pl": "Robisz remonty, łazienki, kuchnie, dachy, malowanie albo elektrykę i rozmawiasz z klientami po polsku?", "en": "Do renovations, roofing, painting or electrical work in Polish?"},
+ "party": {"pl": "DJ, Święty Mikołaj na wizytę w domu, balony i dekoracje, makijaż na wesela, magicy i animatorzy dla dzieci. Robisz takie rzeczy po polsku?", "en": "DJs, Santa home visits, balloons and decor, event makeup, magicians and kids entertainers. Do this in Polish?"},
+ "cake": {"pl": "Pieczesz w domu ciasta, torty albo pierniki na zamówienie?", "en": "Do you bake cakes or cookies to order at home?"},
+ "cat": {"pl": "Robisz catering na wesela, komunie, chrzciny albo pierogi na zamówienie?", "en": "Do you cater weddings, communions or make pierogi to order?"},
+ "pre": {"pl": "Prowadzisz przedszkole, żłobek albo opiekę nad dziećmi po polsku?", "en": "Run a Polish-speaking preschool or daycare?"},
+ "sew": {"pl": "Szyjesz, skracasz spodnie, przerabiasz sukienki albo suknie ślubne po polsku?", "en": "Do you sew or do alterations in Polish?"},
+ "dom": {"pl": "Robisz coś w domu: torty, szycie, makijaż, paznokcie, korepetycje, opiekę nad dziećmi albo przebierasz się za Mikołaja? Dodaj się za darmo, nie musisz mieć firmy ani lokalu.", "en": "Do you offer something from home: cakes, sewing, makeup, nails, tutoring, babysitting or Santa visits? Add yourself for free, no shop needed."},
+ "flow": {"pl": "Prowadzisz kwiaciarnię albo robisz bukiety i dekoracje po polsku?", "en": "Run a florist or make arrangements in Polish?"},
+}
+
+CAT = {
+ "doc": {"pl": "Lekarze", "en": "Doctors", "slug_pl": "lekarze", "slug_en": "doctors", "c": "#e08a96", "schema": "Physician"},
+ "den": {"pl": "Dentyści", "en": "Dentists", "slug_pl": "dentysci", "slug_en": "dentists", "c": "#8fb3d9", "schema": "Dentist"},
+ "pt":  {"pl": "Fizjoterapia", "en": "Physical therapy", "slug_pl": "fizjoterapia", "slug_en": "physical-therapy", "c": "#9cc8a8", "schema": "Physiotherapy"},
+ "sal": {"pl": "Salony", "en": "Salons", "slug_pl": "salony", "slug_en": "salons", "c": "#d4a5d6", "schema": "BeautySalon"},
+ "shop":{"pl": "Sklepy i delikatesy", "en": "Stores & delis", "slug_pl": "polskie-sklepy", "slug_en": "polish-stores", "c": "#efb98a", "schema": "GroceryStore"},
+ "food":{"pl": "Restauracje i sale", "en": "Restaurants & venues", "slug_pl": "restauracje-piekarnie", "slug_en": "restaurants-bakeries", "c": "#e3a27c", "schema": "Restaurant"},
+ "law": {"pl": "Prawnicy", "en": "Lawyers", "slug_pl": "prawnicy", "slug_en": "lawyers", "c": "#9a8fc4", "schema": "Attorney"},
+ "tax": {"pl": "Księgowość i podatki", "en": "Accounting & taxes", "slug_pl": "ksiegowosc-podatki", "slug_en": "accounting-taxes", "c": "#7fb8b0", "schema": "AccountingService"},
+ "bank":{"pl": "Banki i unie kredytowe", "en": "Banks & credit unions", "slug_pl": "banki", "slug_en": "banks", "c": "#c9a24a", "schema": "BankOrCreditUnion"},
+ "travel":{"pl": "Biura podróży i paczki", "en": "Travel & parcels to Poland", "slug_pl": "biura-podrozy-paczki", "slug_en": "travel-parcels", "c": "#86b6d8", "schema": "TravelAgency"},
+ "auto":{"pl": "Mechanicy", "en": "Auto repair", "slug_pl": "mechanicy", "slug_en": "auto-repair", "c": "#a7a7a7", "schema": "AutoRepair"},
+ "build":{"pl": "Kontraktorzy i remonty", "en": "Contractors & renovations", "slug_pl": "kontraktorzy", "slug_en": "contractors", "c": "#c2a98a", "schema": "HomeAndConstructionBusiness"},
+ "svc": {"pl": "Inne usługi", "en": "Other services", "slug_pl": "polskie-uslugi", "slug_en": "polish-services", "c": "#b3a6dd", "schema": "LocalBusiness"},
+ "church":{"pl": "Parafie, msze po polsku", "en": "Parishes, Polish Mass", "slug_pl": "parafie", "slug_en": "parishes", "c": "#d8b4a0", "schema": "Church"},
+ "fun": {"pl": "Zakłady pogrzebowe", "en": "Funeral homes", "slug_pl": "zaklady-pogrzebowe", "slug_en": "funeral-homes", "c": "#9aa3ad", "schema": "LocalBusiness"},
+ "fest":{"pl": "Festiwale i wydarzenia", "en": "Festivals & events", "slug_pl": "festiwale", "slug_en": "festivals", "c": "#e6a1b8", "schema": "Event"},
+ "party":{"pl": "Imprezy i animatorzy", "en": "Parties & entertainers", "slug_pl": "imprezy", "slug_en": "parties", "c": "#c9a3e0", "schema": "LocalBusiness"},
+ "cake": {"pl": "Piekarnie i domowe wypieki", "en": "Bakeries & home baking", "slug_pl": "piekarnie", "slug_en": "bakeries", "c": "#e9b3a0", "schema": "Bakery"},
+ "cat":  {"pl": "Catering", "en": "Catering", "slug_pl": "catering", "slug_en": "catering", "c": "#d9a77a", "schema": "FoodEstablishment"},
+ "sew":  {"pl": "Krawcowe i poprawki", "en": "Seamstresses & alterations", "slug_pl": "krawcowe", "slug_en": "alterations", "c": "#b8c4e6", "schema": "LocalBusiness"},
+ "flow": {"pl": "Kwiaciarnie", "en": "Florists", "slug_pl": "kwiaciarnie", "slug_en": "florists", "c": "#a8cf8e", "schema": "Florist"},
+ "pre":  {"pl": "Przedszkola i żłobki", "en": "Preschools & daycare", "slug_pl": "przedszkola", "slug_en": "preschools", "c": "#f2c46d", "schema": "Preschool"},
+ "dom": {"pl": "Usługi z domu", "en": "Home-based services", "slug_pl": "uslugi-z-domu", "slug_en": "home-based-services", "c": "#f0a7a0", "schema": "LocalBusiness"},
+ "kid": {"pl": "Zajęcia dla dzieci", "en": "Kids activities", "slug_pl": "zajecia-dla-dzieci", "slug_en": "kids-activities", "c": "#e8cf7f", "schema": "EducationalOrganization"},
+}
+CAT = {k: CAT[k] for k in ["kid", "dom", "fest"] + [k for k in CAT if k not in ("kid", "dom", "fest")]}
+T = {
+ "pl": {"lang": "pl", "home": "/", "place": "miejsce", "town": "miasto", "cat": "kategoria", "biz": "dla-firm",
+        "title": "Lingomap: polskojęzyczne usługi w New Jersey",
+        "tag": "Polecane polskie usługi, zajęcia dla dzieci i wydarzenia w Twojej okolicy.",
+        "nav_map": "Mapa", "nav_towns": "Miasta", "nav_biz": "Dla firm", "other": "English", "other_lang": "en",
+        "search": "Szukaj: nazwa, specjalizacja, ulica…", "all": "Wszystko", "all_towns": "Wszystkie miasta",
+        "only": "Tylko potwierdzony polski", "ok": "mówi po polsku", "chk": "do potwierdzenia", "gmaps": "Mapa Google",
+        "www": "Strona", "call": "Zadzwoń", "share": "Udostępnij", "copy": "Kopiuj link", "copied": "Skopiowano link",
+        "none": "Nic nie pasuje do filtrów.", "places": lambda n: f"{n} " + ("miejsce" if n == 1 else "miejsca" if 1 < n % 10 < 5 and not 11 < n % 100 < 15 else "miejsc"),
+        "src": f"Dane z publicznych źródeł, stan na {CHECKED}. Przed wizytą warto zadzwonić.",
+        "src_chk": "Język polski nie jest jeszcze potwierdzony telefonicznie.",
+        "approx": "Pinezka na mapie jest orientacyjna.",
+        "report": f'Coś się nie zgadza albo zmieniły się godziny? <a href="{FORM_URL}" target="_blank" rel="noopener">Wyślij poprawkę →</a>',
+        "in_town": "w mieście", "see_town": "Wszystkie miejsca w", "see_cat": "Wszystkie", "towns_h": "Miasta",
+        "salons_empty": f'Nie widzisz swojej usługi? <a href="{FORM_URL}" target="_blank" rel="noopener">Dodaj ją za darmo →</a>',
+        "foot": "Lingomap to niezależny przewodnik po usługach w Twoim języku. Wpisy są bezpłatne. Wyróżnione wpisy będą wyraźnie oznaczone.",
+        "kids_note": "Godziny zajęć i zapisy potwierdź bezpośrednio w szkole.",
+        "langs": "Języki", "address": "Adres", "phone": "Telefon", "note": "Uwagi", "category": "Kategoria"},
+ "en": {"lang": "en", "home": "/en/", "place": "place", "town": "town", "cat": "category", "biz": "for-business",
+        "title": "Lingomap: Polish-speaking services in New Jersey",
+        "tag": "Recommended Polish services, kids activities and events near you.",
+        "nav_map": "Map", "nav_towns": "Towns", "nav_biz": "For businesses", "other": "Polski", "other_lang": "pl",
+        "search": "Search: name, specialty, street…", "all": "All", "all_towns": "All towns",
+        "only": "Confirmed Polish only", "ok": "speaks Polish", "chk": "to be confirmed", "gmaps": "Google Maps",
+        "www": "Website", "call": "Call", "share": "Share", "copy": "Copy link", "copied": "Link copied",
+        "none": "Nothing matches the filters.", "places": lambda n: f"{n} place" + ("" if n == 1 else "s"),
+        "src": f"Data from public sources as of {CHECKED}. Please call before visiting.",
+        "src_chk": "Polish has not been confirmed by phone yet.",
+        "approx": "The map pin is approximate.",
+        "report": f'Something wrong or hours changed? <a href="{FORM_URL}" target="_blank" rel="noopener">Send an update →</a>',
+        "in_town": "in", "see_town": "All places in", "see_cat": "All", "towns_h": "Towns",
+        "salons_empty": f'Don’t see your service? <a href="{FORM_URL}" target="_blank" rel="noopener">Add it for free →</a>',
+        "foot": "Lingomap is an independent guide to services in your language. Listings are free. Featured listings will be clearly marked.",
+        "kids_note": "Please confirm class times and enrollment directly with the school.",
+        "langs": "Languages", "address": "Address", "phone": "Phone", "note": "Notes", "category": "Category"},
+}
+
+def slugify(s):
+    s = unicodedata.normalize("NFKD", s.replace("ł", "l").replace("Ł", "L"))
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+e = html.escape
+
+# ---------- dane ----------
+raw = json.load(open("raw.json"))
+places, seen = [], set()
+for d in raw:
+    sl = slugify(d["n"])
+    if sl in seen: sl = slugify(d["n"] + " " + d["t"])
+    seen.add(sl)
+    approx = bool(d.get("q")) or any(w in (d.get("o", "") + d["a"]) for w in ("orientacyjna", "do potwierdzenia", "pinezka"))
+    places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
+                   "p": d.get("p", ""), "w": d.get("w", ""), "o": d.get("o", ""), "v": bool(d["v"]),
+                   "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx})
+towns = sorted({p["t"] for p in places})
+json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
+
+def url_place(p, L): return f"{T[L]['home']}{T[L]['place']}/{p['id']}/"
+def url_town(t, L): return f"{T[L]['home']}{T[L]['town']}/{slugify(t)}/"
+def url_cat(k, L): return f"{T[L]['home']}{T[L]['cat']}/{CAT[k]['slug_'+L]}/"
+def url_biz(L): return f"{T[L]['home']}{T[L]['biz']}/"
+def gmaps(p): return "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", re.sub(r"\(.*?\)", "", p["a"]).strip() + ", " + p["t"] + ", NJ")
+
+# ---------- szablon ----------
+def page(L, title, desc, path, body, alt_path, extra_head="", map_needed=False, json_ld=None):
+    t = T[L]
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in (json_ld or []))
+    leaflet = ('<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/maplibre-gl.css">'
+               if map_needed else "")
+    return f"""<!DOCTYPE html>
+<html lang="{t['lang']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{SITE}{path}">
+<link rel="alternate" hreflang="pl" href="{SITE}{path if L=='pl' else alt_path}">
+<link rel="alternate" hreflang="en" href="{SITE}{path if L=='en' else alt_path}">
+<link rel="alternate" hreflang="x-default" href="{SITE}{path if L=='pl' else alt_path}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lingomap">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{SITE}{path}">
+<meta property="og:image" content="{SITE}/assets/og.png">
+<meta property="og:locale" content="{'pl_PL' if L=='pl' else 'en_US'}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4ebdf">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+{leaflet}
+<link rel="stylesheet" href="/assets/site.css">
+{ld}{extra_head}
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="{t['home']}"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Lingomap</span></a>
+  <nav class="nav" aria-label="Menu">
+    <a href="{t['home']}">{t['nav_map']}</a><a href="{t['home']}#miasta">{t['nav_towns']}</a><a href="{'/tablica/' if L=='pl' else '/en/board/'}">{'Tablica' if L=='pl' else 'Board'}</a><a href="{url_biz(L)}">{t['nav_biz']}</a><a class="addbiz" href="{FORM_URL}" target="_blank" rel="noopener">{'Dodaj firmę' if L=='pl' else 'Add business'}</a>
+    <a class="lang" href="{alt_path}" hreflang="{t['other_lang']}" lang="{t['other_lang']}">{t['other']}</a>
+  </nav>
+</header>
+{body}
+<section class="nl"><div><h3>{'Co w ten weekend?' if L=='pl' else 'What’s on this weekend?'}</h3><p>{'Raz w tygodniu krótki mail: zajęcia dla dzieci, wydarzenia i nowe polskie usługi w okolicy.' if L=='pl' else 'One short weekly email: kids activities, events and new Polish services nearby.'}</p></div><form class="nlform" data-ok="{'Dziękujemy! Do zobaczenia w skrzynce 💛' if L=='pl' else 'Thank you! See you in your inbox 💛'}"><input type="email" required name="em" placeholder="{'Twój e-mail' if L=='pl' else 'Your email'}" aria-label="e-mail"><button class="btn gold" type="submit">{'Zapisz się' if L=='pl' else 'Sign up'}</button></form><p class="small">{'Możesz się wypisać w każdej chwili.' if L=='pl' else 'Unsubscribe anytime.'}</p></section>
+<footer class="foot"><p>{t['foot']}</p><p class="small">© {date.today().year} Lingomap · <a href="https://www.instagram.com/lingomap.us/" rel="me noopener" target="_blank">Instagram @lingomap.us</a> · <a href="/llms.txt">llms.txt</a> · <a href="/places.json">places.json</a></p></footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>"""
+
+def card(p, L, show_town=True):
+    t = T[L]
+    tags = f'<span class="tag" style="--c:{CAT[p["k"]]["c"]}">{e(CAT[p["k"]][L])}</span><span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'
+    phone = f'<a class="tel" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>' if p["p"] else ""
+    return f"""<article class="card" data-id="{p['id']}">
+  <h3><a href="{url_place(p, L)}">{e(p['n'])}</a></h3>
+  <div class="meta">{e(p['s'][0 if L=='pl' else 1])} · {e(p['a'])}{', ' + e(p['t']) if show_town else ''}</div>
+  <div class="tags">{tags}</div>
+  <div class="acts"><a href="{gmaps(p)}" target="_blank" rel="noopener">{t['gmaps']} ↗</a>{phone}</div>
+</article>"""
+
+def json_ld_place(p, L):
+    k = p["k"]
+    typ = CAT[k]["schema"]
+    if k == "kid" and ("Festival" in p["n"] or "WOŚP" in p["n"]): typ = "Organization"
+    j = {"@context": "https://schema.org", "@type": typ, "name": p["n"], "url": SITE + url_place(p, L),
+         "address": {"@type": "PostalAddress", "streetAddress": re.sub(r"\(.*?\)", "", p["a"]).strip(), "addressLocality": p["t"], "addressRegion": "NJ", "addressCountry": "US"},
+         "description": p["s"][0 if L == 'pl' else 1]}
+    if not p["approx"]: j["geo"] = {"@type": "GeoCoordinates", "latitude": p["lat"], "longitude": p["lng"]}
+    if p["p"]: j["telephone"] = "+1 " + p["p"]
+    if p["w"]: j["sameAs"] = [p["w"]]
+    if p["v"]: j["knowsLanguage"] = ["pl", "en"]
+    return j
+
+def share_block(L, url, title):
+    t = T[L]
+    return f"""<div class="share" data-url="{SITE}{url}" data-title="{e(title)}">
+  <button type="button" class="btn js-share">{t['share']}</button>
+  <a class="btn" href="https://wa.me/?text={e(title)}%20{SITE}{url}" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn" href="https://www.facebook.com/sharer/sharer.php?u={SITE}{url}" target="_blank" rel="noopener">Facebook</a>
+  <button type="button" class="btn js-copy" data-done="{t['copied']}">{t['copy']}</button>
+</div>"""
+
+import time as _t
+VER=str(int(_t.time()))
+def _bust(s):
+    import re as _re
+    return _re.sub(r'(/assets/[\w.-]+\.(?:css|js))(?=["\'])', r'\1?v='+VER, s)
+def write(path, content):
+    content=_bust(content)
+    fp = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path.strip("/"))
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    open(fp, "w").write(content)
+
+# ---------- budowa ----------
+shutil.rmtree(OUT, ignore_errors=True)
+os.makedirs(OUT + "/assets")
+for f in os.listdir("static"): shutil.copy(os.path.join("static", f), os.path.join(OUT, "assets", f))
+
+def mapdata(sub, L):
+    return json.dumps([{"id": p["id"], "k": p["k"], "n": p["n"], "s": p["s"][0 if L=='pl' else 1], "a": p["a"], "t": p["t"], "p": p["p"],
+                        "v": p["v"], "lat": p["lat"], "lng": p["lng"], "u": url_place(p, L), "g": gmaps(p)} for p in sub], ensure_ascii=False).replace("<", "\\u003c")
+
+def ui_json(L):
+    t = T[L]
+    return json.dumps({"L": L, "cats": {k: {"n": v[L], "c": v["c"]} for k, v in CAT.items()}, "ok": t["ok"], "chk": t["chk"],
+                       "gmaps": t["gmaps"], "none": t["none"], "all": t["all"], "allTowns": t["all_towns"],
+                       "one": t["places"](1), "few": t["places"](2), "many": t["places"](5)}, ensure_ascii=False)
+
+# ---------- tablica postów ----------
+POSTS = [x for x in json.load(open("posts.json")) if x.get("until", "9999") >= TODAY]
+POSTS.sort(key=lambda x: x.get("added", ""), reverse=True)
+BT = {"pl": {"h": "Tablica", "sub": "Najnowsze posty od polskich usług i firm z okolicy", "add": "Dodaj swój post za darmo →", "all": "Wszystkie posty", "call": "Zadzwoń", "vid": "Obejrzyj filmik ↗", "more": "Więcej ↗", "path": "/tablica/",
+            "inv1t": "Tu może być Twój post", "inv1": "Masz promocję, wolne terminy albo nowe zajęcia? Dodaj krótki post ze zdjęciem albo linkiem do filmiku. Za darmo.",
+            "inv2t": "Robisz coś w domu?", "inv2": "Torty, szycie, makijaż, paznokcie, korepetycje, przebieranie się za Mikołaja. Pokaż się na Lingomap.",
+            "page_d": "Posty, promocje i nowości od polskich usług, firm i zajęć dla dzieci w New Jersey.", "until": "ważne do"},
+      "en": {"h": "Board", "sub": "Latest posts from local Polish services and businesses", "add": "Add your post for free →", "all": "All posts", "call": "Call", "vid": "Watch video ↗", "more": "More ↗", "path": "/en/board/",
+            "inv1t": "Your post could be here", "inv1": "Have a deal, open slots or new classes? Add a short post with a photo or a video link. Free.",
+            "inv2t": "Offer something from home?", "inv2": "Cakes, sewing, makeup, nails, tutoring, Santa visits. Show your neighbors on Lingomap.",
+            "page_d": "Posts, deals and news from Polish services, businesses and kids activities in New Jersey.", "until": "valid until"}}
+
+def post_card(x, L, cls="slide"):
+    b = BT[L]
+    img = x.get("img") or []
+    media = f'<img src="/posts/{e(img[0])}" alt="{e(x["n"])}" loading="lazy">' if img else (f'<a class="vidbox" href="{e(x["vid"])}" target="_blank" rel="noopener"><span>▶</span></a>' if x.get("vid") else "")
+    txt = x.get("txt_" + L) or x.get("txt_pl", "")
+    acts = ""
+    if x.get("tel"): acts += f'<a class="btn" href="tel:{re.sub(r"[^0-9+]", "", x["tel"])}">{b["call"]}</a>'
+    if x.get("vid"): acts += f'<a class="btn" href="{e(x["vid"])}" target="_blank" rel="noopener">{b["vid"]}</a>'
+    if x.get("link"): acts += f'<a class="btn" href="{e(x["link"])}" target="_blank" rel="noopener">{b["more"]}</a>'
+    until = f'<span class="until">{b["until"]} {x["until"][8:10]}.{x["until"][5:7]}</span>' if x.get("until") else ""
+    return f'<article class="{cls}">{media}<div class="pbody"><h3>{e(x["n"])}</h3><div class="meta">{e(x.get("t",""))} {until}</div><p>{e(txt)}</p><div class="acts">{acts}</div></div></article>'
+
+def invite_slides(L):
+    b = BT[L]
+    return (f'<article class="slide invite"><div class="pbody"><h3>{b["inv1t"]}</h3><p>{b["inv1"]}</p><div class="acts"><a class="btn gold" href="{POST_FORM_URL}" target="_blank" rel="noopener">{b["add"]}</a></div></div></article>'
+            f'<article class="slide invite alt"><div class="pbody"><h3>{b["inv2t"]}</h3><p>{b["inv2"]}</p><div class="acts"><a class="btn gold" href="{FORM_URL}" target="_blank" rel="noopener">{"Dodaj się za darmo →" if L=="pl" else "Add yourself for free →"}</a></div></div></article>')
+
+def board_section(L):
+    b = BT[L]
+    slides = "".join(post_card(x, L) for x in POSTS[:12]) + invite_slides(L)
+    return f"""<section class="board"><div class="boardhead"><div><h2>{b['h']}</h2><p>{b['sub']}</p></div><div class="bh-acts"><a href="{POST_FORM_URL}" target="_blank" rel="noopener">{b['add']}</a><a href="{b['path']}">{b['all']}</a></div></div>
+  <div class="carousel" data-carousel><button class="cbtn prev" type="button" aria-label="‹">‹</button><div class="track" data-live="slide" data-csv="{POSTS_CSV}" data-l="{L}">{slides}</div><button class="cbtn next" type="button" aria-label="›">›</button></div></section>"""
+
+def feat_section(L):
+    def tile(k, txt):
+        n = sum(1 for p in places if p["k"] == k)
+        return f'<a class="ftile" href="{url_cat(k, L)}" style="--c:{CAT[k]["c"]}"><h3>{e(CAT[k][L])}</h3><p>{txt}</p><span>{T[L]["places"](n) if n else ("Dodaj się jako pierwsza →" if L=="pl" else "Be the first to join →")}</span></a>'
+    if L == "pl":
+        return '<section class="feat">' + tile("kid", "Szkoły sobotnie, taniec, harcerstwo, sport i zajęcia dla całych rodzin.") + tile("dom", "Torty, szycie, makijaż, paznokcie, korepetycje, przebieranie się za Mikołaja: usługi robione w domu przez sąsiadki.") + '</section>'
+    return '<section class="feat">' + tile("kid", "Saturday schools, dance, scouts, sports and family activities.") + tile("dom", "Cakes, sewing, makeup, nails, tutoring and Santa visits, made at home by neighbors.") + '</section>'
+
+sitemap = []
+for L in ("pl", "en"):
+    t = T[L]; O = "en" if L == "pl" else "pl"
+    # strona główna
+    town_links = "".join(f'<a class="chip" href="{url_town(x, L)}">{e(x)} <small>{sum(1 for p in places if p["t"]==x)}</small></a>' for x in towns)
+    cat_links = "".join(f'<a class="chip" href="{url_cat(k, L)}"><span class="dot" style="background:{v["c"]}"></span>{e(v[L])}</a>' for k, v in CAT.items() if any(p["k"]==k for p in places) or k in INV)
+    body = f"""<main class="home">
+  <section class="hero"><h1>{'Załatwisz po polsku' if L=='pl' else 'Get it done in Polish'}</h1><p>{t['tag']}</p><p class="contactline">{'Przy większości miejsc telefon i strona, kontakt jednym kliknięciem.' if L=='pl' else 'Most places list a phone and website, so you can reach them in one click.'}</p><p class="addline">{'Brakuje Twojej usługi? Kliknij' if L=='pl' else 'Missing your service? Click'} <a href="{FORM_URL}" target="_blank" rel="noopener">{'„Dodaj firmę”' if L=='pl' else '“Add business”'}</a> {'i bądź na mapie. Nie musisz mieć dużej firmy, wystarczy, że robisz usługę po polsku.' if L=='pl' else 'and get on the map. You don’t need a big business, just a service you offer in Polish.'}</p></section>
+  {board_section(L)}
+  {feat_section(L)}
+  <section class="explore">
+    <div class="mapbox"><div id="map" role="region" aria-label="{t['nav_map']}"></div><p class="note">{t['approx'].replace('Pinezka na mapie jest orientacyjna.','Część pinezek jest orientacyjna, dokładny dojazd w Mapie Google przy każdym wpisie.') if L=='pl' else 'Some pins are approximate; use the Google Maps link on each listing for directions.'}</p></div>
+    <div class="side">
+      <input class="search" id="q" type="search" placeholder="{t['search']}" aria-label="{t['search']}">
+      <div class="chips" id="chips"></div>
+      <div class="row"><select id="town" aria-label="{t['all_towns']}"></select>
+        <label class="chk"><input type="checkbox" id="only"> {t['only']}</label><span class="count" id="count"></span></div>
+      <div class="list" id="list">{''.join(card(p, L) for p in places)}</div>
+    </div>
+  </section>
+  <section class="band" id="miasta"><h2>{t['towns_h']}</h2><div class="chips">{town_links}</div>
+    <h2 style="margin-top:22px">{t['category']}</h2><div class="chips">{cat_links}</div></section>
+</main>
+<script id="data" type="application/json">{mapdata(places, L)}</script>
+<script id="ui" type="application/json">{ui_json(L)}</script>
+<script src="/assets/leaflet.js" defer></script><script src="/assets/maplibre-gl.js" defer></script><script src="/assets/leaflet-maplibre-gl.js" defer></script>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Lingomap", "url": SITE + t["home"], "inLanguage": L, "description": t["tag"]}]
+    write(t["home"], page(L, t["title"], t["tag"], t["home"], body, T[O]["home"], map_needed=True, json_ld=ld))
+    sitemap.append(t["home"])
+
+    # podstrony miejsc
+    for p in places:
+        u = url_place(p, L)
+        rows = [(t["category"], f'<a href="{url_cat(p["k"], L)}">{e(CAT[p["k"]][L])}</a>'),
+                (t["address"], f'{e(p["a"])}, <a href="{url_town(p["t"], L)}">{e(p["t"])}</a>, NJ')]
+        if p["p"]: rows.append((t["phone"], f'<a href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>'))
+        if p["w"]: rows.append((t["www"], f'<a href="{e(p["w"])}" target="_blank" rel="noopener">{e(re.sub(r"^https?://(www\\.)?", "", p["w"]).rstrip("/"))}</a>'))
+        rows.append((t["langs"], f'<span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'))
+        if p["o"] and L == "pl": rows.append((t["note"], e(p["o"])))
+        notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] == "kid" else [])
+        title = f'{p["n"]}, {p["t"]} NJ | Lingomap'
+        desc = f'{p["s"][0 if L=="pl" else 1]}. {p["a"]}, {p["t"]}, NJ. ' + (t["ok"].capitalize() + "." if p["v"] else "")
+        body = f"""<main class="place" data-pid="{p['id']}">
+  <nav class="crumbs"><a href="{t['home']}">Lingomap</a> › <a href="{url_town(p['t'], L)}">{e(p['t'])}</a> › <a href="{url_cat(p['k'], L)}">{e(CAT[p['k']][L])}</a></nav>
+  <div class="pgrid">
+    <section class="pcard"><h1>{e(p['n'])}</h1><p class="sub">{e(p['s'][0 if L=='pl' else 1])}</p>
+      <dl>{''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in rows)}</dl>
+      <div class="acts big">{f'<a class="btn main" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{t["call"]}</a>' if p['p'] else ''}<a class="btn" href="{gmaps(p)}" target="_blank" rel="noopener">{t['gmaps']} ↗</a></div>
+      {share_block(L, u, p['n'])}
+      <p class="small">{' '.join(notes)}</p><p class="small">{t['report']}</p>
+    </section>
+    <div class="pmap"><div id="map" class="small-map" data-lat="{p['lat']}" data-lng="{p['lng']}" data-c="{CAT[p['k']]['c']}" aria-label="{t['nav_map']}"></div></div>
+  </div>
+  <p class="back"><a href="{url_town(p['t'], L)}">{t['see_town']} {e(p['t'])} →</a></p>
+</main>
+<script src="/assets/leaflet.js" defer></script><script src="/assets/maplibre-gl.js" defer></script><script src="/assets/leaflet-maplibre-gl.js" defer></script>"""
+        write(u, page(L, title, desc, u, body, url_place(p, O), map_needed=True, json_ld=[json_ld_place(p, L)]))
+        sitemap.append(u)
+
+    # miasta
+    for x in towns:
+        sub = [p for p in places if p["t"] == x]; u = url_town(x, L)
+        groups = "".join(f'<h2>{e(CAT[k][L])}</h2><div class="list">{"".join(card(p, L, False) for p in sub if p["k"]==k)}</div>' for k in CAT if any(p["k"]==k for p in sub))
+        h1 = (f"Po polsku w {x}" if L == "pl" else f"Polish-speaking services in {x}")
+        desc = (f"{t['places'](len(sub))} w {x}, NJ: " if L=="pl" else f"{t['places'](len(sub))} in {x}, NJ: ") + ", ".join(sorted({CAT[p['k']][L] for p in sub})) + "."
+        body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(x)}</nav>
+  <h1>{e(h1)}</h1><p class="sub">{e(desc)}</p>
+  <div class="tgrid"><div>{groups}</div><div class="pmap"><div id="map" class="small-map multi" aria-label="{t['nav_map']}"></div></div></div></main>
+<script id="data" type="application/json">{mapdata(sub, L)}</script>
+<script id="ui" type="application/json">{ui_json(L)}</script>
+<script src="/assets/leaflet.js" defer></script><script src="/assets/maplibre-gl.js" defer></script><script src="/assets/leaflet-maplibre-gl.js" defer></script>"""
+        write(u, page(L, f"{h1}, NJ | Lingomap", desc, u, body, url_town(x, O), map_needed=True,
+                      json_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": h1, "itemListElement": [{"@type": "ListItem", "position": i+1, "url": SITE + url_place(p, L), "name": p["n"]} for i, p in enumerate(sub)]}]))
+        sitemap.append(u)
+
+    # kategorie
+    for k in CAT:
+        sub = [p for p in places if p["k"] == k]
+        if not sub and k not in INV: continue
+        u = url_cat(k, L)
+        if k in ("doc", "den", "law"): h1 = (f"{CAT[k]['pl']} mówiący po polsku w New Jersey" if L == "pl" else f"Polish-speaking {CAT[k]['en'].lower()} in New Jersey")
+        else: h1 = (f"{CAT[k]['pl']}: po polsku w New Jersey" if L == "pl" else f"{CAT[k]['en']} in New Jersey, in Polish")
+        groups = "".join(f'<h2>{e(x)}</h2><div class="list">{"".join(card(p, L, False) for p in sub if p["t"]==x)}</div>' for x in towns if any(p["t"]==x for p in sub))
+        desc = f"{t['places'](len(sub))}: " + ", ".join(sorted({p['t'] for p in sub})) + "."
+        body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(CAT[k][L])}</nav>
+  <h1>{e(h1)}</h1><p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k=='kid' else ''}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
+  <div class="tgrid"><div>{groups}</div><div class="pmap"><div id="map" class="small-map multi" aria-label="{t['nav_map']}"></div></div></div></main>
+<script id="data" type="application/json">{mapdata(sub, L)}</script>
+<script id="ui" type="application/json">{ui_json(L)}</script>
+<script src="/assets/leaflet.js" defer></script><script src="/assets/maplibre-gl.js" defer></script><script src="/assets/leaflet-maplibre-gl.js" defer></script>"""
+        write(u, page(L, f"{h1} | Lingomap", desc, u, body, url_cat(k, O), map_needed=True))
+        sitemap.append(u)
+
+    # dla firm
+    u = url_biz(L)
+    body = open(f"templates/biz_{L}.html").read()
+    write(u, page(L, ("Dla firm" if L=="pl" else "For businesses") + " | Lingomap", ("Jak wygląda wpis i wyróżnienie na Lingomap." if L=="pl" else "Listings and featured listings on Lingomap."), u, body, url_biz(O)))
+    sitemap.append(u)
+
+# 404
+write("/404.html", page("pl", "Nie znaleziono | Lingomap", "Nie ma takiej strony.", "/404.html",
+      '<main class="town"><h1>Nie ma takiej strony</h1><p><a href="/">Wróć na mapę</a> · <a href="/en/">Back to the map</a></p></main>', "/en/"))
+
+# ---------- pliki dla AI, Google, telefonu ----------
+open(f"{OUT}/places.json", "w").write(json.dumps({"name": "Lingomap", "updated": TODAY, "license": "Business contact data from public sources; please link back to lingomap.net",
+     "places": [{"name": p["n"], "category": CAT[p["k"]]["en"], "address": p["a"], "town": p["t"], "state": "NJ", "phone": p["p"] or None, "website": p["w"] or None,
+                 "polish_confirmed": p["v"], "pin_approximate": p["approx"], "url_pl": SITE + url_place(p, "pl"), "url_en": SITE + url_place(p, "en")} for p in places]}, ensure_ascii=False, indent=1))
+
+llms = [f"# Lingomap\n\n> Lingomap ({SITE}) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools and kids activities in northern New Jersey (Clifton, Wallington, Garfield, Passaic, Linden and nearby).\n",
+        f"Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: {TODAY}.\n",
+        "## Data\n", f"- [All places as JSON]({SITE}/places.json): name, category, address, phone, whether Polish is confirmed\n",
+        "## Towns\n"] + [f"- [{x}]({SITE}{url_town(x, 'en')})\n" for x in towns] + ["\n## Categories\n"] + \
+       [f"- [{v['en']}]({SITE}{url_cat(k, 'en')})\n" for k, v in CAT.items() if any(p['k']==k for p in places)] + ["\n## Places\n"] + \
+       [f"- [{p['n']}]({SITE}{url_place(p, 'en')}): {p['s'][1]}, {p['t']}, NJ{' (speaks Polish)' if p['v'] else ' (Polish to be confirmed)'}\n" for p in places]
+open(f"{OUT}/llms.txt", "w").write("".join(llms))
+
+
+# --- strona podglądu wariantów mapy (nie w sitemap) ---
+_blk=open("mapy_block.js").read()
+_html="""<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Warianty mapy | Lingomap</title><link rel="stylesheet" href="/assets/maplibre-gl.css">
+<style>body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;background:#faf7f2;color:#3a3330}h1{font:600 26px Georgia,serif;margin:18px 16px 4px}p{margin:0 16px 14px;color:#6b625c}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;padding:0 16px 30px}.v{background:#fff;border:1px solid #e3d6c3;border-radius:14px;overflow:hidden}
+.v h2{font:600 18px Georgia,serif;margin:0;padding:10px 14px}.m{height:380px}.v a{display:block;padding:8px 14px 12px;color:#9a7440;font-weight:600;text-decoration:none}
+.pin{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.35)}</style></head><body>
+<h1>Warianty mapy</h1><p>Wybierz literę A, B, C albo D. Mapę można przesuwać i przybliżać.</p><div class="g" id="g"></div>
+<script src="/assets/maplibre-gl.js"></script><script>
+"""+_blk+r"""
+const pts=[[-74.1638,40.8584,'#e07b8a'],[-74.1179,40.8601,'#7fa8d9'],[-74.1235,40.8807,'#d9a0d6'],[-74.1335,40.8576,'#f0b47a'],[-74.2449,40.6340,'#e6a1b8'],[-74.1146,40.8726,'#e5cf6e'],[-74.1501,40.8810,'#8fc49b']];
+Object.keys(PAL).forEach(k=>{const d=document.createElement('div');d.className='v';d.innerHTML='<h2>'+k.toUpperCase()+' · '+PAL[k].n+'</h2><div class="m" id="m'+k+'"></div><a href="/?mapa='+k+'">Zobacz na całej stronie →</a>';document.getElementById('g').appendChild(d);
+ const g=new maplibregl.Map({container:'m'+k,style:'https://tiles.openfreemap.org/styles/liberty',center:[-74.14,40.84],zoom:11.3,attributionControl:{compact:true}});
+ let done=false;const run=()=>{if(done)return;done=true;tune(g,k)};
+ g.on('styledata',()=>{if(g.isStyleLoaded())run()});g.on('load',run);
+ pts.forEach(p=>{const e=document.createElement('div');e.className='pin';e.style.background=p[2];new maplibregl.Marker({element:e}).setLngLat([p[0],p[1]]).addTo(g)})});
+</script></body></html>"""
+write("/mapy/", _html)
+
+for L in ("pl", "en"):
+    b = BT[L]; O = "en" if L == "pl" else "pl"
+    items = "".join(post_card(x, L, "pcard") for x in POSTS) or ""
+    body = f"""<main class="band"><h1>{b['h']}</h1><p>{b['sub']}</p><p><a class="btn gold" href="{POST_FORM_URL}" target="_blank" rel="noopener">{b['add']}</a></p>
+<div class="pgrid" data-live="pcard" data-csv="{POSTS_CSV}" data-l="{L}">{items}{invite_slides(L).replace('class="slide', 'class="pcard')}</div></main>"""
+    write(b["path"], page(L, f'{b["h"]} | Lingomap', b["page_d"], b["path"], body, BT[O]["path"]))
+    sitemap.append(b["path"])
+if os.path.isdir("posts_img"): shutil.copytree("posts_img", os.path.join(OUT, "posts"), dirs_exist_ok=True)
+
+open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+     "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in sitemap) + "</urlset>\n")
+open(f"{OUT}/manifest.webmanifest", "w").write(json.dumps({"name": "Lingomap", "short_name": "Lingomap", "start_url": "/", "display": "standalone",
+     "background_color": "#f4ebdf", "theme_color": "#f4ebdf", "lang": "pl",
+     "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+               {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}, indent=1))
+open(f"{OUT}/sw.js", "w").write("""const C='lingomap-v10';
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['/','/en/'].map(u=>new Request(u,{cache:'reload'})))))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
+ if(r.mode==='navigate'){e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r).then(m=>m||caches.match('/'))));return}
+ e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r,{ignoreSearch:true})))});
+""")
+open(f"{OUT}/_headers", "w").write("/assets/*\n  Cache-Control: public, max-age=300\n/sw.js\n  Cache-Control: no-cache\n")
+print(len(places), "miejsc,", len(sitemap), "stron")

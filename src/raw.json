@@ -1,0 +1,1256 @@
+[
+ {
+  "k": "doc",
+  "n": "Dr Krystyna Szewczyk-Szczech",
+  "s": [
+   "Internista",
+   "Internal medicine"
+  ],
+  "a": "1033 Clifton Ave, Ste 210",
+  "t": "Clifton",
+  "o": "Clifton-Wallington Medical Group · także Garfield i Wallington",
+  "v": true,
+  "y": 40.8655,
+  "x": -74.157,
+  "p": "(973) 473-4400"
+ },
+ {
+  "k": "doc",
+  "n": "Dr Michał Dusza",
+  "s": [
+   "Medycyna rodzinna",
+   "Family medicine"
+  ],
+  "a": "1033 Clifton Ave",
+  "t": "Clifton",
+  "o": "także 60 Main Ave, Wallington",
+  "v": true,
+  "y": 40.8659,
+  "x": -74.1562,
+  "p": "(973) 473-4400"
+ },
+ {
+  "k": "doc",
+  "n": "Urszula Poweska",
+  "s": [
+   "Clifton Wallington Medical Group",
+   "Clifton Wallington Medical Group"
+  ],
+  "a": "1033 Clifton Ave, Ste 210",
+  "t": "Clifton",
+  "v": true,
+  "y": 40.865,
+  "x": -74.1577,
+  "p": "(973) 473-4400"
+ },
+ {
+  "k": "doc",
+  "n": "Dr Ewa Czyzewski",
+  "s": [
+   "Internista",
+   "Internal medicine"
+  ],
+  "a": "1033 Clifton Ave, Ste 108",
+  "t": "Clifton",
+  "o": "Linden Medical Group · także Linden",
+  "v": true,
+  "y": 40.8662,
+  "x": -74.158
+ },
+ {
+  "k": "doc",
+  "n": "Dr Piotr Huskowski",
+  "s": [
+   "Gastroenterolog",
+   "Gastroenterology"
+  ],
+  "a": "1005 Clifton Ave",
+  "t": "Clifton",
+  "o": "dwujęzyczny personel",
+  "v": true,
+  "y": 40.8642,
+  "x": -74.1588,
+  "p": "(973) 778-7882"
+ },
+ {
+  "k": "doc",
+  "n": "Dr Violetta Zaleska",
+  "s": [
+   "Alergolog",
+   "Allergy"
+  ],
+  "a": "970 Clifton Ave",
+  "t": "Clifton",
+  "o": "wieczory i soboty",
+  "v": false,
+  "y": 40.8628,
+  "x": -74.1595,
+  "p": "(973) 474-2505"
+ },
+ {
+  "k": "doc",
+  "n": "Dr Kinga Budnicka",
+  "s": [
+   "Internista",
+   "Internal medicine"
+  ],
+  "a": "600 Midland Ave, Ste 3",
+  "t": "Garfield",
+  "v": true,
+  "y": 40.8893,
+  "x": -74.1068,
+  "p": "(973) 365-4477"
+ },
+ {
+  "k": "doc",
+  "n": "Dr Tadeusz Pyz",
+  "s": [
+   "Medycyna rodzinna",
+   "Family medicine"
+  ],
+  "a": "379 Main Ave, Ste 3",
+  "t": "Wallington",
+  "p": "(973) 779-2277",
+  "o": "także hiszpański",
+  "v": true,
+  "y": 40.8549,
+  "x": -74.1047
+ },
+ {
+  "k": "doc",
+  "n": "Dr Chester Klimek, DPM",
+  "s": [
+   "Podiatra (stopy)",
+   "Podiatry"
+  ],
+  "a": "379 Main Ave, Ste 3",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8543,
+  "x": -74.104,
+  "p": "(201) 655-6617"
+ },
+ {
+  "k": "doc",
+  "n": "Dr Alicja Uczkowska",
+  "s": [
+   "Pediatra",
+   "Pediatrics"
+  ],
+  "a": "54 Plauderville Ave, Ste 3",
+  "t": "Garfield",
+  "p": "(973) 772-0262",
+  "o": "studia: Wrocław",
+  "v": false,
+  "y": 40.8872,
+  "x": -74.1128
+ },
+ {
+  "k": "doc",
+  "n": "Dr Christopha Rozdeba",
+  "s": [
+   "Pediatra",
+   "Pediatrics"
+  ],
+  "a": "42 Locust Ave",
+  "t": "Wallington",
+  "o": "Drs. C. Rozdeba & M. Lupinska · studia w Polsce",
+  "v": false,
+  "y": 40.8566,
+  "x": -74.1086,
+  "p": "(973) 777-0090"
+ },
+ {
+  "k": "doc",
+  "n": "Dr Stanisław Śliwowski",
+  "s": [
+   "Pediatra",
+   "Pediatrics"
+  ],
+  "a": "42 Locust Ave",
+  "t": "Wallington",
+  "p": "(973) 473-4033",
+  "v": false,
+  "y": 40.8561,
+  "x": -74.1079
+ },
+ {
+  "k": "den",
+  "n": "Dr Mariola Perkowska, DDS",
+  "s": [
+   "Dentystka, także dzieci",
+   "Dentist, incl. children"
+  ],
+  "a": "287 Parker Ave",
+  "t": "Clifton",
+  "p": "(973) 340-6886",
+  "w": "http://www.polskadentystka.com/",
+  "v": true,
+  "y": 40.8735,
+  "x": -74.145
+ },
+ {
+  "k": "den",
+  "n": "Dr Ewa Ciecierega, DMD",
+  "s": [
+   "Dentystka",
+   "Dentist"
+  ],
+  "a": "935 Allwood Rd",
+  "t": "Clifton",
+  "o": "EM Dental",
+  "v": false,
+  "y": 40.859,
+  "x": -74.1335,
+  "p": "(973) 928-5005"
+ },
+ {
+  "k": "pt",
+  "n": "ProSynergy Physical Therapy",
+  "s": [
+   "Fizjoterapia, rehabilitacja",
+   "Physical therapy, rehab"
+  ],
+  "a": "1033 Clifton Ave, Ste 207",
+  "t": "Clifton",
+  "o": "Agnieszka Mika, PT",
+  "v": true,
+  "y": 40.8647,
+  "x": -74.1555,
+  "p": "(973) 434-2161"
+ },
+ {
+  "k": "pt",
+  "n": "TheraPhysical",
+  "s": [
+   "Fizjoterapia",
+   "Physical therapy"
+  ],
+  "a": "259 Paterson Ave",
+  "t": "Wallington",
+  "o": "Magdalena Buczek, DPT · także Garfield",
+  "v": false,
+  "y": 40.8582,
+  "x": -74.1142,
+  "p": "(973) 315-1106"
+ },
+ {
+  "k": "cat",
+  "n": "Piast Meats & Provisions „Zamek”",
+  "s": [
+   "Polskie delikatesy i catering: przyjęcia na miejscu, polskie dania na imprezy",
+   "Polish deli and catering, on-site parties"
+  ],
+  "a": "1 Passaic St",
+  "t": "Garfield",
+  "v": true,
+  "y": 40.8768,
+  "x": -74.1108,
+  "p": "(973) 614-1315",
+  "w": "https://www.piast.com/"
+ },
+ {
+  "k": "shop",
+  "n": "Piast Polish Deli",
+  "s": [
+   "Polski sklep i deli",
+   "Polish deli & grocery"
+  ],
+  "a": "800 River Dr",
+  "t": "Garfield",
+  "p": "(973) 340-4722",
+  "v": true,
+  "y": 40.8842,
+  "x": -74.1163,
+  "w": "https://www.piast.com/"
+ },
+ {
+  "k": "shop",
+  "n": "Bratek Deli",
+  "s": [
+   "Polskie i słowiańskie produkty",
+   "Polish & Slavic food"
+  ],
+  "a": "75 River Dr",
+  "t": "Garfield",
+  "v": true,
+  "y": 40.8775,
+  "x": -74.114,
+  "p": "(973) 732-5134"
+ },
+ {
+  "k": "shop",
+  "n": "Krakus Foods",
+  "s": [
+   "Polskie deli, piekarnia",
+   "Polish deli, bakery"
+  ],
+  "a": "125 River Dr",
+  "t": "Garfield",
+  "v": true,
+  "y": 40.8783,
+  "x": -74.1148,
+  "p": "(973) 777-8200"
+ },
+ {
+  "k": "shop",
+  "n": "Adam's Food Market",
+  "s": [
+   "Polski rzeźnik i deli",
+   "Polish butcher & deli"
+  ],
+  "a": "168 Maple Ave",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8528,
+  "x": -74.1062
+ },
+ {
+  "k": "bank",
+  "n": "Polish & Slavic FCU (Wallington)",
+  "s": [
+   "Polska unia kredytowa",
+   "Polish credit union"
+  ],
+  "a": "375 Paterson Ave",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8602,
+  "x": -74.113,
+  "p": "(201) 531-1430",
+  "w": "https://www.psfcu.com/"
+ },
+ {
+  "k": "kid",
+  "n": "Polska Szkoła im. św. Stanisława Kostki",
+  "s": [
+   "Polska szkoła: język, historia, tradycje",
+   "Polish school: language, history"
+  ],
+  "a": "127 Paterson Ave (parafia Most Sacred Heart)",
+  "t": "Wallington",
+  "p": "(973) 778-7405",
+  "o": "telefon parafii",
+  "v": true,
+  "y": 40.8536,
+  "x": -74.1135
+ },
+ {
+  "k": "kid",
+  "n": "Związek Podhalan – Polish Highlanders Alliance of NJ",
+  "s": [
+   "Dziecięcy zespół „Podhalanie”",
+   "Kids folk group „Podhalanie”"
+  ],
+  "a": "1476 Van Houten Ave",
+  "t": "Clifton",
+  "o": "sprawdzić, czy prowadzą zapisy",
+  "v": false,
+  "y": 40.8482,
+  "x": -74.17
+ },
+ {
+  "k": "kid",
+  "n": "Wallington Cub Scout Pack 67",
+  "s": [
+   "Harcerstwo (Cub Scouts), klasy 1–5, po angielsku",
+   "Cub Scouts, grades 1–5"
+  ],
+  "a": "Wallington Civic Center",
+  "t": "Wallington",
+  "o": "piątki 19:00 · sprawdzić aktualność",
+  "v": false,
+  "y": 40.8522,
+  "x": -74.109
+ },
+ {
+  "k": "doc",
+  "n": "Dr Dariusz Nowak",
+  "s": [
+   "Endokrynolog, internista",
+   "Endocrinology, internal medicine"
+  ],
+  "a": "515 N Wood Ave, Ste 302",
+  "t": "Linden",
+  "p": "(908) 925-3300",
+  "o": "Linden Medical Group",
+  "v": true,
+  "y": 40.629,
+  "x": -74.2475
+ },
+ {
+  "k": "doc",
+  "n": "Dr Ewa Czyzewski",
+  "s": [
+   "Internista",
+   "Internal medicine"
+  ],
+  "a": "515 N Wood Ave, Ste 302",
+  "t": "Linden",
+  "p": "(908) 925-3300",
+  "o": "Linden Medical Group · także Clifton",
+  "v": true,
+  "y": 40.6294,
+  "x": -74.2469
+ },
+ {
+  "k": "doc",
+  "n": "Dr Zygmunt Wawrzyniak",
+  "s": [
+   "Lekarz (specjalizacja do potwierdzenia)",
+   "Physician"
+  ],
+  "a": "911 N Wood Ave",
+  "t": "Linden",
+  "o": "także rosyjski",
+  "v": true,
+  "y": 40.6346,
+  "x": -74.2514,
+  "p": "(908) 925-7425"
+ },
+ {
+  "k": "doc",
+  "n": "Dr Jacek Grzybowski",
+  "s": [
+   "Pediatra",
+   "Pediatrics"
+  ],
+  "a": "812 N Wood Ave, Ste 201",
+  "t": "Linden",
+  "p": "(908) 587-9611",
+  "o": "studia: Kraków (UJ)",
+  "v": true,
+  "y": 40.6332,
+  "x": -74.2496
+ },
+ {
+  "k": "doc",
+  "n": "Borowski & Borowski MDs",
+  "s": [
+   "Internista",
+   "Internal medicine"
+  ],
+  "a": "812 N Wood Ave, Ste 101",
+  "t": "Linden",
+  "p": "(908) 486-3366",
+  "o": "m.in. Dr Jolanta Kibilska-Borowski",
+  "v": true,
+  "y": 40.6327,
+  "x": -74.2503
+ },
+ {
+  "k": "doc",
+  "n": "HMH Pulmonology & Internal Medicine",
+  "s": [
+   "Pulmonolog, internista",
+   "Pulmonology, internal medicine"
+  ],
+  "a": "812 N Wood Ave",
+  "t": "Linden",
+  "o": "personel mówi m.in. po polsku",
+  "v": true,
+  "y": 40.6337,
+  "x": -74.249
+ },
+ {
+  "k": "pt",
+  "n": "ProSynergy Physical Therapy",
+  "s": [
+   "Fizjoterapia, rehabilitacja",
+   "Physical therapy, rehab"
+  ],
+  "a": "45 South Ave W, Ste 101",
+  "t": "Cranford",
+  "p": "(908) 709-7300",
+  "o": "Agnieszka Mika, PT · także Clifton",
+  "v": true,
+  "y": 40.656,
+  "x": -74.3045
+ },
+ {
+  "k": "shop",
+  "n": "Pulaski Meat Products",
+  "s": [
+   "Polskie wędliny i deli",
+   "Polish meats & deli"
+  ],
+  "a": "123 N Wood Ave",
+  "t": "Linden",
+  "v": true,
+  "y": 40.624,
+  "x": -74.244,
+  "p": "(908) 925-5380"
+ },
+ {
+  "k": "shop",
+  "n": "Syrena Polish Deli",
+  "s": [
+   "Polskie deli, piekarnia, obiady",
+   "Polish deli, bakery, hot food"
+  ],
+  "a": "1117 W St Georges Ave",
+  "t": "Linden",
+  "o": "od 2001",
+  "v": true,
+  "y": 40.6115,
+  "x": -74.267,
+  "p": "(908) 486-0677",
+  "w": "http://www.syrenapolishdeli.com/"
+ },
+ {
+  "k": "shop",
+  "n": "Polonez Deli",
+  "s": [
+   "Polskie deli",
+   "Polish deli"
+  ],
+  "a": "225 W St Georges Ave",
+  "t": "Linden",
+  "v": true,
+  "y": 40.6206,
+  "x": -74.251
+ },
+ {
+  "k": "shop",
+  "n": "Żabka Polska",
+  "s": [
+   "Polski sklep",
+   "Polish store"
+  ],
+  "a": "333 W St Georges Ave",
+  "t": "Linden",
+  "v": true,
+  "y": 40.6194,
+  "x": -74.2532
+ },
+ {
+  "k": "kid",
+  "n": "Polska Szkoła im. Karola Wojtyły",
+  "s": [
+   "Polska szkoła",
+   "Polish school"
+  ],
+  "a": "Linden (adres do potwierdzenia)",
+  "t": "Linden",
+  "o": "pinezka przy parafii św. Teresy",
+  "v": true,
+  "y": 40.6248,
+  "x": -74.2368
+ },
+ {
+  "k": "kid",
+  "n": "Polska Szkoła Dokształcająca im. Kazimierza Pułaskiego",
+  "s": [
+   "Polska szkoła sobotnia",
+   "Polish Saturday school"
+  ],
+  "a": "Garfield (adres do potwierdzenia)",
+  "t": "Garfield",
+  "o": "pinezka orientacyjna",
+  "v": true,
+  "y": 40.881,
+  "x": -74.113
+ },
+ {
+  "k": "kid",
+  "n": "Polska Szkoła Jagiellonów",
+  "s": [
+   "Polska szkoła sobotnia",
+   "Polish Saturday school"
+  ],
+  "a": "Passaic (adres do potwierdzenia)",
+  "t": "Passaic",
+  "o": "sprawdzić, czy nadal działa · pinezka orientacyjna",
+  "v": false,
+  "y": 40.857,
+  "x": -74.13
+ },
+ {
+  "k": "kid",
+  "n": "Polska Szkoła św. Michała",
+  "s": [
+   "Polska szkoła sobotnia",
+   "Polish Saturday school"
+  ],
+  "a": "Lyndhurst (przy parafii św. Michała, adres do potwierdzenia)",
+  "t": "Lyndhurst",
+  "v": true,
+  "y": 40.812,
+  "x": -74.124
+ },
+ {
+  "k": "kid",
+  "n": "Szkoła im. Mikołaja Kopernika",
+  "s": [
+   "Polska szkoła sobotnia",
+   "Polish Saturday school"
+  ],
+  "a": "Mahwah (adres do potwierdzenia)",
+  "t": "Mahwah",
+  "v": true,
+  "y": 41.0887,
+  "x": -74.1438
+ },
+ {
+  "k": "kid",
+  "n": "PSD im. św. Kazimierza Królewicza",
+  "s": [
+   "Polska szkoła sobotnia, klasy K–8",
+   "Polish Saturday school, grades K–8"
+  ],
+  "a": "Newark (adres do potwierdzenia)",
+  "t": "Newark",
+  "p": "(973) 342-7289",
+  "v": true,
+  "y": 40.7357,
+  "x": -74.1724
+ },
+ {
+  "k": "kid",
+  "n": "Polska Szkoła im. Władysława Reymonta",
+  "s": [
+   "Polska szkoła sobotnia",
+   "Polish Saturday school"
+  ],
+  "a": "Bayonne (adres do potwierdzenia)",
+  "t": "Bayonne",
+  "o": "działa od ponad 30 lat",
+  "v": true,
+  "y": 40.6687,
+  "x": -74.1143
+ },
+ {
+  "k": "fest",
+  "n": "Polish Festival – Linden",
+  "s": [
+   "Festyn rodzinny, atrakcje dla dzieci (wrzesień)",
+   "Family festival, kids activities (September)"
+  ],
+  "a": "301 N Wood Ave (przed ratuszem)",
+  "t": "Linden",
+  "o": "wydarzenie coroczne · wstęp wolny · data do potwierdzenia",
+  "v": true,
+  "y": 40.6265,
+  "x": -74.2455
+ },
+ {
+  "k": "fest",
+  "n": "35. Finał WOŚP – Garfield",
+  "s": [
+   "Wydarzenie rodzinne: 35. Finał WOŚP w Polsce 31 stycznia 2027; w NJ zwykle w ten sam weekend",
+   "Family charity event: 35th WOŚP finale, Jan 31, 2027 in Poland; NJ events usually the same weekend"
+  ],
+  "a": "Garfield (miejsce do potwierdzenia)",
+  "t": "Garfield",
+  "o": "31.01.2027 (Polska) · data i miejsce w NJ do potwierdzenia · pinezka orientacyjna",
+  "v": true,
+  "y": 40.883,
+  "x": -74.11
+ },
+ {
+  "k": "law",
+  "n": "Teofil Głębocki, Polish Lawyer's Office",
+  "s": [
+   "Adwokat, sprawy w Polsce i USA",
+   "Attorney, Polish & US matters"
+  ],
+  "a": "19 Rodgers Pl",
+  "t": "Clifton",
+  "v": true,
+  "y": 40.8742,
+  "x": -74.1585,
+  "q": true,
+  "p": "(973) 977-2271",
+  "w": "http://www.polishlaw.us/",
+  "o": "na liście polskojęzycznych adwokatów Konsulatu RP"
+ },
+ {
+  "k": "law",
+  "n": "Welt & Kuzemczak, LLC",
+  "s": [
+   "Kancelaria, nieruchomości",
+   "Law firm, real estate"
+  ],
+  "a": "990 Clifton Ave, 2 piętro",
+  "t": "Clifton",
+  "v": true,
+  "y": 40.8662,
+  "x": -74.1552,
+  "q": true,
+  "p": "(973) 773-9800",
+  "o": "na liście polskojęzycznych adwokatów Konsulatu RP"
+ },
+ {
+  "k": "law",
+  "n": "Kiczek & Rachinsky, LLC",
+  "s": [
+   "Kancelaria, spadki, nieruchomości",
+   "Law firm, estates, real estate"
+  ],
+  "a": "29 W 8th St",
+  "t": "Bayonne",
+  "v": true,
+  "y": 40.6652,
+  "x": -74.1142,
+  "q": true,
+  "p": "(201) 437-8787",
+  "w": "http://www.kiczeklaw.com/",
+  "o": "na liście polskojęzycznych adwokatów Konsulatu RP"
+ },
+ {
+  "k": "law",
+  "n": "G. Michael Brucki, Esq.",
+  "s": [
+   "Adwokat, sprawy karne",
+   "Attorney, criminal cases"
+  ],
+  "a": "911 N Wood Ave",
+  "t": "Linden",
+  "v": false,
+  "y": 40.6392,
+  "x": -74.2428,
+  "q": true,
+  "p": "(866) 627-8254",
+  "w": "http://www.bruckilaw.com/"
+ },
+ {
+  "k": "tax",
+  "n": "Pol Tax LLC",
+  "s": [
+   "Podatki, ITIN",
+   "Tax preparation, ITIN"
+  ],
+  "a": "795 Clifton Ave",
+  "t": "Clifton",
+  "v": true,
+  "y": 40.8712,
+  "x": -74.1522,
+  "q": true,
+  "p": "(973) 546-3333",
+  "o": "agent akceptujący IRS"
+ },
+ {
+  "k": "tax",
+  "n": "Polskie Biuro",
+  "s": [
+   "Podatki, sprawy urzędowe",
+   "Taxes, paperwork"
+  ],
+  "a": "130 Locust Ave",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8576,
+  "x": -74.1074,
+  "q": true,
+  "p": "(973) 777-7711"
+ },
+ {
+  "k": "travel",
+  "n": "Polamer, Wallington",
+  "s": [
+   "Bilety do Polski, paczki",
+   "Flights to Poland, parcels"
+  ],
+  "a": "130 Main Ave",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8492,
+  "x": -74.1055,
+  "q": true,
+  "p": "(973) 779-6613"
+ },
+ {
+  "k": "travel",
+  "n": "Wawel Travel",
+  "s": [
+   "Biuro podróży, podatki, przekazy pieniężne",
+   "Travel, taxes, money transfers"
+  ],
+  "a": "445 N Wood Ave",
+  "t": "Linden",
+  "v": true,
+  "y": 40.6276,
+  "x": -74.2446,
+  "q": true,
+  "p": "(732) 609-2163"
+ },
+ {
+  "k": "bank",
+  "n": "Polish & Slavic FCU (Garfield)",
+  "s": [
+   "Polska unia kredytowa",
+   "Polish credit union"
+  ],
+  "a": "75 River Dr",
+  "t": "Garfield",
+  "v": true,
+  "y": 40.8777,
+  "x": -74.1144,
+  "q": true,
+  "p": "(973) 777-4234",
+  "w": "https://www.psfcu.com/"
+ },
+ {
+  "k": "bank",
+  "n": "Polish & Slavic FCU (Clifton)",
+  "s": [
+   "Polska unia kredytowa",
+   "Polish credit union"
+  ],
+  "a": "990 Clifton Ave",
+  "t": "Clifton",
+  "v": true,
+  "y": 40.8664,
+  "x": -74.1556,
+  "q": true,
+  "p": "(973) 472-4404",
+  "w": "https://www.psfcu.com/"
+ },
+ {
+  "k": "bank",
+  "n": "Polish & Slavic FCU (Linden)",
+  "s": [
+   "Polska unia kredytowa",
+   "Polish credit union"
+  ],
+  "a": "619 W Edgar Rd",
+  "t": "Linden",
+  "v": true,
+  "y": 40.6207,
+  "x": -74.2523,
+  "q": true,
+  "p": "(908) 862-6448",
+  "w": "https://www.psfcu.com/"
+ },
+ {
+  "k": "food",
+  "n": "Tatra Haus",
+  "s": [
+   "Restauracja góralska",
+   "Polish Highlander restaurant"
+  ],
+  "a": "115 Main Ave",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8482,
+  "x": -74.1058,
+  "q": true,
+  "p": "(201) 393-2400",
+  "w": "https://www.tatra-haus.com/"
+ },
+ {
+  "k": "food",
+  "n": "Krakus Restaurant",
+  "s": [
+   "Polska restauracja, bar",
+   "Polish restaurant & bar"
+  ],
+  "a": "208 Main Ave",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8506,
+  "x": -74.1051,
+  "q": true,
+  "p": "(973) 779-1922"
+ },
+ {
+  "k": "food",
+  "n": "Wallington Exchange",
+  "s": [
+   "Restauracja i sala na przyjęcia",
+   "Restaurant & banquet hall"
+  ],
+  "a": "365 Main Ave",
+  "t": "Wallington",
+  "v": false,
+  "y": 40.8544,
+  "x": -74.1046,
+  "q": true,
+  "p": "(973) 472-5457"
+ },
+ {
+  "k": "cake",
+  "n": "Banas Bakery",
+  "s": [
+   "Polska piekarnia",
+   "Polish bakery"
+  ],
+  "a": "84 Wallington Ave",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8536,
+  "x": -74.1104,
+  "q": true,
+  "p": "(973) 779-2165"
+ },
+ {
+  "k": "food",
+  "n": "Homemade Pirogi",
+  "s": [
+   "Pierogi, 18 rodzajów",
+   "Pierogi, 18 kinds"
+  ],
+  "a": "295 Main Ave",
+  "t": "Clifton",
+  "v": false,
+  "y": 40.8668,
+  "x": -74.1296,
+  "q": true
+ },
+ {
+  "k": "cake",
+  "n": "Polonia Bakery",
+  "s": [
+   "Polska piekarnia, pączki",
+   "Polish bakery, pączki"
+  ],
+  "a": "204 Monroe St",
+  "t": "Passaic",
+  "v": false,
+  "y": 40.8606,
+  "x": -74.1218,
+  "q": true
+ },
+ {
+  "k": "church",
+  "n": "Most Sacred Heart of Jesus",
+  "s": [
+   "Msze po polsku codziennie",
+   "Daily Mass in Polish"
+  ],
+  "a": "127 Paterson Ave",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8594,
+  "x": -74.1066,
+  "q": true,
+  "p": "(973) 778-7405",
+  "w": "https://mshchurch.com/"
+ },
+ {
+  "k": "church",
+  "n": "St. Joseph (Św. Józefa)",
+  "s": [
+   "Msze po polsku, parafia od 1892",
+   "Polish Mass, parish since 1892"
+  ],
+  "a": "7 Parker Ave",
+  "t": "Passaic",
+  "v": true,
+  "y": 40.8611,
+  "x": -74.1226,
+  "q": true,
+  "p": "(973) 473-2822",
+  "w": "https://stjosephrcpassaic.org/"
+ },
+ {
+  "k": "church",
+  "n": "St. Stanislaus Kostka",
+  "s": [
+   "Polska parafia",
+   "Polish parish"
+  ],
+  "a": "184 Ray St",
+  "t": "Garfield",
+  "v": true,
+  "y": 40.8795,
+  "x": -74.1088,
+  "q": true,
+  "p": "(973) 772-7922"
+ },
+ {
+  "k": "church",
+  "n": "St. John Kanty",
+  "s": [
+   "Polska parafia",
+   "Polish parish"
+  ],
+  "a": "49 Speer Ave",
+  "t": "Clifton",
+  "v": false,
+  "y": 40.8648,
+  "x": -74.1418,
+  "q": true,
+  "p": "(973) 779-4102",
+  "w": "http://www.saintjohnkanty.org/"
+ },
+ {
+  "k": "church",
+  "n": "St. Theresa (Św. Teresy)",
+  "s": [
+   "Msze po polsku, Sanktuarium św. Jana Pawła II",
+   "Polish Mass, St. John Paul II Shrine"
+  ],
+  "a": "131 E Edgar Rd",
+  "t": "Linden",
+  "v": true,
+  "y": 40.6262,
+  "x": -74.2377,
+  "q": true,
+  "p": "(908) 862-1116",
+  "w": "https://www.sttheresalinden.com/"
+ },
+ {
+  "k": "fun",
+  "n": "Krowicki McCracken Funeral Home",
+  "s": [
+   "Dom pogrzebowy, obsługa po polsku",
+   "Funeral home, Polish-speaking staff"
+  ],
+  "a": "2124 E St Georges Ave",
+  "t": "Linden",
+  "v": true,
+  "y": 40.6366,
+  "x": -74.2276,
+  "q": true,
+  "p": "(908) 352-9190",
+  "w": "https://www.krowickifuneralhome.com/"
+ },
+ {
+  "k": "fun",
+  "n": "Kamienski Funeral Homes",
+  "s": [
+   "Dom pogrzebowy",
+   "Funeral home"
+  ],
+  "a": "106 Locust Ave",
+  "t": "Wallington",
+  "v": false,
+  "y": 40.8572,
+  "x": -74.1081,
+  "q": true,
+  "p": "(973) 779-1967"
+ },
+ {
+  "k": "fun",
+  "n": "Warner-Wozniak Funeral Service",
+  "s": [
+   "Dom pogrzebowy",
+   "Funeral home"
+  ],
+  "a": "80 Midland Ave",
+  "t": "Wallington",
+  "v": false,
+  "y": 40.8616,
+  "x": -74.1036,
+  "q": true,
+  "p": "(973) 779-4664"
+ },
+ {
+  "k": "sal",
+  "n": "Evolution European Beauty Salon",
+  "s": [
+   "Fryzjer i kosmetyka",
+   "Hair & beauty salon"
+  ],
+  "a": "51 Passaic St",
+  "t": "Garfield",
+  "v": true,
+  "y": 40.8771,
+  "x": -74.1086,
+  "q": true,
+  "p": "(973) 773-4360",
+  "o": "fryzjerka Danuta mówi po polsku"
+ },
+ {
+  "k": "sal",
+  "n": "Prestige European Salon & Spa",
+  "s": [
+   "Polski fryzjer, salon i spa",
+   "Polish hair salon & spa"
+  ],
+  "a": "2343 St Georges Ave",
+  "t": "Rahway",
+  "v": true,
+  "y": 40.6113,
+  "x": -74.2768,
+  "q": true,
+  "o": "„Polski Fryzjer NJ”"
+ },
+ {
+  "k": "sal",
+  "n": "Salon Enessa",
+  "s": [
+   "Fryzjer, paznokcie",
+   "Hair & nails"
+  ],
+  "a": "160 Lanza Ave",
+  "t": "Garfield",
+  "v": false,
+  "y": 40.8838,
+  "x": -74.1052,
+  "q": true,
+  "o": "zespół z Europy Wschodniej"
+ },
+ {
+  "k": "sal",
+  "n": "La Salon",
+  "s": [
+   "Salon fryzjerski",
+   "Hair salon"
+  ],
+  "a": "70 Outwater Ln #3",
+  "t": "Garfield",
+  "v": true,
+  "y": 40.8842,
+  "x": -74.0988,
+  "q": true
+ },
+ {
+  "k": "sal",
+  "n": "Monika Mazurkiewicz European Nail Art Studio",
+  "s": [
+   "Paznokcie, stylizacja",
+   "Nails, nail art"
+  ],
+  "a": "42 Locust Ave #4",
+  "t": "Wallington",
+  "v": true,
+  "y": 40.8566,
+  "x": -74.1087,
+  "q": true
+ },
+ {
+  "k": "pre",
+  "n": "Goldilocks Children Learning Center",
+  "s": [
+   "Polsko-amerykańskie przedszkole i żłobek, 6 mies.–13 lat; w soboty polski program „Studio Uśmiech”",
+   "Polish-American preschool and daycare, 6 mo–13 yrs; Polish Saturday program"
+  ],
+  "a": "259 Paterson Ave",
+  "t": "Wallington",
+  "o": "pon–pt 7:00–18:00 · druga placówka w Rutherford",
+  "v": true,
+  "y": 40.8492,
+  "x": -74.1122,
+  "q": true,
+  "p": "973-777-4730"
+ },
+ {
+  "k": "pre",
+  "n": "Goldilocks Learning Center – Rutherford",
+  "s": [
+   "Polsko-amerykańskie przedszkole i żłobek",
+   "Polish-American preschool and daycare"
+  ],
+  "a": "110 Jackson Ave",
+  "t": "Rutherford",
+  "o": "Ta sama sieć co Goldilocks w Wallington",
+  "v": true,
+  "y": 40.8262,
+  "x": -74.104,
+  "q": true,
+  "p": "973-777-4730"
+ },
+ {
+  "k": "pre",
+  "n": "Happy Times Daycare",
+  "s": [
+   "Przedszkole dla polskojęzycznych dzieci, od 2,5 roku",
+   "Preschool for Polish-speaking families, from 2.5 yrs"
+  ],
+  "a": "62 Lanza Ave",
+  "t": "Garfield",
+  "o": "pon–pt 7:00–17:00",
+  "v": true,
+  "y": 40.8738,
+  "x": -74.1041,
+  "q": true,
+  "p": "(201) 615-9740"
+ },
+ {
+  "k": "party",
+  "n": "PolStar DJs",
+  "s": [
+   "DJ na wesela i imprezy, prowadzenie po polsku i angielsku, oczepiny",
+   "Wedding & party DJ, bilingual Polish/English MC"
+  ],
+  "a": "Dojazd na imprezę",
+  "t": "Saddle Brook",
+  "o": "Muzyka polska i amerykańska, oświetlenie",
+  "v": true,
+  "y": 40.899,
+  "x": -74.0926,
+  "q": true,
+  "w": "https://www.weddingwire.com/biz/polstardjs-saddle-brook/3826c9fcc7e6deee.html"
+ },
+ {
+  "k": "party",
+  "n": "Alpine Entertainment",
+  "s": [
+   "DJ na polsko-amerykańskie wesela i przyjęcia",
+   "DJ for Polish-American weddings and parties"
+  ],
+  "a": "Dojazd na imprezę",
+  "t": "Elmwood Park",
+  "o": "Prowadzenie po polsku i angielsku",
+  "v": true,
+  "y": 40.904,
+  "x": -74.1185,
+  "q": true,
+  "w": "https://www.weddingwire.com/biz/alpine-entertainment-dj-photo-booth-elmwood-park/b2ecbd344112d3fb.html"
+ },
+ {
+  "k": "flow",
+  "n": "LadyslipperPosy Floral Couture",
+  "s": [
+   "Kwiaty na wesela i uroczystości, dekoracje sali",
+   "Wedding & event florist, Polish spoken"
+  ],
+  "a": "55 Passaic Ave",
+  "t": "West Caldwell",
+  "o": "Wesela, chrzciny, komunie",
+  "v": true,
+  "y": 40.8407,
+  "x": -74.301,
+  "q": true,
+  "p": "(856) 823-3201",
+  "w": "https://www.ladyslipperposy.com"
+ },
+ {
+  "k": "build",
+  "n": "Puzio Brothers LLC",
+  "s": [
+   "Kontraktor: remonty, łazienki, budowa. Obsługa po polsku do potwierdzenia",
+   "General contractor, remodeling. Polish service to be confirmed"
+  ],
+  "a": "32 1st St",
+  "t": "Wallington",
+  "o": "Licencja Home Improvement w NJ",
+  "v": false,
+  "y": 40.8555,
+  "x": -74.109,
+  "q": true,
+  "p": "(201) 835-8789"
+ },
+ {
+  "k": "fest",
+  "n": "Sylwester z DJ-em Kubaskiem – Wallington",
+  "s": [
+   "Polska zabawa sylwestrowa, 31 grudnia 2026",
+   "Polish New Year's Eve party, Dec 31, 2026"
+  ],
+  "a": "Knights of Columbus, 67 Hathaway St",
+  "t": "Wallington",
+  "o": "31.12.2026 · wejście od 17:00 · bilety u organizatora",
+  "v": true,
+  "q": true,
+  "y": 40.8531,
+  "x": -74.1118
+ },
+ {
+  "k": "fest",
+  "n": "Piotr Rubik – koncert świąteczny, Newark",
+  "s": [
+   "Koncert kolęd i piosenek świątecznych, 8 stycznia 2027",
+   "Polish Christmas concert, Jan 8, 2027"
+  ],
+  "a": "Parafia św. Kazimierza, 91 Pulaski St",
+  "t": "Newark",
+  "o": "8.01.2027 · godz. 20:00 · bilety u organizatora",
+  "v": true,
+  "q": true,
+  "y": 40.7287,
+  "x": -74.1533
+ }
+]
