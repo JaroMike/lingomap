@@ -1,3 +1,4 @@
+function leadBold(t){var m=[' – ',' - ','. '];for(var k=0;k<m.length;k++){var i=t.indexOf(m[k]);if(i>0&&i<=70)return '<b>'+t.slice(0,i)+'</b>'+t.slice(i)}return t}
 (()=>{
 'use strict';
 if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));

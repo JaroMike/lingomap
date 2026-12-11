@@ -90,6 +90,13 @@ T = {
         "langs": "Languages", "address": "Address", "phone": "Phone", "note": "Notes", "category": "Category"},
 }
 
+def lead_bold(t):
+    """Pogrubia początek posta (do pierwszego ' – ' albo kropki), np. datę i godzinę."""
+    for sep in (' – ', ' - ', '. '):
+        i=t.find(sep)
+        if 0<i<=70: return '<b>'+t[:i]+'</b>'+t[i:]
+    return t
+
 def slugify(s):
     s = unicodedata.normalize("NFKD", s.replace("ł", "l").replace("Ł", "L"))
     s = "".join(c for c in s if not unicodedata.combining(c)).lower()
@@ -177,7 +184,7 @@ def card(p, L, show_town=True):
     thumb = f'<img class="cthumb" src="/zdjecia/{e(p["img"][0])}" alt="{e(p["n"])}" loading="lazy">' if p["f"] and p["img"] else ""
     return f"""<article class="card{' feat-on' if p['f'] else ''}" data-id="{p['id']}">{thumb}
   <h3><a href="{url_place(p, L)}">{e(p['n'])}</a></h3>
-  <div class="meta">{e(p['s'][0 if L=='pl' else 1])} · {e(p['a'])}{', ' + e(p['t']) if show_town else ''}</div>
+  <div class="meta"><b>{e(p['s'][0 if L=='pl' else 1])}</b> · {e(p['a'])}{', ' + e(p['t']) if show_town else ''}</div>
   <div class="tags">{tags}</div>
   <div class="acts"><a href="{gmaps(p)}" target="_blank" rel="noopener">{t['gmaps']} ↗</a>{phone}</div>
 </article>"""
@@ -252,7 +259,7 @@ def post_card(x, L, cls="slide"):
     if x.get("vid"): acts += f'<a class="btn" href="{e(x["vid"])}" target="_blank" rel="noopener">{b["vid"]}</a>'
     if x.get("link"): acts += f'<a class="btn" href="{e(x["link"])}" target="_blank" rel="noopener">{b["more"]}</a>'
     until = f'<span class="until">{b["until"]} {x["until"][8:10]}.{x["until"][5:7]}</span>' if x.get("until") else ""
-    return f'<article class="{cls}">{media}<div class="pbody"><h3>{e(x["n"])}</h3><div class="meta">{e(x.get("t",""))} {until}</div><p>{e(txt)}</p><div class="acts">{acts}</div></div></article>'
+    return f'<article class="{cls}">{media}<div class="pbody"><h3>{e(x["n"])}</h3><div class="meta">{e(x.get("t",""))} {until}</div><p>{lead_bold(e(txt))}</p><div class="acts">{acts}</div></div></article>'
 
 def invite_slides(L):
     b = BT[L]
