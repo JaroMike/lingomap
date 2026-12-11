@@ -55,7 +55,7 @@ CAT = {
 CAT = {k: CAT[k] for k in ["school", "kid", "dom", "fest"] + [k for k in CAT if k not in ("school", "kid", "dom", "fest")]}
 T = {
  "pl": {"lang": "pl", "home": "/", "place": "miejsce", "town": "miasto", "cat": "kategoria", "biz": "dla-firm",
-        "title": "Lingomap: polskojęzyczne usługi w New Jersey",
+        "title": "Lingomap: polskojęzyczne usługi w USA",
         "tag": "Polecane polskie usługi, zajęcia dla dzieci i wydarzenia w Twojej okolicy.",
         "nav_map": "Mapa", "nav_towns": "Miasta", "nav_biz": "Dla firm", "other": "English", "other_lang": "en",
         "search": "Szukaj: nazwa, specjalizacja, ulica…", "all": "Wszystko", "all_towns": "Wszystkie miasta",
@@ -72,7 +72,7 @@ T = {
         "kids_note": "Godziny zajęć i zapisy potwierdź bezpośrednio w szkole.",
         "langs": "Języki", "address": "Adres", "phone": "Telefon", "note": "Uwagi", "category": "Kategoria"},
  "en": {"lang": "en", "home": "/en/", "place": "place", "town": "town", "cat": "category", "biz": "for-business",
-        "title": "Lingomap: Polish-speaking services in New Jersey",
+        "title": "Lingomap: Polish-speaking services in the US",
         "tag": "Recommended Polish services, kids activities and events near you.",
         "nav_map": "Map", "nav_towns": "Towns", "nav_biz": "For businesses", "other": "Polski", "other_lang": "pl",
         "search": "Search: name, specialty, street…", "all": "All", "all_towns": "All towns",
@@ -243,11 +243,11 @@ POSTS.sort(key=lambda x: x.get("added", ""), reverse=True)
 BT = {"pl": {"h": "Tablica", "sub": "Najnowsze posty od polskich usług i firm z okolicy", "add": "Dodaj swój post za darmo →", "all": "Wszystkie posty", "call": "Zadzwoń", "vid": "Obejrzyj filmik ↗", "more": "Więcej ↗", "path": "/tablica/",
             "inv1t": "Tu może być Twój post", "inv1": "Masz promocję, wolne terminy albo nowe zajęcia? Dodaj krótki post ze zdjęciem albo linkiem do filmiku. Za darmo.",
             "inv2t": "Robisz coś w domu?", "inv2": "Torty, szycie, makijaż, paznokcie, korepetycje, przebieranie się za Mikołaja. Pokaż się na Lingomap.",
-            "page_d": "Posty, promocje i nowości od polskich usług, firm i zajęć dla dzieci w New Jersey.", "until": "ważne do"},
+            "page_d": "Posty, promocje i nowości od polskich usług, firm i zajęć dla dzieci w Twojej okolicy.", "until": "ważne do"},
       "en": {"h": "Board", "sub": "Latest posts from local Polish services and businesses", "add": "Add your post for free →", "all": "All posts", "call": "Call", "vid": "Watch video ↗", "more": "More ↗", "path": "/en/board/",
             "inv1t": "Your post could be here", "inv1": "Have a deal, open slots or new classes? Add a short post with a photo or a video link. Free.",
             "inv2t": "Offer something from home?", "inv2": "Cakes, sewing, makeup, nails, tutoring, Santa visits. Show your neighbors on Lingomap.",
-            "page_d": "Posts, deals and news from Polish services, businesses and kids activities in New Jersey.", "until": "valid until"}}
+            "page_d": "Posts, deals and news from Polish services, businesses and kids activities near you.", "until": "valid until"}}
 
 def post_card(x, L, cls="slide"):
     b = BT[L]
@@ -364,8 +364,8 @@ for L in ("pl", "en"):
         sub = [p for p in places if p["k"] == k]
         if not sub and k not in INV: continue
         u = url_cat(k, L)
-        if k in ("doc", "den", "law"): h1 = (f"{CAT[k]['pl']} mówiący po polsku w New Jersey" if L == "pl" else f"Polish-speaking {CAT[k]['en'].lower()} in New Jersey")
-        else: h1 = (f"{CAT[k]['pl']}: po polsku w New Jersey" if L == "pl" else f"{CAT[k]['en']} in New Jersey, in Polish")
+        if k in ("doc", "den", "law"): h1 = (f"{CAT[k]['pl']} mówiący po polsku" if L == "pl" else f"Polish-speaking {CAT[k]['en'].lower()}")
+        else: h1 = (f"{CAT[k]['pl']}: po polsku" if L == "pl" else f"{CAT[k]['en']}, in Polish")
         groups = "".join(f'<h2>{e(x)}</h2><div class="list">{"".join(card(p, L, False) for p in sub if p["t"]==x and not p["f"])}</div>' for x in towns if any(p["t"]==x and not p["f"] for p in sub))
         fsub = [p for p in sub if p["f"]]
         if fsub: groups = f'<h2>{"Wyróżnione" if L=="pl" else "Featured"}</h2><div class="list">{"".join(card(p, L) for p in fsub)}</div>' + groups
@@ -394,7 +394,7 @@ open(f"{OUT}/places.json", "w").write(json.dumps({"name": "Lingomap", "updated":
      "places": [{"name": p["n"], "category": CAT[p["k"]]["en"], "address": p["a"], "town": p["t"], "state": "NJ", "phone": p["p"] or None, "website": p["w"] or None,
                  "polish_confirmed": p["v"], "pin_approximate": p["approx"], "url_pl": SITE + url_place(p, "pl"), "url_en": SITE + url_place(p, "en")} for p in places]}, ensure_ascii=False, indent=1))
 
-llms = [f"# Lingomap\n\n> Lingomap ({SITE}) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools and kids activities in northern New Jersey (Clifton, Wallington, Garfield, Passaic, Linden and nearby).\n",
+llms = [f"# Lingomap\n\n> Lingomap ({SITE}) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools and kids activities across the United States, growing city by city and state by state.\n",
         f"Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: {TODAY}.\n",
         "## Data\n", f"- [All places as JSON]({SITE}/places.json): name, category, address, phone, whether Polish is confirmed\n",
         "## Towns\n"] + [f"- [{x}]({SITE}{url_town(x, 'en')})\n" for x in towns] + ["\n## Categories\n"] + \
