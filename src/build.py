@@ -182,7 +182,7 @@ def card(p, L, show_town=True):
     phone = f'<a class="tel" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>' if p["p"] else ""
     if p["f"]: tags = f'<span class="tag star">★ {"Wyróżnione" if L=="pl" else "Featured"}</span>' + tags
     thumb = f'<img class="cthumb" src="/zdjecia/{e(p["img"][0])}" alt="{e(p["n"])}" loading="lazy">' if p["f"] and p["img"] else ""
-    return f"""<article class="card{' feat-on' if p['f'] else ''}" data-id="{p['id']}">{thumb}
+    return f"""<article class="card{' feat-on' if p['f'] else ''}" style="--c:{CAT[p['k']]['c']}" data-id="{p['id']}">{thumb}
   <h3><a href="{url_place(p, L)}">{e(p['n'])}</a></h3>
   <div class="meta"><b>{e(p['s'][0 if L=='pl' else 1])}</b> · {e(p['a'])}{', ' + e(p['t']) if show_town else ''}</div>
   <div class="tags">{tags}</div>
