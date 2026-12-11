@@ -145,3 +145,43 @@ dd{margin:0}
 .nl h3{margin:0 0 4px;font-size:22px}.nl p{margin:0;font-size:14px;color:#5c5046}
 .nlform{display:flex;gap:8px}.nlform input{flex:1;min-width:0;padding:10px 14px;border-radius:999px;border:1px solid #d9c9ad;background:#fffdf8;font:inherit}
 .nlok{font-weight:600;color:#8a6a2e}
+
+/* telefon (v10) */
+.top>.lang{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid var(--gold);color:var(--gold-d);text-decoration:none;font-weight:600;font-size:14px}
+@media(min-width:760px){.nav{margin-left:auto}}
+.tag.chk{min-height:0;display:inline-block;font-size:12.5px;cursor:default}
+.btn.more{width:100%;justify-content:center;margin-top:12px}
+@media(max-width:759px){
+ .top{padding:10px 14px 6px;gap:6px 10px}
+ .brand{font-size:24px}.brand img{width:28px;height:28px}
+ .top>.lang{min-height:36px;padding:0 12px;font-size:13px}
+ .nav{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;gap:2px;margin:0 -14px;padding:0 10px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a{flex:none;min-height:40px;padding:0 8px;font-size:14px}
+ .nav a.addbiz{padding:0 12px;font-size:14px;margin-left:auto}
+ .hero{padding:16px 16px 4px}
+ .hero h1{font-size:32px}
+ .hero p{font-size:16px}
+ .hero p.contactline{display:none}
+ .hero p.addline{font-size:14px}
+ .boardhead h2{font-size:26px}
+ .explore{padding:12px 12px}
+ #map:not(.small-map){height:44vh;min-height:280px}
+ #map.small-map{height:260px}
+ .side #chips{flex-wrap:nowrap;overflow-x:auto;margin:10px -12px;padding:0 12px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .side #chips::-webkit-scrollbar{display:none}
+ .side #chips .chip{flex:none}
+ .row{gap:6px 10px}
+ .row select{flex:1 1 100%}
+ .card{padding:12px 14px}
+ .card h3{font-size:21px}
+ .acts{gap:4px 18px}
+ .acts a{min-height:40px}
+ .band{padding:22px 16px}
+ .band h2,.town h2{font-size:26px}
+ .town,.place{padding:16px 16px 32px}
+ .pcard{padding:18px}
+ .nl{margin:24px 12px 0;padding:18px}
+ .foot{padding:22px 16px}
+ .addcta{padding:14px}
+}

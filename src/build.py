@@ -155,8 +155,8 @@ def page(L, title, desc, path, body, alt_path, extra_head="", map_needed=False, 
   <a class="brand" href="{t['home']}"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Lingomap</span></a>
   <nav class="nav" aria-label="Menu">
     <a href="{t['home']}">{t['nav_map']}</a><a href="{t['home']}#miasta">{t['nav_towns']}</a><a href="{'/tablica/' if L=='pl' else '/en/board/'}">{'Tablica' if L=='pl' else 'Board'}</a><a href="{url_biz(L)}">{t['nav_biz']}</a><a class="addbiz" href="{FORM_URL}" target="_blank" rel="noopener">{'Dodaj firmę' if L=='pl' else 'Add business'}</a>
-    <a class="lang" href="{alt_path}" hreflang="{t['other_lang']}" lang="{t['other_lang']}">{t['other']}</a>
   </nav>
+  <a class="lang" href="{alt_path}" hreflang="{t['other_lang']}" lang="{t['other_lang']}">{t['other']}</a>
 </header>
 {body}
 <section class="nl"><div><h3>{'Co w ten weekend?' if L=='pl' else 'What’s on this weekend?'}</h3><p>{'Raz w tygodniu krótki mail: zajęcia dla dzieci, wydarzenia i nowe polskie usługi w okolicy.' if L=='pl' else 'One short weekly email: kids activities, events and new Polish services nearby.'}</p></div><form class="nlform" data-ok="{'Dziękujemy! Do zobaczenia w skrzynce 💛' if L=='pl' else 'Thank you! See you in your inbox 💛'}"><input type="email" required name="em" placeholder="{'Twój e-mail' if L=='pl' else 'Your email'}" aria-label="e-mail"><button class="btn gold" type="submit">{'Zapisz się' if L=='pl' else 'Sign up'}</button></form><p class="small">{'Możesz się wypisać w każdej chwili.' if L=='pl' else 'Unsubscribe anytime.'}</p></section>
@@ -285,6 +285,7 @@ for L in ("pl", "en"):
       <div class="row"><select id="town" aria-label="{t['all_towns']}"></select>
         <label class="chk"><input type="checkbox" id="only"> {t['only']}</label><span class="count" id="count"></span></div>
       <div class="list" id="list">{''.join(card(p, L) for p in places)}</div>
+      <button class="btn more" id="more" type="button" hidden>{'Pokaż więcej' if L=='pl' else 'Show more'}</button>
     </div>
   </section>
   <section class="band" id="miasta"><h2>{t['towns_h']}</h2><div class="chips">{town_links}</div>

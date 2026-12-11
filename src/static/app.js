@@ -62,7 +62,7 @@ const D=JSON.parse(document.getElementById('data').textContent),U=JSON.parse(doc
 const grp=L.layerGroup();
 grp.addTo(map);
 const mk={};D.forEach(d=>{mk[d.id]=L.marker([d.lat,d.lng],{icon:dot(U.cats[d.k].c),title:d.n}).bindPopup(`<b>${esc(d.n)}</b><br>${esc(d.s)}<br>${esc(d.a)}, ${esc(d.t)}<br><a href="${d.u}">${U.L==='pl'?'Szczegóły':'Details'} →</a>`);grp.addLayer(mk[d.id]);
- mk[d.id].on('click',()=>{const c=document.querySelector(`.card[data-id="${d.id}"]`);if(c){document.querySelectorAll('.card.on').forEach(x=>x.classList.remove('on'));c.classList.add('on');if(window.innerWidth>=960)c.scrollIntoView({behavior:'smooth',block:'center'})}})});
+ mk[d.id].on('click',()=>{const c=document.querySelector(`.card[data-id="${d.id}"]`);if(c){if(c.hidden&&small()){lim=99999;apply(true)}document.querySelectorAll('.card.on').forEach(x=>x.classList.remove('on'));c.classList.add('on');if(window.innerWidth>=960)c.scrollIntoView({behavior:'smooth',block:'center'})}})});
 const fit=ids=>{const ll=ids.map(i=>mk[i].getLatLng());if(ll.length)map.fitBounds(L.latLngBounds(ll),{padding:[30,30],maxZoom:15})};
 // wybór startowy: okolice Clifton/Wallington, jeśli to strona główna
 if(el.classList.contains('multi'))fit(D.map(d=>d.id));
@@ -73,9 +73,13 @@ const chips=document.getElementById('chips'),sel=document.getElementById('town')
 chips.innerHTML=[['all',U.all,null]].concat(Object.keys(U.cats).filter(k=>D.some(d=>d.k===k)).map(k=>[k,U.cats[k].n,U.cats[k].c])).map(([k,n,c])=>`<button class="chip" data-k="${k}" aria-pressed="${k==='all'}">${c?`<span class="dot" style="background:${c}"></span>`:''}${esc(n)}</button>`).join('');
 sel.innerHTML=`<option value="all">${esc(U.allTowns)}</option>`+[...new Set(D.map(d=>d.t))].sort().map(t=>`<option>${esc(t)}</option>`).join('');
 const plural=n=>U.L==='pl'?(n===1?U.one:(n%10>1&&n%10<5&&!(n%100>11&&n%100<15))?U.few:U.many).replace(/^\d+/,n):(n===1?U.one:U.many).replace(/^\d+/,n);
-function apply(){let n=0;const vis=[];D.forEach(d=>{const ok=(cat==='all'||d.k===cat)&&(town==='all'||d.t===town)&&(!only||d.v)&&(!txt||(d.n+' '+d.s+' '+d.a+' '+d.t).toLowerCase().includes(txt));
-  const c=document.querySelector(`.card[data-id="${d.id}"]`);if(c)c.hidden=!ok;if(ok){n++;vis.push(d.id);if(!grp.hasLayer(mk[d.id]))grp.addLayer(mk[d.id])}else grp.removeLayer(mk[d.id])});
+// telefon: pokazuj listę po 20, przycisk „Pokaż więcej”
+const STEP=20,more=document.getElementById('more'),small=()=>window.innerWidth<960;let lim=STEP;
+function apply(keep){if(!keep)lim=STEP;let n=0;const vis=[];D.forEach(d=>{const ok=(cat==='all'||d.k===cat)&&(town==='all'||d.t===town)&&(!only||d.v)&&(!txt||(d.n+' '+d.s+' '+d.a+' '+d.t).toLowerCase().includes(txt));
+  const c=document.querySelector(`.card[data-id="${d.id}"]`);if(ok)n++;if(c)c.hidden=!ok||(small()&&n>lim);if(ok){vis.push(d.id);if(!grp.hasLayer(mk[d.id]))grp.addLayer(mk[d.id])}else grp.removeLayer(mk[d.id])});
+ if(more){const left=n-lim;more.hidden=!(small()&&left>0);if(!more.hidden)more.textContent=(U.L==='pl'?'Pokaż więcej':'Show more')+' ('+left+')'}
  document.getElementById('count').textContent=plural(n);return vis}
+if(more)more.addEventListener('click',()=>{lim+=STEP;apply(true)});
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.k;chips.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));fit(apply())});
 sel.addEventListener('change',()=>{town=sel.value;fit(apply())});
 document.getElementById('only').addEventListener('change',e=>{only=e.target.checked;apply()});
