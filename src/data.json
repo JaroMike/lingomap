@@ -1510,5 +1510,419 @@
   "lat": 40.7287,
   "lng": -74.1533,
   "approx": true
+ },
+ {
+  "id": "prof-camila-krysicka-janniger-md",
+  "k": "doc",
+  "n": "Prof. Camila Krysicka-Janniger, MD",
+  "s": [
+   "Dermatolog",
+   "Dermatology"
+  ],
+  "a": "42 Locust Ave",
+  "t": "Wallington",
+  "p": "(973) 472-5044",
+  "w": "",
+  "o": "profesor dermatologii (Rutgers NJMS)",
+  "v": true,
+  "lat": 40.8509,
+  "lng": -74.1131,
+  "approx": false
+ },
+ {
+  "id": "dr-alina-borkowska",
+  "k": "doc",
+  "n": "Dr Alina Borkowska",
+  "s": [
+   "Medycyna rodzinna",
+   "Family medicine"
+  ],
+  "a": "1050 Galloping Hill Rd, Ste 204",
+  "t": "Union",
+  "p": "(908) 258-7985",
+  "w": "",
+  "o": "Union MediHealth · badania imigracyjne · studia: Poznań",
+  "v": true,
+  "lat": 40.6755,
+  "lng": -74.2653,
+  "approx": false
+ },
+ {
+  "id": "irena-bartman-fila",
+  "k": "doc",
+  "n": "Irena Bartman-Fila",
+  "s": [
+   "Psychoterapeutka",
+   "Psychotherapist"
+  ],
+  "a": "207 Broad St",
+  "t": "Bloomfield",
+  "p": "(973) 748-5302",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.8011,
+  "lng": -74.1964,
+  "approx": false
+ },
+ {
+  "id": "dr-iwona-wysocka-dds",
+  "k": "den",
+  "n": "Dr Iwona Wysocka, DDS",
+  "s": [
+   "Dentystka rodzinna i estetyczna",
+   "Family & cosmetic dentist"
+  ],
+  "a": "389 Avenue C",
+  "t": "Bayonne",
+  "p": "",
+  "w": "",
+  "o": "także rosyjski · studia: Gdańsk",
+  "v": true,
+  "lat": 40.6606,
+  "lng": -74.1245,
+  "approx": false
+ },
+ {
+  "id": "dr-scott-dubowsky-dmd",
+  "k": "den",
+  "n": "Dr Scott Dubowsky, DMD",
+  "s": [
+   "Dentysta",
+   "Dentist"
+  ],
+  "a": "12 W 22nd St",
+  "t": "Bayonne",
+  "p": "",
+  "w": "",
+  "o": "Dubowsky & Dubowsky, PA",
+  "v": true,
+  "lat": 40.6633,
+  "lng": -74.1195,
+  "approx": false
+ },
+ {
+  "id": "dr-ewa-baginski-dmd",
+  "k": "den",
+  "n": "Dr Ewa Baginski, DMD",
+  "s": [
+   "Dentystka rodzinna",
+   "Family dentist"
+  ],
+  "a": "701 Riverbend Dr",
+  "t": "Linden",
+  "p": "(908) 925-8687",
+  "w": "https://www.baginskidental.us",
+  "o": "",
+  "v": true,
+  "lat": 40.629,
+  "lng": -74.247,
+  "approx": true
+ },
+ {
+  "id": "jerry-moczerniuk-pt-dpt",
+  "k": "pt",
+  "n": "Jerry Moczerniuk, PT, DPT",
+  "s": [
+   "Fizjoterapia ortopedyczna",
+   "Orthopedic physical therapy"
+  ],
+  "a": "100 Craig Rd, Ste 108",
+  "t": "Manalapan",
+  "p": "",
+  "w": "http://www.dborthopt.com/",
+  "o": "db Orthopedic Physical Therapy",
+  "v": true,
+  "lat": 40.2869,
+  "lng": -74.2952,
+  "approx": false
+ },
+ {
+  "id": "our-lady-of-czestochowa-mb-czestochowskiej",
+  "k": "church",
+  "n": "Our Lady of Czestochowa (MB Częstochowskiej)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "115 S 3rd St",
+  "t": "Harrison",
+  "p": "(973) 483-2255",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.7449,
+  "lng": -74.1584,
+  "approx": false
+ },
+ {
+  "id": "st-casimir-sw-kazimierza",
+  "k": "church",
+  "n": "St. Casimir (Św. Kazimierza)",
+  "s": [
+   "Msze po polsku, parafia od 1908",
+   "Polish Mass, parish since 1908"
+  ],
+  "a": "164 Nichols St",
+  "t": "Newark",
+  "p": "(973) 344-2743",
+  "w": "http://www.stcnewark.com/",
+  "o": "",
+  "v": true,
+  "lat": 40.7235,
+  "lng": -74.1591,
+  "approx": false
+ },
+ {
+  "id": "st-adalbert-sw-wojciecha",
+  "k": "church",
+  "n": "St. Adalbert (Św. Wojciecha)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "250 E Jersey St",
+  "t": "Elizabeth",
+  "p": "(908) 352-2791",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.6509,
+  "lng": -74.1906,
+  "approx": false
+ },
+ {
+  "id": "st-mary-of-ostrabrama-mb-ostrobramskiej",
+  "k": "church",
+  "n": "St. Mary of Ostrabrama (MB Ostrobramskiej)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "30 Jackson St",
+  "t": "South River",
+  "p": "(732) 254-2220",
+  "w": "https://stmarysr.org/",
+  "o": "",
+  "v": true,
+  "lat": 40.4499,
+  "lng": -74.3776,
+  "approx": false
+ },
+ {
+  "id": "st-john-paul-ii-sw-jana-pawla-ii",
+  "k": "church",
+  "n": "St. John Paul II (Św. Jana Pawła II)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "490 State St",
+  "t": "Perth Amboy",
+  "p": "(732) 826-1395",
+  "w": "https://johnpaulsecond.com/",
+  "o": "",
+  "v": true,
+  "lat": 40.5155,
+  "lng": -74.2645,
+  "approx": false
+ },
+ {
+  "id": "sacred-heart-najsw-serca-pana-jezusa",
+  "k": "church",
+  "n": "Sacred Heart (Najśw. Serca Pana Jezusa)",
+  "s": [
+   "Msza po polsku w niedzielę",
+   "Sunday Polish Mass"
+  ],
+  "a": "531 Washington Ave",
+  "t": "South Amboy",
+  "p": "(732) 721-0040",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.48,
+  "lng": -74.2901,
+  "approx": false
+ },
+ {
+  "id": "holy-cross-sw-krzyza",
+  "k": "church",
+  "n": "Holy Cross (Św. Krzyża)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "218 Adeline St",
+  "t": "Trenton",
+  "p": "(609) 393-4826",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.2065,
+  "lng": -74.7506,
+  "approx": false
+ },
+ {
+  "id": "st-hedwig-sw-jadwigi",
+  "k": "church",
+  "n": "St. Hedwig (Św. Jadwigi)",
+  "s": [
+   "Msze po polsku, parafia od 1904",
+   "Polish Mass, parish since 1904"
+  ],
+  "a": "872 Brunswick Ave",
+  "t": "Trenton",
+  "p": "",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.2385,
+  "lng": -74.7501,
+  "approx": false
+ },
+ {
+  "id": "st-joseph-sw-jozefa-camden",
+  "k": "church",
+  "n": "St. Joseph (Św. Józefa), Camden",
+  "s": [
+   "Msza po polsku i angielsku",
+   "Polish-English Mass"
+  ],
+  "a": "1010 Liberty St",
+  "t": "Camden",
+  "p": "(856) 963-1285",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 39.9307,
+  "lng": -75.1099,
+  "approx": false
+ },
+ {
+  "id": "heart-of-europe",
+  "k": "shop",
+  "n": "Heart of Europe",
+  "s": [
+   "Polskie delikatesy i gorące dania",
+   "Polish deli & hot food"
+  ],
+  "a": "1020 NJ-18",
+  "t": "East Brunswick",
+  "p": "",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.4206,
+  "lng": -74.3763,
+  "approx": false
+ },
+ {
+  "id": "henry-s-deli-trenton",
+  "k": "shop",
+  "n": "Henry's Deli (Trenton)",
+  "s": [
+   "Polskie delikatesy",
+   "Polish deli"
+  ],
+  "a": "916 Brunswick Ave",
+  "t": "Trenton",
+  "p": "(609) 392-3537",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.2391,
+  "lng": -74.7496,
+  "approx": false
+ },
+ {
+  "id": "sawa-deli",
+  "k": "shop",
+  "n": "Sawa Deli",
+  "s": [
+   "Polskie delikatesy",
+   "Polish deli"
+  ],
+  "a": "586 Avenue C",
+  "t": "Bayonne",
+  "p": "",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.6672,
+  "lng": -74.1187,
+  "approx": false
+ },
+ {
+  "id": "wysocki-cpa-llc",
+  "k": "tax",
+  "n": "Wysocki CPA LLC",
+  "s": [
+   "Księgowość i podatki (CPA)",
+   "Accounting & taxes (CPA)"
+  ],
+  "a": "727 Raritan Rd, Ste 202",
+  "t": "Clark",
+  "p": "",
+  "w": "https://wysockicpa.com",
+  "o": "",
+  "v": true,
+  "lat": 40.6179,
+  "lng": -74.3228,
+  "approx": false
+ },
+ {
+  "id": "zofia-spagnuolo-aaa-travel",
+  "k": "travel",
+  "n": "Zofia Spagnuolo – AAA Travel",
+  "s": [
+   "Doradca podróży",
+   "Travel advisor"
+  ],
+  "a": "450 Hackensack Ave",
+  "t": "Hackensack",
+  "p": "(551) 999-6483",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.9098,
+  "lng": -74.0302,
+  "approx": false
+ },
+ {
+  "id": "polska-szkola-w-manville",
+  "k": "kid",
+  "n": "Polska Szkoła w Manville",
+  "s": [
+   "Polska szkoła sobotnia, także dla dorosłych",
+   "Polish Saturday school, also adults"
+  ],
+  "a": "Manville (adres do potwierdzenia)",
+  "t": "Manville",
+  "p": "",
+  "w": "",
+  "o": "przy parafii Christ the Redeemer",
+  "v": true,
+  "lat": 40.541,
+  "lng": -74.5875,
+  "approx": true
+ },
+ {
+  "id": "dagmara-kubisiak-tlumaczka",
+  "k": "svc",
+  "n": "Dagmara Kubisiak – tłumaczka",
+  "s": [
+   "Tłumaczka sądowa i medyczna PL–EN",
+   "Court & medical interpreter PL–EN"
+  ],
+  "a": "South Amboy (adres do potwierdzenia)",
+  "t": "South Amboy",
+  "p": "",
+  "w": "",
+  "o": "",
+  "v": true,
+  "lat": 40.4821,
+  "lng": -74.2829,
+  "approx": true
  }
 ]

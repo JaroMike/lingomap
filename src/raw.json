@@ -1252,5 +1252,333 @@
   "q": true,
   "y": 40.7287,
   "x": -74.1533
+ },
+ {
+  "k": "doc",
+  "n": "Prof. Camila Krysicka-Janniger, MD",
+  "s": [
+   "Dermatolog",
+   "Dermatology"
+  ],
+  "a": "42 Locust Ave",
+  "t": "Wallington",
+  "p": "(973) 472-5044",
+  "o": "profesor dermatologii (Rutgers NJMS)",
+  "v": true,
+  "y": 40.8509,
+  "x": -74.1131
+ },
+ {
+  "k": "doc",
+  "n": "Dr Alina Borkowska",
+  "s": [
+   "Medycyna rodzinna",
+   "Family medicine"
+  ],
+  "a": "1050 Galloping Hill Rd, Ste 204",
+  "t": "Union",
+  "p": "(908) 258-7985",
+  "o": "Union MediHealth · badania imigracyjne · studia: Poznań",
+  "v": true,
+  "y": 40.6755,
+  "x": -74.2653
+ },
+ {
+  "k": "doc",
+  "n": "Irena Bartman-Fila",
+  "s": [
+   "Psychoterapeutka",
+   "Psychotherapist"
+  ],
+  "a": "207 Broad St",
+  "t": "Bloomfield",
+  "p": "(973) 748-5302",
+  "v": true,
+  "y": 40.8011,
+  "x": -74.1964
+ },
+ {
+  "k": "den",
+  "n": "Dr Iwona Wysocka, DDS",
+  "s": [
+   "Dentystka rodzinna i estetyczna",
+   "Family & cosmetic dentist"
+  ],
+  "a": "389 Avenue C",
+  "t": "Bayonne",
+  "o": "także rosyjski · studia: Gdańsk",
+  "v": true,
+  "y": 40.6606,
+  "x": -74.1245
+ },
+ {
+  "k": "den",
+  "n": "Dr Scott Dubowsky, DMD",
+  "s": [
+   "Dentysta",
+   "Dentist"
+  ],
+  "a": "12 W 22nd St",
+  "t": "Bayonne",
+  "o": "Dubowsky & Dubowsky, PA",
+  "v": true,
+  "y": 40.6633,
+  "x": -74.1195
+ },
+ {
+  "k": "den",
+  "n": "Dr Ewa Baginski, DMD",
+  "s": [
+   "Dentystka rodzinna",
+   "Family dentist"
+  ],
+  "a": "701 Riverbend Dr",
+  "t": "Linden",
+  "p": "(908) 925-8687",
+  "w": "https://www.baginskidental.us",
+  "v": true,
+  "q": true,
+  "y": 40.629,
+  "x": -74.247
+ },
+ {
+  "k": "pt",
+  "n": "Jerry Moczerniuk, PT, DPT",
+  "s": [
+   "Fizjoterapia ortopedyczna",
+   "Orthopedic physical therapy"
+  ],
+  "a": "100 Craig Rd, Ste 108",
+  "t": "Manalapan",
+  "o": "db Orthopedic Physical Therapy",
+  "w": "http://www.dborthopt.com/",
+  "v": true,
+  "y": 40.2869,
+  "x": -74.2952
+ },
+ {
+  "k": "church",
+  "n": "Our Lady of Czestochowa (MB Częstochowskiej)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "115 S 3rd St",
+  "t": "Harrison",
+  "p": "(973) 483-2255",
+  "v": true,
+  "y": 40.7449,
+  "x": -74.1584
+ },
+ {
+  "k": "church",
+  "n": "St. Casimir (Św. Kazimierza)",
+  "s": [
+   "Msze po polsku, parafia od 1908",
+   "Polish Mass, parish since 1908"
+  ],
+  "a": "164 Nichols St",
+  "t": "Newark",
+  "p": "(973) 344-2743",
+  "w": "http://www.stcnewark.com/",
+  "v": true,
+  "y": 40.7235,
+  "x": -74.1591
+ },
+ {
+  "k": "church",
+  "n": "St. Adalbert (Św. Wojciecha)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "250 E Jersey St",
+  "t": "Elizabeth",
+  "p": "(908) 352-2791",
+  "v": true,
+  "y": 40.6509,
+  "x": -74.1906
+ },
+ {
+  "k": "church",
+  "n": "St. Mary of Ostrabrama (MB Ostrobramskiej)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "30 Jackson St",
+  "t": "South River",
+  "p": "(732) 254-2220",
+  "w": "https://stmarysr.org/",
+  "v": true,
+  "y": 40.4499,
+  "x": -74.3776
+ },
+ {
+  "k": "church",
+  "n": "St. John Paul II (Św. Jana Pawła II)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "490 State St",
+  "t": "Perth Amboy",
+  "p": "(732) 826-1395",
+  "w": "https://johnpaulsecond.com/",
+  "v": true,
+  "y": 40.5155,
+  "x": -74.2645
+ },
+ {
+  "k": "church",
+  "n": "Sacred Heart (Najśw. Serca Pana Jezusa)",
+  "s": [
+   "Msza po polsku w niedzielę",
+   "Sunday Polish Mass"
+  ],
+  "a": "531 Washington Ave",
+  "t": "South Amboy",
+  "p": "(732) 721-0040",
+  "v": true,
+  "y": 40.48,
+  "x": -74.2901
+ },
+ {
+  "k": "church",
+  "n": "Holy Cross (Św. Krzyża)",
+  "s": [
+   "Msze po polsku",
+   "Polish Mass"
+  ],
+  "a": "218 Adeline St",
+  "t": "Trenton",
+  "p": "(609) 393-4826",
+  "v": true,
+  "y": 40.2065,
+  "x": -74.7506
+ },
+ {
+  "k": "church",
+  "n": "St. Hedwig (Św. Jadwigi)",
+  "s": [
+   "Msze po polsku, parafia od 1904",
+   "Polish Mass, parish since 1904"
+  ],
+  "a": "872 Brunswick Ave",
+  "t": "Trenton",
+  "v": true,
+  "y": 40.2385,
+  "x": -74.7501
+ },
+ {
+  "k": "church",
+  "n": "St. Joseph (Św. Józefa), Camden",
+  "s": [
+   "Msza po polsku i angielsku",
+   "Polish-English Mass"
+  ],
+  "a": "1010 Liberty St",
+  "t": "Camden",
+  "p": "(856) 963-1285",
+  "v": true,
+  "y": 39.9307,
+  "x": -75.1099
+ },
+ {
+  "k": "shop",
+  "n": "Heart of Europe",
+  "s": [
+   "Polskie delikatesy i gorące dania",
+   "Polish deli & hot food"
+  ],
+  "a": "1020 NJ-18",
+  "t": "East Brunswick",
+  "v": true,
+  "y": 40.4206,
+  "x": -74.3763
+ },
+ {
+  "k": "shop",
+  "n": "Henry's Deli (Trenton)",
+  "s": [
+   "Polskie delikatesy",
+   "Polish deli"
+  ],
+  "a": "916 Brunswick Ave",
+  "t": "Trenton",
+  "p": "(609) 392-3537",
+  "v": true,
+  "y": 40.2391,
+  "x": -74.7496
+ },
+ {
+  "k": "shop",
+  "n": "Sawa Deli",
+  "s": [
+   "Polskie delikatesy",
+   "Polish deli"
+  ],
+  "a": "586 Avenue C",
+  "t": "Bayonne",
+  "v": true,
+  "y": 40.6672,
+  "x": -74.1187
+ },
+ {
+  "k": "tax",
+  "n": "Wysocki CPA LLC",
+  "s": [
+   "Księgowość i podatki (CPA)",
+   "Accounting & taxes (CPA)"
+  ],
+  "a": "727 Raritan Rd, Ste 202",
+  "t": "Clark",
+  "w": "https://wysockicpa.com",
+  "v": true,
+  "y": 40.6179,
+  "x": -74.3228
+ },
+ {
+  "k": "travel",
+  "n": "Zofia Spagnuolo – AAA Travel",
+  "s": [
+   "Doradca podróży",
+   "Travel advisor"
+  ],
+  "a": "450 Hackensack Ave",
+  "t": "Hackensack",
+  "p": "(551) 999-6483",
+  "v": true,
+  "y": 40.9098,
+  "x": -74.0302
+ },
+ {
+  "k": "kid",
+  "n": "Polska Szkoła w Manville",
+  "s": [
+   "Polska szkoła sobotnia, także dla dorosłych",
+   "Polish Saturday school, also adults"
+  ],
+  "a": "Manville (adres do potwierdzenia)",
+  "t": "Manville",
+  "o": "przy parafii Christ the Redeemer",
+  "v": true,
+  "q": true,
+  "y": 40.541,
+  "x": -74.5875
+ },
+ {
+  "k": "svc",
+  "n": "Dagmara Kubisiak – tłumaczka",
+  "s": [
+   "Tłumaczka sądowa i medyczna PL–EN",
+   "Court & medical interpreter PL–EN"
+  ],
+  "a": "South Amboy (adres do potwierdzenia)",
+  "t": "South Amboy",
+  "v": true,
+  "q": true,
+  "y": 40.4821,
+  "x": -74.2829
  }
 ]
