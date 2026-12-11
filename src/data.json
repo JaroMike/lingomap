@@ -1,5 +1,28 @@
 [
  {
+  "id": "akademia-mlodej-polonii-young-polonia-academy",
+  "k": "school",
+  "n": "Akademia Młodej Polonii / Young Polonia Academy",
+  "s": [
+   "Polska szkoła i zajęcia dodatkowe dla dzieci",
+   "Polish school and extra activities for kids"
+  ],
+  "a": "61 Wesley St",
+  "t": "Clifton",
+  "p": "(201) 575-9630",
+  "w": "https://www.facebook.com/youngpoloniaacademy",
+  "ig": "https://www.instagram.com/youngpoloniaacademy/",
+  "o": "piątki 17:30–20:30 starsze klasy · soboty 10:00–13:00 młodsze klasy",
+  "v": true,
+  "lat": 40.8584,
+  "lng": -74.1638,
+  "approx": true,
+  "f": true,
+  "fd": "2027-03-10",
+  "desc": "Uczymy języka polskiego i kultury polskiej. Uwrażliwiamy na piękno, folklor i tradycje Polski. Polska szkoła i zajęcia dodatkowe dla dzieci.",
+  "hrs": "Piątki 17:30–20:30 (klasy starsze) · soboty 10:00–13:00 (klasy młodsze)"
+ },
+ {
   "id": "dr-krystyna-szewczyk-szczech",
   "k": "doc",
   "n": "Dr Krystyna Szewczyk-Szczech",
@@ -16,7 +39,11 @@
   "v": true,
   "lat": 40.8655,
   "lng": -74.157,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-michal-dusza",
@@ -35,7 +62,11 @@
   "v": true,
   "lat": 40.8659,
   "lng": -74.1562,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "urszula-poweska",
@@ -54,7 +85,11 @@
   "v": true,
   "lat": 40.865,
   "lng": -74.1577,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-ewa-czyzewski",
@@ -73,7 +108,11 @@
   "v": true,
   "lat": 40.8662,
   "lng": -74.158,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-piotr-huskowski",
@@ -92,7 +131,11 @@
   "v": true,
   "lat": 40.8642,
   "lng": -74.1588,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-violetta-zaleska",
@@ -111,7 +154,11 @@
   "v": false,
   "lat": 40.8628,
   "lng": -74.1595,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-kinga-budnicka",
@@ -130,7 +177,11 @@
   "v": true,
   "lat": 40.8893,
   "lng": -74.1068,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-tadeusz-pyz",
@@ -149,7 +200,11 @@
   "v": true,
   "lat": 40.8549,
   "lng": -74.1047,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-chester-klimek-dpm",
@@ -168,7 +223,11 @@
   "v": true,
   "lat": 40.8543,
   "lng": -74.104,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-alicja-uczkowska",
@@ -187,7 +246,11 @@
   "v": false,
   "lat": 40.8872,
   "lng": -74.1128,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-christopha-rozdeba",
@@ -206,7 +269,11 @@
   "v": false,
   "lat": 40.8566,
   "lng": -74.1086,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-stanislaw-sliwowski",
@@ -225,7 +292,11 @@
   "v": false,
   "lat": 40.8561,
   "lng": -74.1079,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-mariola-perkowska-dds",
@@ -244,7 +315,11 @@
   "v": true,
   "lat": 40.8735,
   "lng": -74.145,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-ewa-ciecierega-dmd",
@@ -263,7 +338,11 @@
   "v": false,
   "lat": 40.859,
   "lng": -74.1335,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "prosynergy-physical-therapy",
@@ -282,7 +361,11 @@
   "v": true,
   "lat": 40.8647,
   "lng": -74.1555,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "theraphysical",
@@ -301,7 +384,11 @@
   "v": false,
   "lat": 40.8582,
   "lng": -74.1142,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "piast-meats-provisions-zamek",
@@ -320,7 +407,11 @@
   "v": true,
   "lat": 40.8768,
   "lng": -74.1108,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "piast-polish-deli",
@@ -339,7 +430,11 @@
   "v": true,
   "lat": 40.8842,
   "lng": -74.1163,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "bratek-deli",
@@ -358,7 +453,11 @@
   "v": true,
   "lat": 40.8775,
   "lng": -74.114,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "krakus-foods",
@@ -377,7 +476,11 @@
   "v": true,
   "lat": 40.8783,
   "lng": -74.1148,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "adam-s-food-market",
@@ -396,7 +499,11 @@
   "v": true,
   "lat": 40.8528,
   "lng": -74.1062,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polish-slavic-fcu-wallington",
@@ -415,7 +522,11 @@
   "v": true,
   "lat": 40.8602,
   "lng": -74.113,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polska-szkola-im-sw-stanislawa-kostki",
@@ -434,7 +545,11 @@
   "v": true,
   "lat": 40.8536,
   "lng": -74.1135,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "zwiazek-podhalan-polish-highlanders-alliance-of-nj",
@@ -453,7 +568,11 @@
   "v": false,
   "lat": 40.8482,
   "lng": -74.17,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "wallington-cub-scout-pack-67",
@@ -472,7 +591,11 @@
   "v": false,
   "lat": 40.8522,
   "lng": -74.109,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-dariusz-nowak",
@@ -491,7 +614,11 @@
   "v": true,
   "lat": 40.629,
   "lng": -74.2475,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-ewa-czyzewski-linden",
@@ -510,7 +637,11 @@
   "v": true,
   "lat": 40.6294,
   "lng": -74.2469,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-zygmunt-wawrzyniak",
@@ -529,7 +660,11 @@
   "v": true,
   "lat": 40.6346,
   "lng": -74.2514,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-jacek-grzybowski",
@@ -548,7 +683,11 @@
   "v": true,
   "lat": 40.6332,
   "lng": -74.2496,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "borowski-borowski-mds",
@@ -567,7 +706,11 @@
   "v": true,
   "lat": 40.6327,
   "lng": -74.2503,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "hmh-pulmonology-internal-medicine",
@@ -586,7 +729,11 @@
   "v": true,
   "lat": 40.6337,
   "lng": -74.249,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "prosynergy-physical-therapy-cranford",
@@ -605,7 +752,11 @@
   "v": true,
   "lat": 40.656,
   "lng": -74.3045,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "pulaski-meat-products",
@@ -624,7 +775,11 @@
   "v": true,
   "lat": 40.624,
   "lng": -74.244,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "syrena-polish-deli",
@@ -643,7 +798,11 @@
   "v": true,
   "lat": 40.6115,
   "lng": -74.267,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polonez-deli",
@@ -662,7 +821,11 @@
   "v": true,
   "lat": 40.6206,
   "lng": -74.251,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "zabka-polska",
@@ -681,7 +844,11 @@
   "v": true,
   "lat": 40.6194,
   "lng": -74.2532,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polska-szkola-im-karola-wojtyly",
@@ -700,7 +867,11 @@
   "v": true,
   "lat": 40.6248,
   "lng": -74.2368,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polska-szkola-doksztalcajaca-im-kazimierza-pulaskiego",
@@ -719,7 +890,11 @@
   "v": true,
   "lat": 40.881,
   "lng": -74.113,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polska-szkola-jagiellonow",
@@ -738,7 +913,11 @@
   "v": false,
   "lat": 40.857,
   "lng": -74.13,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polska-szkola-sw-michala",
@@ -757,7 +936,11 @@
   "v": true,
   "lat": 40.812,
   "lng": -74.124,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "szkola-im-mikolaja-kopernika",
@@ -776,7 +959,11 @@
   "v": true,
   "lat": 41.0887,
   "lng": -74.1438,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "psd-im-sw-kazimierza-krolewicza",
@@ -795,7 +982,11 @@
   "v": true,
   "lat": 40.7357,
   "lng": -74.1724,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polska-szkola-im-wladyslawa-reymonta",
@@ -814,7 +1005,11 @@
   "v": true,
   "lat": 40.6687,
   "lng": -74.1143,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polish-festival-linden",
@@ -833,7 +1028,11 @@
   "v": true,
   "lat": 40.6265,
   "lng": -74.2455,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "35-final-wosp-garfield",
@@ -852,7 +1051,11 @@
   "v": true,
   "lat": 40.883,
   "lng": -74.11,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "teofil-glebocki-polish-lawyer-s-office",
@@ -871,7 +1074,11 @@
   "v": true,
   "lat": 40.8742,
   "lng": -74.1585,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "welt-kuzemczak-llc",
@@ -890,7 +1097,11 @@
   "v": true,
   "lat": 40.8662,
   "lng": -74.1552,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "kiczek-rachinsky-llc",
@@ -909,7 +1120,11 @@
   "v": true,
   "lat": 40.6652,
   "lng": -74.1142,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "g-michael-brucki-esq",
@@ -928,7 +1143,11 @@
   "v": false,
   "lat": 40.6392,
   "lng": -74.2428,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "pol-tax-llc",
@@ -947,7 +1166,11 @@
   "v": true,
   "lat": 40.8712,
   "lng": -74.1522,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polskie-biuro",
@@ -966,7 +1189,11 @@
   "v": true,
   "lat": 40.8576,
   "lng": -74.1074,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polamer-wallington",
@@ -985,7 +1212,11 @@
   "v": true,
   "lat": 40.8492,
   "lng": -74.1055,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "wawel-travel",
@@ -1004,7 +1235,11 @@
   "v": true,
   "lat": 40.6276,
   "lng": -74.2446,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polish-slavic-fcu-garfield",
@@ -1023,7 +1258,11 @@
   "v": true,
   "lat": 40.8777,
   "lng": -74.1144,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polish-slavic-fcu-clifton",
@@ -1042,7 +1281,11 @@
   "v": true,
   "lat": 40.8664,
   "lng": -74.1556,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polish-slavic-fcu-linden",
@@ -1061,7 +1304,11 @@
   "v": true,
   "lat": 40.6207,
   "lng": -74.2523,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "tatra-haus",
@@ -1080,7 +1327,11 @@
   "v": true,
   "lat": 40.8482,
   "lng": -74.1058,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "krakus-restaurant",
@@ -1099,7 +1350,11 @@
   "v": true,
   "lat": 40.8506,
   "lng": -74.1051,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "wallington-exchange",
@@ -1118,7 +1373,11 @@
   "v": false,
   "lat": 40.8544,
   "lng": -74.1046,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "banas-bakery",
@@ -1137,7 +1396,11 @@
   "v": true,
   "lat": 40.8536,
   "lng": -74.1104,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "homemade-pirogi",
@@ -1156,7 +1419,11 @@
   "v": false,
   "lat": 40.8668,
   "lng": -74.1296,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polonia-bakery",
@@ -1175,7 +1442,11 @@
   "v": false,
   "lat": 40.8606,
   "lng": -74.1218,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "most-sacred-heart-of-jesus",
@@ -1194,7 +1465,11 @@
   "v": true,
   "lat": 40.8594,
   "lng": -74.1066,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-joseph-sw-jozefa",
@@ -1213,7 +1488,11 @@
   "v": true,
   "lat": 40.8611,
   "lng": -74.1226,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-stanislaus-kostka",
@@ -1232,7 +1511,11 @@
   "v": true,
   "lat": 40.8795,
   "lng": -74.1088,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-john-kanty",
@@ -1251,7 +1534,11 @@
   "v": false,
   "lat": 40.8648,
   "lng": -74.1418,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-theresa-sw-teresy",
@@ -1270,7 +1557,11 @@
   "v": true,
   "lat": 40.6262,
   "lng": -74.2377,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "krowicki-mccracken-funeral-home",
@@ -1289,7 +1580,11 @@
   "v": true,
   "lat": 40.6366,
   "lng": -74.2276,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "kamienski-funeral-homes",
@@ -1308,7 +1603,11 @@
   "v": false,
   "lat": 40.8572,
   "lng": -74.1081,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "warner-wozniak-funeral-service",
@@ -1327,7 +1626,11 @@
   "v": false,
   "lat": 40.8616,
   "lng": -74.1036,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "evolution-european-beauty-salon",
@@ -1346,7 +1649,11 @@
   "v": true,
   "lat": 40.8771,
   "lng": -74.1086,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "prestige-european-salon-spa",
@@ -1365,7 +1672,11 @@
   "v": true,
   "lat": 40.6113,
   "lng": -74.2768,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "salon-enessa",
@@ -1384,7 +1695,11 @@
   "v": false,
   "lat": 40.8838,
   "lng": -74.1052,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "la-salon",
@@ -1403,7 +1718,11 @@
   "v": true,
   "lat": 40.8842,
   "lng": -74.0988,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "monika-mazurkiewicz-european-nail-art-studio",
@@ -1422,7 +1741,11 @@
   "v": true,
   "lat": 40.8566,
   "lng": -74.1087,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "goldilocks-children-learning-center",
@@ -1441,7 +1764,11 @@
   "v": true,
   "lat": 40.8492,
   "lng": -74.1122,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "goldilocks-learning-center-rutherford",
@@ -1460,7 +1787,11 @@
   "v": true,
   "lat": 40.8262,
   "lng": -74.104,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "happy-times-daycare",
@@ -1479,7 +1810,11 @@
   "v": true,
   "lat": 40.8738,
   "lng": -74.1041,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polstar-djs",
@@ -1498,7 +1833,11 @@
   "v": true,
   "lat": 40.899,
   "lng": -74.0926,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "alpine-entertainment",
@@ -1517,7 +1856,11 @@
   "v": true,
   "lat": 40.904,
   "lng": -74.1185,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "ladyslipperposy-floral-couture",
@@ -1536,7 +1879,11 @@
   "v": true,
   "lat": 40.8407,
   "lng": -74.301,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "puzio-brothers-llc",
@@ -1555,7 +1902,11 @@
   "v": false,
   "lat": 40.8555,
   "lng": -74.109,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "sylwester-z-dj-em-kubaskiem-wallington",
@@ -1574,7 +1925,11 @@
   "v": true,
   "lat": 40.8531,
   "lng": -74.1118,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "piotr-rubik-koncert-swiateczny-newark",
@@ -1593,7 +1948,11 @@
   "v": true,
   "lat": 40.7287,
   "lng": -74.1533,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "prof-camila-krysicka-janniger-md",
@@ -1612,7 +1971,11 @@
   "v": true,
   "lat": 40.8509,
   "lng": -74.1131,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-alina-borkowska",
@@ -1631,7 +1994,11 @@
   "v": true,
   "lat": 40.6755,
   "lng": -74.2653,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "irena-bartman-fila",
@@ -1650,7 +2017,11 @@
   "v": true,
   "lat": 40.8011,
   "lng": -74.1964,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-iwona-wysocka-dds",
@@ -1669,7 +2040,11 @@
   "v": true,
   "lat": 40.6606,
   "lng": -74.1245,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-scott-dubowsky-dmd",
@@ -1688,7 +2063,11 @@
   "v": true,
   "lat": 40.6633,
   "lng": -74.1195,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dr-ewa-baginski-dmd",
@@ -1707,7 +2086,11 @@
   "v": true,
   "lat": 40.629,
   "lng": -74.247,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "jerry-moczerniuk-pt-dpt",
@@ -1726,7 +2109,11 @@
   "v": true,
   "lat": 40.2869,
   "lng": -74.2952,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "our-lady-of-czestochowa-mb-czestochowskiej",
@@ -1745,7 +2132,11 @@
   "v": true,
   "lat": 40.7449,
   "lng": -74.1584,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-casimir-sw-kazimierza",
@@ -1764,7 +2155,11 @@
   "v": true,
   "lat": 40.7235,
   "lng": -74.1591,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-adalbert-sw-wojciecha",
@@ -1783,7 +2178,11 @@
   "v": true,
   "lat": 40.6509,
   "lng": -74.1906,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-mary-of-ostrabrama-mb-ostrobramskiej",
@@ -1802,7 +2201,11 @@
   "v": true,
   "lat": 40.4499,
   "lng": -74.3776,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-john-paul-ii-sw-jana-pawla-ii",
@@ -1821,7 +2224,11 @@
   "v": true,
   "lat": 40.5155,
   "lng": -74.2645,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "sacred-heart-najsw-serca-pana-jezusa",
@@ -1840,7 +2247,11 @@
   "v": true,
   "lat": 40.48,
   "lng": -74.2901,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "holy-cross-sw-krzyza",
@@ -1859,7 +2270,11 @@
   "v": true,
   "lat": 40.2065,
   "lng": -74.7506,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-hedwig-sw-jadwigi",
@@ -1878,7 +2293,11 @@
   "v": true,
   "lat": 40.2385,
   "lng": -74.7501,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "st-joseph-sw-jozefa-camden",
@@ -1897,7 +2316,11 @@
   "v": true,
   "lat": 39.9307,
   "lng": -75.1099,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "heart-of-europe",
@@ -1916,7 +2339,11 @@
   "v": true,
   "lat": 40.4206,
   "lng": -74.3763,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "henry-s-deli-trenton",
@@ -1935,7 +2362,11 @@
   "v": true,
   "lat": 40.2391,
   "lng": -74.7496,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "sawa-deli",
@@ -1954,7 +2385,11 @@
   "v": true,
   "lat": 40.6672,
   "lng": -74.1187,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "wysocki-cpa-llc",
@@ -1973,7 +2408,11 @@
   "v": true,
   "lat": 40.6179,
   "lng": -74.3228,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "zofia-spagnuolo-aaa-travel",
@@ -1992,7 +2431,11 @@
   "v": true,
   "lat": 40.9098,
   "lng": -74.0302,
-  "approx": false
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "polska-szkola-w-manville",
@@ -2011,7 +2454,11 @@
   "v": true,
   "lat": 40.541,
   "lng": -74.5875,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "dagmara-kubisiak-tlumaczka",
@@ -2030,26 +2477,11 @@
   "v": true,
   "lat": 40.4821,
   "lng": -74.2829,
-  "approx": true
- },
- {
-  "id": "akademia-mlodej-polonii-young-polonia-academy",
-  "k": "school",
-  "n": "Akademia Młodej Polonii / Young Polonia Academy",
-  "s": [
-   "Polska szkoła i zajęcia dodatkowe dla dzieci",
-   "Polish school and extra activities for kids"
-  ],
-  "a": "61 Wesley St",
-  "t": "Clifton",
-  "p": "(201) 575-9630",
-  "w": "https://www.facebook.com/youngpoloniaacademy",
-  "ig": "https://www.instagram.com/youngpoloniaacademy/",
-  "o": "piątki 17:30–20:30 starsze klasy · soboty 10:00–13:00 młodsze klasy",
-  "v": true,
-  "lat": 40.8584,
-  "lng": -74.1638,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  },
  {
   "id": "warsztaty-stroikow-swiatecznych-akademia-mlodej-polonii",
@@ -2068,6 +2500,10 @@
   "v": true,
   "lat": 40.8584,
   "lng": -74.1638,
-  "approx": true
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": ""
  }
 ]

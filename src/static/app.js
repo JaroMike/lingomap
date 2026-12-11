@@ -61,7 +61,7 @@ if(el.dataset.lat){const ll=[+el.dataset.lat,+el.dataset.lng];map.setView(ll,15)
 const D=JSON.parse(document.getElementById('data').textContent),U=JSON.parse(document.getElementById('ui').textContent);
 const grp=L.layerGroup();
 grp.addTo(map);
-const mk={};D.forEach(d=>{mk[d.id]=L.marker([d.lat,d.lng],{icon:dot(U.cats[d.k].c),title:d.n}).bindPopup(`<b>${esc(d.n)}</b><br>${esc(d.s)}<br>${esc(d.a)}, ${esc(d.t)}<br><a href="${d.u}">${U.L==='pl'?'Szczegóły':'Details'} →</a>`);grp.addLayer(mk[d.id]);
+const mk={};D.forEach(d=>{mk[d.id]=L.marker([d.lat,d.lng],{icon:d.f?icon('#d4a640'):dot(U.cats[d.k].c),title:d.n,zIndexOffset:d.f?1000:0}).bindPopup(`<b>${esc(d.n)}</b><br>${esc(d.s)}<br>${esc(d.a)}, ${esc(d.t)}<br><a href="${d.u}">${U.L==='pl'?'Szczegóły':'Details'} →</a>`);grp.addLayer(mk[d.id]);
  mk[d.id].on('click',()=>{const c=document.querySelector(`.card[data-id="${d.id}"]`);if(c){if(c.hidden&&small()){lim=99999;apply(true)}document.querySelectorAll('.card.on').forEach(x=>x.classList.remove('on'));c.classList.add('on');if(window.innerWidth>=960)c.scrollIntoView({behavior:'smooth',block:'center'})}})});
 const fit=ids=>{const ll=ids.map(i=>mk[i].getLatLng());if(ll.length)map.fitBounds(L.latLngBounds(ll),{padding:[30,30],maxZoom:15})};
 // wybór startowy: okolice Clifton/Wallington, jeśli to strona główna

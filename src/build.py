@@ -107,7 +107,9 @@ for d in raw:
     approx = bool(d.get("q")) or any(w in (d.get("o", "") + d["a"]) for w in ("orientacyjna", "do potwierdzenia", "pinezka"))
     places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
                    "p": d.get("p", ""), "w": d.get("w", ""), "ig": d.get("ig", ""), "o": d.get("o", ""), "v": bool(d["v"]),
-                   "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx})
+                   "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx,
+                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", "")})
+places.sort(key=lambda p: not p["f"])  # wyróżnione na górze list
 towns = sorted({p["t"] for p in places})
 json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
 
@@ -171,7 +173,8 @@ def card(p, L, show_town=True):
     t = T[L]
     tags = f'<span class="tag" style="--c:{CAT[p["k"]]["c"]}">{e(CAT[p["k"]][L])}</span><span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'
     phone = f'<a class="tel" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>' if p["p"] else ""
-    return f"""<article class="card" data-id="{p['id']}">
+    if p["f"]: tags = f'<span class="tag star">★ {"Wyróżnione" if L=="pl" else "Featured"}</span>' + tags
+    return f"""<article class="card{' feat-on' if p['f'] else ''}" data-id="{p['id']}">
   <h3><a href="{url_place(p, L)}">{e(p['n'])}</a></h3>
   <div class="meta">{e(p['s'][0 if L=='pl' else 1])} · {e(p['a'])}{', ' + e(p['t']) if show_town else ''}</div>
   <div class="tags">{tags}</div>
@@ -218,7 +221,7 @@ for f in os.listdir("static"): shutil.copy(os.path.join("static", f), os.path.jo
 
 def mapdata(sub, L):
     return json.dumps([{"id": p["id"], "k": p["k"], "n": p["n"], "s": p["s"][0 if L=='pl' else 1], "a": p["a"], "t": p["t"], "p": p["p"],
-                        "v": p["v"], "lat": p["lat"], "lng": p["lng"], "u": url_place(p, L), "g": gmaps(p)} for p in sub], ensure_ascii=False).replace("<", "\\u003c")
+                        "v": p["v"], "f": p["f"], "lat": p["lat"], "lng": p["lng"], "u": url_place(p, L), "g": gmaps(p)} for p in sub], ensure_ascii=False).replace("<", "\\u003c")
 
 def ui_json(L):
     t = T[L]
@@ -309,14 +312,16 @@ for L in ("pl", "en"):
         if p.get("ig"): rows.append(("Instagram", f'<a href="{e(p["ig"])}" target="_blank" rel="noopener">@{e(p["ig"].rstrip("/").split("/")[-1])}</a>'))
         if p["w"]: rows.append((t["www"], f'<a href="{e(p["w"])}" target="_blank" rel="noopener">{e(re.sub(r"^https?://(www\\.)?", "", p["w"]).rstrip("/"))}</a>'))
         rows.append((t["langs"], f'<span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'))
-        if p["o"] and L == "pl": rows.append((t["note"], e(p["o"])))
+        if p["f"] and p["desc"]: rows.insert(0, (("O nas" if L=="pl" else "About"), e(p["desc"])))
+        if p["f"] and p["hrs"]: rows.append((("Godziny / zajęcia" if L=="pl" else "Hours / classes"), e(p["hrs"])))
+        if p["o"] and L == "pl" and not (p["f"] and p["hrs"]): rows.append((t["note"], e(p["o"])))
         notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] in ("kid", "school") else [])
         title = f'{p["n"]}, {p["t"]} NJ | Lingomap'
         desc = f'{p["s"][0 if L=="pl" else 1]}. {p["a"]}, {p["t"]}, NJ. ' + (t["ok"].capitalize() + "." if p["v"] else "")
         body = f"""<main class="place" data-pid="{p['id']}">
   <nav class="crumbs"><a href="{t['home']}">Lingomap</a> › <a href="{url_town(p['t'], L)}">{e(p['t'])}</a> › <a href="{url_cat(p['k'], L)}">{e(CAT[p['k']][L])}</a></nav>
   <div class="pgrid">
-    <section class="pcard"><h1>{e(p['n'])}</h1><p class="sub">{e(p['s'][0 if L=='pl' else 1])}</p>
+    <section class="pcard{' feat-on' if p['f'] else ''}">{('<p class="starline">★ '+('Wyróżnione' if L=='pl' else 'Featured')+'</p>') if p['f'] else ''}<h1>{e(p['n'])}</h1><p class="sub">{e(p['s'][0 if L=='pl' else 1])}</p>
       <dl>{''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in rows)}</dl>
       <div class="acts big">{f'<a class="btn main" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{t["call"]}</a>' if p['p'] else ''}<a class="btn" href="{gmaps(p)}" target="_blank" rel="noopener">{t['gmaps']} ↗</a></div>
       {share_block(L, u, p['n'])}
@@ -353,7 +358,9 @@ for L in ("pl", "en"):
         u = url_cat(k, L)
         if k in ("doc", "den", "law"): h1 = (f"{CAT[k]['pl']} mówiący po polsku w New Jersey" if L == "pl" else f"Polish-speaking {CAT[k]['en'].lower()} in New Jersey")
         else: h1 = (f"{CAT[k]['pl']}: po polsku w New Jersey" if L == "pl" else f"{CAT[k]['en']} in New Jersey, in Polish")
-        groups = "".join(f'<h2>{e(x)}</h2><div class="list">{"".join(card(p, L, False) for p in sub if p["t"]==x)}</div>' for x in towns if any(p["t"]==x for p in sub))
+        groups = "".join(f'<h2>{e(x)}</h2><div class="list">{"".join(card(p, L, False) for p in sub if p["t"]==x and not p["f"])}</div>' for x in towns if any(p["t"]==x and not p["f"] for p in sub))
+        fsub = [p for p in sub if p["f"]]
+        if fsub: groups = f'<h2>{"Wyróżnione" if L=="pl" else "Featured"}</h2><div class="list">{"".join(card(p, L) for p in fsub)}</div>' + groups
         desc = f"{t['places'](len(sub))}: " + ", ".join(sorted({p['t'] for p in sub})) + "."
         body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(CAT[k][L])}</nav>
   <h1>{e(h1)}</h1><p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
