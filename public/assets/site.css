@@ -254,3 +254,14 @@ dd{margin:0}
 .brand{color:#6e1f2b}
 .nav a.addbiz,.btn.main,.btn.gold{background:linear-gradient(135deg,#8c2f3d,#6e1f2b);color:#fff;border-color:#6e1f2b}
 @media(max-width:759px){.hero{border-radius:0 0 22px 22px}}
+/* mocniejsze nagłówki (v16) */
+.hero h1{font-size:clamp(40px,6vw,64px);color:#6e1f2b;text-shadow:0 2px 0 #f3d99e}
+.boardhead h2,.band h2,.town h2{font-size:36px;color:#6e1f2b;letter-spacing:.01em}
+.boardhead h2::after,.band h2::after,.town h2::after{content:"";display:block;width:90px;height:5px;border-radius:5px;margin-top:6px;background:linear-gradient(90deg,#a8741f,#c9973a 50%,#e8b4b8)}
+.town h1,.place h1,.biz h1{color:#6e1f2b;text-shadow:0 2px 0 #f3d99e}
+.card h3{font-size:25px;letter-spacing:.005em}
+.card h3 a{color:#6e1f2b;text-decoration:underline;text-decoration-color:#d9b46a;text-decoration-thickness:2px;text-underline-offset:5px}
+.card.feat-on h3{font-size:28px}
+.pbody h3{font-size:22px}
+.ftile h3{font-size:28px}
+@media(max-width:759px){.hero h1{font-size:38px}.boardhead h2,.band h2,.town h2{font-size:31px}.card h3{font-size:23px}.card.feat-on h3{font-size:25px}.ftile h3{font-size:26px}}
