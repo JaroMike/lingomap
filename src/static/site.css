@@ -190,3 +190,9 @@ dd{margin:0}
 .card.feat-on,.pcard.feat-on{border:2px solid #c9a24a;box-shadow:0 0 0 3px #f6ecdc,0 4px 16px rgba(140,106,53,.14);background:linear-gradient(180deg,#fffaf0,#fff 60%)}
 .tag.star{background:linear-gradient(135deg,#d4b483,#b8935a);color:#fff;border-color:#b8935a;font-weight:600}
 .starline{margin:0 0 6px;font:600 13px Inter,sans-serif;letter-spacing:.04em;color:#8c6a35}
+.cthumb{width:calc(100% + 28px);margin:-12px -14px 10px;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:12px 12px 0 0}
+@media(min-width:760px){.cthumb{width:calc(100% + 32px);margin:-14px -16px 10px}}
+.gallery{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 14px;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}
+.gallery a{flex:0 0 min(80%,320px);scroll-snap-align:start}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
