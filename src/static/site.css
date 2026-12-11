@@ -214,3 +214,9 @@ dd{margin:0}
 .track .slide:not(.invite):nth-child(3n+2),.pgrid .pcard:not(.invite):nth-child(3n+2){background:linear-gradient(160deg,#eef5ef,#fffdf8 60%);border:2px solid #c6dccb}
 .track .slide:not(.invite):nth-child(3n),.pgrid .pcard:not(.invite):nth-child(3n){background:linear-gradient(160deg,#eef2f9,#fffdf8 60%);border:2px solid #c9d5ea}
 .ftile{border:2px solid color-mix(in srgb,var(--c) 40%,#e8dcc8);border-left:8px solid var(--c);background:linear-gradient(135deg,color-mix(in srgb,var(--c) 20%,#fffdf8),#fffdf8 75%)}
+/* mocniej + bordowe nagłówki kart (v14) */
+.card h3 a,.pbody h3,.ftile h3{color:#7a2633}
+.card h3 a:hover{color:#5c1a25}
+.card{border-width:2.5px;border-left-width:8px;background:linear-gradient(135deg,color-mix(in srgb,var(--c,#f6ecdc) 20%,#fffdf9),#fffdf9 70%);box-shadow:0 4px 14px rgba(122,38,51,.10)}
+.card.feat-on{border-width:3px;border-left-width:9px}
+.ftile{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 28%,#fffdf8),#fffdf8 80%)}
