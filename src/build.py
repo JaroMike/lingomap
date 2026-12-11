@@ -185,7 +185,7 @@ def json_ld_place(p, L):
          "description": p["s"][0 if L == 'pl' else 1]}
     if not p["approx"]: j["geo"] = {"@type": "GeoCoordinates", "latitude": p["lat"], "longitude": p["lng"]}
     if p["p"]: j["telephone"] = "+1 " + p["p"]
-    if p["w"]: j["sameAs"] = [p["w"]]
+    if p["w"]: j["sameAs"] = [p["w"]] + ([p["ig"]] if p.get("ig") else [])
     if p["v"]: j["knowsLanguage"] = ["pl", "en"]
     return j
 
@@ -304,6 +304,7 @@ for L in ("pl", "en"):
         rows = [(t["category"], f'<a href="{url_cat(p["k"], L)}">{e(CAT[p["k"]][L])}</a>'),
                 (t["address"], f'{e(p["a"])}, <a href="{url_town(p["t"], L)}">{e(p["t"])}</a>, NJ')]
         if p["p"]: rows.append((t["phone"], f'<a href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>'))
+        if p.get("ig"): rows.append(("Instagram", f'<a href="{e(p["ig"])}" target="_blank" rel="noopener">@{e(p["ig"].rstrip("/").split("/")[-1])}</a>'))
         if p["w"]: rows.append((t["www"], f'<a href="{e(p["w"])}" target="_blank" rel="noopener">{e(re.sub(r"^https?://(www\\.)?", "", p["w"]).rstrip("/"))}</a>'))
         rows.append((t["langs"], f'<span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'))
         if p["o"] and L == "pl": rows.append((t["note"], e(p["o"])))

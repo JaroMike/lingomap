@@ -1595,7 +1595,9 @@
   "v": true,
   "q": true,
   "y": 40.8584,
-  "x": -74.1638
+  "x": -74.1638,
+  "w": "https://www.facebook.com/youngpoloniaacademy",
+  "ig": "https://www.instagram.com/youngpoloniaacademy/"
  },
  {
   "k": "fest",
@@ -1611,6 +1613,7 @@
   "v": true,
   "q": true,
   "y": 40.8584,
-  "x": -74.1638
+  "x": -74.1638,
+  "w": "https://www.facebook.com/youngpoloniaacademy"
  }
 ]
