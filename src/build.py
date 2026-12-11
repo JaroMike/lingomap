@@ -104,7 +104,7 @@ for d in raw:
     seen.add(sl)
     approx = bool(d.get("q")) or any(w in (d.get("o", "") + d["a"]) for w in ("orientacyjna", "do potwierdzenia", "pinezka"))
     places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
-                   "p": d.get("p", ""), "w": d.get("w", ""), "o": d.get("o", ""), "v": bool(d["v"]),
+                   "p": d.get("p", ""), "w": d.get("w", ""), "ig": d.get("ig", ""), "o": d.get("o", ""), "v": bool(d["v"]),
                    "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx})
 towns = sorted({p["t"] for p in places})
 json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
