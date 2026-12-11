@@ -265,3 +265,5 @@ dd{margin:0}
 .pbody h3{font-size:22px}
 .ftile h3{font-size:28px}
 @media(max-width:759px){.hero h1{font-size:38px}.boardhead h2,.band h2,.town h2{font-size:31px}.card h3{font-size:23px}.card.feat-on h3{font-size:25px}.ftile h3{font-size:26px}}
+/* 11.12 – zwykłe karty firm jaśniejsze (te same kolory), wyróżnione bez zmian */
+.card:not(.feat-on){background:color-mix(in srgb,var(--c,#f6ecdc) 12%,#fffcf7);border:2px solid color-mix(in srgb,var(--c,#c9a874) 45%,#fff);border-left:8px solid color-mix(in srgb,var(--c,#c9a874) 70%,#fff);box-shadow:0 3px 12px rgba(122,38,51,.08)}
