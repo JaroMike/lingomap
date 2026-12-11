@@ -1393,6 +1393,32 @@
    "pin_approximate": true,
    "url_pl": "https://lingomap.net/miejsce/dagmara-kubisiak-tlumaczka/",
    "url_en": "https://lingomap.net/en/place/dagmara-kubisiak-tlumaczka/"
+  },
+  {
+   "name": "Akademia Młodej Polonii / Young Polonia Academy",
+   "category": "Kids activities",
+   "address": "61 Wesley St",
+   "town": "Clifton",
+   "state": "NJ",
+   "phone": "(201) 575-9630",
+   "website": null,
+   "polish_confirmed": true,
+   "pin_approximate": true,
+   "url_pl": "https://lingomap.net/miejsce/akademia-mlodej-polonii-young-polonia-academy/",
+   "url_en": "https://lingomap.net/en/place/akademia-mlodej-polonii-young-polonia-academy/"
+  },
+  {
+   "name": "Warsztaty stroików świątecznych – Akademia Młodej Polonii",
+   "category": "Festivals & events",
+   "address": "61 Wesley St",
+   "town": "Clifton",
+   "state": "NJ",
+   "phone": "(201) 575-9630",
+   "website": null,
+   "polish_confirmed": true,
+   "pin_approximate": true,
+   "url_pl": "https://lingomap.net/miejsce/warsztaty-stroikow-swiatecznych-akademia-mlodej-polonii/",
+   "url_en": "https://lingomap.net/en/place/warsztaty-stroikow-swiatecznych-akademia-mlodej-polonii/"
   }
  ]
 }

@@ -1580,5 +1580,37 @@
   "q": true,
   "y": 40.4821,
   "x": -74.2829
+ },
+ {
+  "k": "kid",
+  "n": "Akademia Młodej Polonii / Young Polonia Academy",
+  "s": [
+   "Polska szkoła i zajęcia dodatkowe dla dzieci",
+   "Polish school and extra activities for kids"
+  ],
+  "o": "piątki 17:30–20:30 starsze klasy · soboty 10:00–13:00 młodsze klasy · info@youngpoloniaacademy.com",
+  "a": "61 Wesley St",
+  "t": "Clifton",
+  "p": "(201) 575-9630",
+  "v": true,
+  "q": true,
+  "y": 40.8584,
+  "x": -74.1638
+ },
+ {
+  "k": "fest",
+  "n": "Warsztaty stroików świątecznych – Akademia Młodej Polonii",
+  "s": [
+   "Warsztaty świąteczne, 11 grudnia 2026, 19:00–21:00",
+   "Christmas wreath workshop, Dec 11, 2026, 7–9 pm"
+  ],
+  "o": "11.12.2026 · 19:00–21:00 · szczegóły i zapisy: (201) 575-9630",
+  "a": "61 Wesley St",
+  "t": "Clifton",
+  "p": "(201) 575-9630",
+  "v": true,
+  "q": true,
+  "y": 40.8584,
+  "x": -74.1638
  }
 ]
