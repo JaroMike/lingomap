@@ -22,6 +22,7 @@ INV = {
  "pre": {"pl": "Prowadzisz przedszkole, żłobek albo opiekę nad dziećmi po polsku?", "en": "Run a Polish-speaking preschool or daycare?"},
  "sew": {"pl": "Szyjesz, skracasz spodnie, przerabiasz sukienki albo suknie ślubne po polsku?", "en": "Do you sew or do alterations in Polish?"},
  "dom": {"pl": "Robisz coś w domu: torty, szycie, makijaż, paznokcie, korepetycje, opiekę nad dziećmi albo przebierasz się za Mikołaja? Dodaj się za darmo, nie musisz mieć firmy ani lokalu.", "en": "Do you offer something from home: cakes, sewing, makeup, nails, tutoring, babysitting or Santa visits? Add yourself for free, no shop needed."},
+ "nat": {"pl": "Robisz naturalne kosmetyki, mydła, świece, zioła, miód, przetwory albo zdrowe przekąski? Dodaj się za darmo, nie musisz mieć sklepu.", "en": "Do you make natural cosmetics, soaps, candles, herbs, honey, preserves or healthy snacks? Add yourself for free, no shop needed."},
  "flow": {"pl": "Prowadzisz kwiaciarnię albo robisz bukiety i dekoracje po polsku?", "en": "Run a florist or make arrangements in Polish?"},
 }
 
@@ -48,6 +49,7 @@ CAT = {
  "sew":  {"pl": "Krawcowe i poprawki", "en": "Seamstresses & alterations", "slug_pl": "krawcowe", "slug_en": "alterations", "c": "#b8c4e6", "schema": "LocalBusiness"},
  "flow": {"pl": "Kwiaciarnie", "en": "Florists", "slug_pl": "kwiaciarnie", "slug_en": "florists", "c": "#a8cf8e", "schema": "Florist"},
  "pre":  {"pl": "Przedszkola i żłobki", "en": "Preschools & daycare", "slug_pl": "przedszkola", "slug_en": "preschools", "c": "#f2c46d", "schema": "Preschool"},
+ "nat": {"pl": "Naturalne produkty", "en": "Natural products", "slug_pl": "naturalne-produkty", "slug_en": "natural-products", "c": "#a9c48b", "schema": "Store"},
  "dom": {"pl": "Usługi z domu", "en": "Home-based services", "slug_pl": "uslugi-z-domu", "slug_en": "home-based-services", "c": "#f0a7a0", "schema": "LocalBusiness"},
  "school": {"pl": "Polskie szkoły", "en": "Polish schools", "slug_pl": "polskie-szkoly", "slug_en": "polish-schools", "c": "#9fc3e8", "schema": "EducationalOrganization"},
  "kid": {"pl": "Zajęcia dla dzieci", "en": "Kids activities", "slug_pl": "zajecia-dla-dzieci", "slug_en": "kids-activities", "c": "#e8cf7f", "schema": "EducationalOrganization"},
