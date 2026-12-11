@@ -36,6 +36,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [West Caldwell](https://lingomap.net/en/town/west-caldwell/)
 
 ## Categories
+- [Polish schools](https://lingomap.net/en/category/polish-schools/)
 - [Kids activities](https://lingomap.net/en/category/kids-activities/)
 - [Festivals & events](https://lingomap.net/en/category/festivals/)
 - [Doctors](https://lingomap.net/en/category/doctors/)

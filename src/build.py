@@ -18,6 +18,7 @@ INV = {
  "party": {"pl": "DJ, Święty Mikołaj na wizytę w domu, balony i dekoracje, makijaż na wesela, magicy i animatorzy dla dzieci. Robisz takie rzeczy po polsku?", "en": "DJs, Santa home visits, balloons and decor, event makeup, magicians and kids entertainers. Do this in Polish?"},
  "cake": {"pl": "Pieczesz w domu ciasta, torty albo pierniki na zamówienie?", "en": "Do you bake cakes or cookies to order at home?"},
  "cat": {"pl": "Robisz catering na wesela, komunie, chrzciny albo pierogi na zamówienie?", "en": "Do you cater weddings, communions or make pierogi to order?"},
+ "kid": {"pl": "Prowadzisz zajęcia dla dzieci po polsku: taniec, sport, plastykę, harcerstwo?", "en": "Run kids activities in Polish: dance, sports, art, scouts?"},
  "pre": {"pl": "Prowadzisz przedszkole, żłobek albo opiekę nad dziećmi po polsku?", "en": "Run a Polish-speaking preschool or daycare?"},
  "sew": {"pl": "Szyjesz, skracasz spodnie, przerabiasz sukienki albo suknie ślubne po polsku?", "en": "Do you sew or do alterations in Polish?"},
  "dom": {"pl": "Robisz coś w domu: torty, szycie, makijaż, paznokcie, korepetycje, opiekę nad dziećmi albo przebierasz się za Mikołaja? Dodaj się za darmo, nie musisz mieć firmy ani lokalu.", "en": "Do you offer something from home: cakes, sewing, makeup, nails, tutoring, babysitting or Santa visits? Add yourself for free, no shop needed."},
@@ -48,9 +49,10 @@ CAT = {
  "flow": {"pl": "Kwiaciarnie", "en": "Florists", "slug_pl": "kwiaciarnie", "slug_en": "florists", "c": "#a8cf8e", "schema": "Florist"},
  "pre":  {"pl": "Przedszkola i żłobki", "en": "Preschools & daycare", "slug_pl": "przedszkola", "slug_en": "preschools", "c": "#f2c46d", "schema": "Preschool"},
  "dom": {"pl": "Usługi z domu", "en": "Home-based services", "slug_pl": "uslugi-z-domu", "slug_en": "home-based-services", "c": "#f0a7a0", "schema": "LocalBusiness"},
+ "school": {"pl": "Polskie szkoły", "en": "Polish schools", "slug_pl": "polskie-szkoly", "slug_en": "polish-schools", "c": "#9fc3e8", "schema": "EducationalOrganization"},
  "kid": {"pl": "Zajęcia dla dzieci", "en": "Kids activities", "slug_pl": "zajecia-dla-dzieci", "slug_en": "kids-activities", "c": "#e8cf7f", "schema": "EducationalOrganization"},
 }
-CAT = {k: CAT[k] for k in ["kid", "dom", "fest"] + [k for k in CAT if k not in ("kid", "dom", "fest")]}
+CAT = {k: CAT[k] for k in ["school", "kid", "dom", "fest"] + [k for k in CAT if k not in ("school", "kid", "dom", "fest")]}
 T = {
  "pl": {"lang": "pl", "home": "/", "place": "miejsce", "town": "miasto", "cat": "kategoria", "biz": "dla-firm",
         "title": "Lingomap: polskojęzyczne usługi w New Jersey",
@@ -264,8 +266,8 @@ def feat_section(L):
         n = sum(1 for p in places if p["k"] == k)
         return f'<a class="ftile" href="{url_cat(k, L)}" style="--c:{CAT[k]["c"]}"><h3>{e(CAT[k][L])}</h3><p>{txt}</p><span>{T[L]["places"](n) if n else ("Dodaj się jako pierwsza →" if L=="pl" else "Be the first to join →")}</span></a>'
     if L == "pl":
-        return '<section class="feat">' + tile("kid", "Szkoły sobotnie, taniec, harcerstwo, sport i zajęcia dla całych rodzin.") + tile("dom", "Torty, szycie, makijaż, paznokcie, korepetycje, przebieranie się za Mikołaja: usługi robione w domu przez sąsiadki.") + '</section>'
-    return '<section class="feat">' + tile("kid", "Saturday schools, dance, scouts, sports and family activities.") + tile("dom", "Cakes, sewing, makeup, nails, tutoring and Santa visits, made at home by neighbors.") + '</section>'
+        return '<section class="feat">' + tile("school", "Szkoły sobotnie i dokształcające: język polski, historia i tradycje.") + tile("kid", "Taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.") + tile("dom", "Torty, szycie, makijaż, paznokcie, korepetycje, przebieranie się za Mikołaja: usługi robione w domu przez sąsiadki.") + '</section>'
+    return '<section class="feat">' + tile("school", "Polish Saturday schools: language, history and traditions.") + tile("kid", "Dance, scouts, sports, workshops and family activities.") + tile("dom", "Cakes, sewing, makeup, nails, tutoring and Santa visits, made at home by neighbors.") + '</section>'
 
 sitemap = []
 for L in ("pl", "en"):
@@ -308,7 +310,7 @@ for L in ("pl", "en"):
         if p["w"]: rows.append((t["www"], f'<a href="{e(p["w"])}" target="_blank" rel="noopener">{e(re.sub(r"^https?://(www\\.)?", "", p["w"]).rstrip("/"))}</a>'))
         rows.append((t["langs"], f'<span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'))
         if p["o"] and L == "pl": rows.append((t["note"], e(p["o"])))
-        notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] == "kid" else [])
+        notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] in ("kid", "school") else [])
         title = f'{p["n"]}, {p["t"]} NJ | Lingomap'
         desc = f'{p["s"][0 if L=="pl" else 1]}. {p["a"]}, {p["t"]}, NJ. ' + (t["ok"].capitalize() + "." if p["v"] else "")
         body = f"""<main class="place" data-pid="{p['id']}">
@@ -354,7 +356,7 @@ for L in ("pl", "en"):
         groups = "".join(f'<h2>{e(x)}</h2><div class="list">{"".join(card(p, L, False) for p in sub if p["t"]==x)}</div>' for x in towns if any(p["t"]==x for p in sub))
         desc = f"{t['places'](len(sub))}: " + ", ".join(sorted({p['t'] for p in sub})) + "."
         body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(CAT[k][L])}</nav>
-  <h1>{e(h1)}</h1><p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k=='kid' else ''}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
+  <h1>{e(h1)}</h1><p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
   <div class="tgrid"><div>{groups}</div><div class="pmap"><div id="map" class="small-map multi" aria-label="{t['nav_map']}"></div></div></div></main>
 <script id="data" type="application/json">{mapdata(sub, L)}</script>
 <script id="ui" type="application/json">{ui_json(L)}</script>

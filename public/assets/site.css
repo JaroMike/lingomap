@@ -185,3 +185,4 @@ dd{margin:0}
  .foot{padding:22px 16px}
  .addcta{padding:14px}
 }
+@media(min-width:960px){.feat{grid-template-columns:repeat(3,1fr)}}

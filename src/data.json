@@ -419,7 +419,7 @@
  },
  {
   "id": "polska-szkola-im-sw-stanislawa-kostki",
-  "k": "kid",
+  "k": "school",
   "n": "Polska Szkoła im. św. Stanisława Kostki",
   "s": [
    "Polska szkoła: język, historia, tradycje",
@@ -685,7 +685,7 @@
  },
  {
   "id": "polska-szkola-im-karola-wojtyly",
-  "k": "kid",
+  "k": "school",
   "n": "Polska Szkoła im. Karola Wojtyły",
   "s": [
    "Polska szkoła",
@@ -704,7 +704,7 @@
  },
  {
   "id": "polska-szkola-doksztalcajaca-im-kazimierza-pulaskiego",
-  "k": "kid",
+  "k": "school",
   "n": "Polska Szkoła Dokształcająca im. Kazimierza Pułaskiego",
   "s": [
    "Polska szkoła sobotnia",
@@ -723,7 +723,7 @@
  },
  {
   "id": "polska-szkola-jagiellonow",
-  "k": "kid",
+  "k": "school",
   "n": "Polska Szkoła Jagiellonów",
   "s": [
    "Polska szkoła sobotnia",
@@ -742,7 +742,7 @@
  },
  {
   "id": "polska-szkola-sw-michala",
-  "k": "kid",
+  "k": "school",
   "n": "Polska Szkoła św. Michała",
   "s": [
    "Polska szkoła sobotnia",
@@ -761,7 +761,7 @@
  },
  {
   "id": "szkola-im-mikolaja-kopernika",
-  "k": "kid",
+  "k": "school",
   "n": "Szkoła im. Mikołaja Kopernika",
   "s": [
    "Polska szkoła sobotnia",
@@ -780,7 +780,7 @@
  },
  {
   "id": "psd-im-sw-kazimierza-krolewicza",
-  "k": "kid",
+  "k": "school",
   "n": "PSD im. św. Kazimierza Królewicza",
   "s": [
    "Polska szkoła sobotnia, klasy K–8",
@@ -799,7 +799,7 @@
  },
  {
   "id": "polska-szkola-im-wladyslawa-reymonta",
-  "k": "kid",
+  "k": "school",
   "n": "Polska Szkoła im. Władysława Reymonta",
   "s": [
    "Polska szkoła sobotnia",
@@ -1996,7 +1996,7 @@
  },
  {
   "id": "polska-szkola-w-manville",
-  "k": "kid",
+  "k": "school",
   "n": "Polska Szkoła w Manville",
   "s": [
    "Polska szkoła sobotnia, także dla dorosłych",
@@ -2034,7 +2034,7 @@
  },
  {
   "id": "akademia-mlodej-polonii-young-polonia-academy",
-  "k": "kid",
+  "k": "school",
   "n": "Akademia Młodej Polonii / Young Polonia Academy",
   "s": [
    "Polska szkoła i zajęcia dodatkowe dla dzieci",
