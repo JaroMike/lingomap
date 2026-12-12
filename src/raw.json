@@ -1785,5 +1785,46 @@
   "end": "2026-12-20",
   "d": "2026-12-20",
   "tm": "19:30"
+ },
+ {
+  "k": "fest",
+  "n": "Holiday Celebration – Bloomfield",
+  "s": [
+   "Świąteczna zabawa dla dzieci: spotkanie z Mikołajem i pokaz magii (po angielsku)",
+   "Kids holiday celebration: Santa meet-and-greet and magic show"
+  ],
+  "a": "Historic Town Green, 84 Broad St",
+  "t": "Bloomfield",
+  "o": "sobota 12.12.2026 · 13:00–16:00 · wstęp wolny · wydarzenie po angielsku, dla dzieci · datę i ewentualne zapisy sprawdź u organizatora (Bloomfield Recreation)",
+  "v": false,
+  "eng": true,
+  "q": true,
+  "y": 40.8068,
+  "x": -74.1854,
+  "d": "2026-12-12",
+  "end": "2026-12-12",
+  "tm": "13:00–16:00",
+  "added": "2026-12-12"
+ },
+ {
+  "k": "fest",
+  "n": "Christmas in the Park – Lyndhurst",
+  "s": [
+   "Świąteczny wieczór w parku: zapalenie choinki, Mikołaj, muzyka (po angielsku)",
+   "Christmas in the Park: tree lighting, Santa, live music"
+  ],
+  "a": "Town Hall Park, Delafield Ave",
+  "t": "Lyndhurst",
+  "w": "https://www.lyndhurstnj.org",
+  "o": "sobota 12.12.2026 · 17:30–21:00 · wstęp wolny · wydarzenie po angielsku, dla rodzin z dziećmi · szczegóły na stronie Township of Lyndhurst",
+  "v": false,
+  "eng": true,
+  "q": true,
+  "y": 40.8123,
+  "x": -74.1243,
+  "d": "2026-12-12",
+  "end": "2026-12-12",
+  "tm": "17:30–21:00",
+  "added": "2026-12-12"
  }
 ]

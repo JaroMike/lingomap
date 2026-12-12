@@ -160,7 +160,8 @@ days.forEach(function(d,i){var s=iso(d),wd=d.getDay()===0?7:d.getDay();
 // tygodniowe zajęcia nie zapychają „Wkrótce”
 var T=pl?{today:'Dziś',tom:'Jutro',wknd:'W ten weekend',soon:'Wkrótce',none:'Na razie nic – zajrzyj niedługo albo dodaj wydarzenie.'}:{today:'Today',tom:'Tomorrow',wknd:'This weekend',soon:'Coming up',none:'Nothing yet – check back soon or add an event.'};
 function item(it){var e=it.e;return '<a class="witem" href="'+e.u+'" style="--c:'+e.c+'"><span class="wd">'+DN[it.d.getDay()]+' '+it.d.getDate()+' '+MN[it.d.getMonth()]+(it.tm?' · '+esc(it.tm):'')+'</span><b>'+esc(e.n)+'</b><small>'+esc(e.k)+' · '+esc(e.t)+(it.x?' · '+esc(it.x):'')+'</small></a>'}
-var html='';['today','tom','wknd','soon'].forEach(function(k){if(!B[k].length)return;html+='<div class="wcol"><h3>'+T[k]+'</h3>'+B[k].slice(0,6).map(item).join('')+'</div>'});
+function tmin(t){var m=String(t||'').match(/(\d{1,2}):(\d{2})/);return m?(+m[1])*60+(+m[2]):9999}
+var html='';['today','tom','wknd','soon'].forEach(function(k){if(!B[k].length)return;B[k].sort(function(a,b){return a.i-b.i||tmin(a.tm)-tmin(b.tm)});html+='<div class="wcol"><h3>'+T[k]+'</h3>'+B[k].slice(0,6).map(item).join('')+'</div>'});
 box.innerHTML=html||'<p class="small">'+T.none+'</p>';
 })();
 

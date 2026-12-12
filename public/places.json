@@ -1497,6 +1497,32 @@
    "pin_approximate": true,
    "url_pl": "https://lingomap.net/miejsce/wielkie-koledowanie-trenton/",
    "url_en": "https://lingomap.net/en/place/wielkie-koledowanie-trenton/"
+  },
+  {
+   "name": "Holiday Celebration – Bloomfield",
+   "category": "Festivals & events",
+   "address": "Historic Town Green, 84 Broad St",
+   "town": "Bloomfield",
+   "state": "NJ",
+   "phone": null,
+   "website": null,
+   "polish_confirmed": false,
+   "pin_approximate": true,
+   "url_pl": "https://lingomap.net/miejsce/holiday-celebration-bloomfield/",
+   "url_en": "https://lingomap.net/en/place/holiday-celebration-bloomfield/"
+  },
+  {
+   "name": "Christmas in the Park – Lyndhurst",
+   "category": "Festivals & events",
+   "address": "Town Hall Park, Delafield Ave",
+   "town": "Lyndhurst",
+   "state": "NJ",
+   "phone": null,
+   "website": "https://www.lyndhurstnj.org",
+   "polish_confirmed": false,
+   "pin_approximate": true,
+   "url_pl": "https://lingomap.net/miejsce/christmas-in-the-park-lyndhurst/",
+   "url_en": "https://lingomap.net/en/place/christmas-in-the-park-lyndhurst/"
   }
  ]
 }

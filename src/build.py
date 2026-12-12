@@ -177,7 +177,7 @@ for d in raw:
     places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
                    "p": d.get("p", ""), "w": d.get("w", ""), "ig": d.get("ig", ""), "o": d.get("o", ""), "v": bool(d["v"]),
                    "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx,
-                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", "")})
+                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng"))})
 places.sort(key=lambda p: not p["f"])  # wyróżnione na górze list
 towns = sorted({p["t"] for p in places})
 json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
@@ -240,7 +240,7 @@ def page(L, title, desc, path, body, alt_path, extra_head="", map_needed=False, 
 
 def card(p, L, show_town=True):
     t = T[L]
-    tags = f'<span class="tag" style="--c:{CAT[p["k"]]["c"]}">{e(CAT[p["k"]][L])}</span><span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'
+    tags = f'<span class="tag" style="--c:{CAT[p["k"]]["c"]}">{e(CAT[p["k"]][L])}</span><span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else (("po angielsku" if L=="pl" else "in English") if p["eng"] else t["chk"])}</span>'
     phone = f'<a class="tel" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>' if p["p"] else ""
     if p["f"]: tags = f'<span class="tag star">★ {"Wyróżnione" if L=="pl" else "Featured"}</span>' + tags
     thumb = f'<img class="cthumb" src="/zdjecia/{e(p["img"][0])}" alt="{e(p["n"])}" loading="lazy">' if p["f"] and p["img"] else ""
@@ -372,7 +372,7 @@ def when_section(L):
 
 def new_section(L):
     lim = (date.today() - timedelta(days=30)).isoformat()
-    sub = sorted([p for p in places if p["added"] and p["added"] >= lim], key=lambda p: p["added"], reverse=True)[:8]
+    sub = sorted([p for p in places if p["added"] and p["added"] >= lim and p["k"] != "fest"], key=lambda p: p["added"], reverse=True)[:8]
     if not sub: return ""
     h = "Nowe na mapie" if L == "pl" else "New on the map"
     items = "".join(f'<a class="newchip" href="{url_place(p, L)}" style="--c:{CAT[p["k"]]["c"]}"><b>{e(p["n"])}</b><small>{e(CAT[p["k"]][L])} · {e(p["t"])}</small></a>' for p in sub)
