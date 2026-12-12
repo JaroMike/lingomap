@@ -193,36 +193,6 @@
   "eng": false
  },
  {
-  "id": "dr-krystyna-szewczyk-szczech",
-  "k": "doc",
-  "n": "Dr Krystyna Szewczyk-Szczech",
-  "s": [
-   "Internista",
-   "Internal medicine"
-  ],
-  "a": "1033 Clifton Ave, Ste 210",
-  "t": "Clifton",
-  "p": "(973) 473-4400",
-  "w": "",
-  "ig": "",
-  "o": "Clifton-Wallington Medical Group · także Garfield i Wallington",
-  "v": true,
-  "lat": 40.8655,
-  "lng": -74.157,
-  "approx": false,
-  "f": false,
-  "fd": "",
-  "desc": "",
-  "hrs": "",
-  "img": [],
-  "d": "",
-  "end": "",
-  "tm": "",
-  "wk": [],
-  "added": "",
-  "eng": false
- },
- {
   "id": "dr-michal-dusza",
   "k": "doc",
   "n": "Dr Michał Dusza",
