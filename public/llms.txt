@@ -1,7 +1,7 @@
 # Lingomap
 
 > Lingomap (https://lingomap.net) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools and kids activities across the United States, growing city by city and state by state.
-Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-11.
+Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-12.
 ## Data
 - [All places as JSON](https://lingomap.net/places.json): name, category, address, phone, whether Polish is confirmed
 ## Towns
@@ -177,3 +177,5 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Polska Szkoła w Manville](https://lingomap.net/en/place/polska-szkola-w-manville/): Polish Saturday school, also adults, Manville (speaks Polish)
 - [Dagmara Kubisiak – tłumaczka](https://lingomap.net/en/place/dagmara-kubisiak-tlumaczka/): Court & medical interpreter PL–EN, South Amboy (speaks Polish)
 - [Wieczór Kolęd w Polish Plates – West Milford](https://lingomap.net/en/place/wieczor-koled-w-polish-plates-west-milford/): Christmas carol evening with live music (Ino Dym), Dec 13, 2026, West Milford (speaks Polish)
+- [Polka Family Band – Bayway Polish Club, Clark](https://lingomap.net/en/place/polka-family-band-bayway-polish-club-clark/): Polka dance with Polka Family Band, Dec 13, 2026, Clark (speaks Polish)
+- [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): Polish carol concert with Kayah, Halina Mlynkova, Kamil Bednarek and more, Dec 20, 2026, Trenton (speaks Polish)

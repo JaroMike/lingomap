@@ -1,6 +1,6 @@
 {
  "name": "Lingomap",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "license": "Business contact data from public sources; please link back to lingomap.net",
  "places": [
   {
@@ -1471,6 +1471,32 @@
    "pin_approximate": true,
    "url_pl": "https://lingomap.net/miejsce/wieczor-koled-w-polish-plates-west-milford/",
    "url_en": "https://lingomap.net/en/place/wieczor-koled-w-polish-plates-west-milford/"
+  },
+  {
+   "name": "Polka Family Band – Bayway Polish Club, Clark",
+   "category": "Festivals & events",
+   "address": "Polish Cultural Foundation, 177 Broadway",
+   "town": "Clark",
+   "state": "NJ",
+   "phone": null,
+   "website": "https://polkafamilyband.net/shows",
+   "polish_confirmed": true,
+   "pin_approximate": false,
+   "url_pl": "https://lingomap.net/miejsce/polka-family-band-bayway-polish-club-clark/",
+   "url_en": "https://lingomap.net/en/place/polka-family-band-bayway-polish-club-clark/"
+  },
+  {
+   "name": "Wielkie Kolędowanie – Trenton",
+   "category": "Festivals & events",
+   "address": "St. Hedwig Church, 872 Brunswick Ave",
+   "town": "Trenton",
+   "state": "NJ",
+   "phone": null,
+   "website": "https://koncertowapolonia.com/wydarzenie/trenton-wielkie-koledowanie/",
+   "polish_confirmed": true,
+   "pin_approximate": true,
+   "url_pl": "https://lingomap.net/miejsce/wielkie-koledowanie-trenton/",
+   "url_en": "https://lingomap.net/en/place/wielkie-koledowanie-trenton/"
   }
  ]
 }

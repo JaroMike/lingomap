@@ -169,6 +169,7 @@ e = html.escape
 raw = json.load(open("raw.json"))
 places, seen = [], set()
 for d in raw:
+    if d.get("end") and d["end"] < TODAY: continue  # wydarzenie minęło – znika samo przy następnym wgraniu
     sl = slugify(d["n"])
     if sl in seen: sl = slugify(d["n"] + " " + d["t"])
     seen.add(sl)

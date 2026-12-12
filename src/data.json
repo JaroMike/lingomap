@@ -2710,5 +2710,53 @@
   "desc": "",
   "hrs": "",
   "img": []
+ },
+ {
+  "id": "polka-family-band-bayway-polish-club-clark",
+  "k": "fest",
+  "n": "Polka Family Band – Bayway Polish Club, Clark",
+  "s": [
+   "Polska potańcówka z zespołem Polka Family Band, 13 grudnia 2026",
+   "Polka dance with Polka Family Band, Dec 13, 2026"
+  ],
+  "a": "Polish Cultural Foundation, 177 Broadway",
+  "t": "Clark",
+  "p": "",
+  "w": "https://polkafamilyband.net/shows",
+  "ig": "",
+  "o": "niedziela 13.12.2026 · godz. 14:00 · organizator: Bayway Polish Club",
+  "v": true,
+  "lat": 40.62205,
+  "lng": -74.30128,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": []
+ },
+ {
+  "id": "wielkie-koledowanie-trenton",
+  "k": "fest",
+  "n": "Wielkie Kolędowanie – Trenton",
+  "s": [
+   "Koncert kolęd: Kayah, Halina Mlynkova, Kamil Bednarek i inni, 20 grudnia 2026",
+   "Polish carol concert with Kayah, Halina Mlynkova, Kamil Bednarek and more, Dec 20, 2026"
+  ],
+  "a": "St. Hedwig Church, 872 Brunswick Ave",
+  "t": "Trenton",
+  "p": "",
+  "w": "https://koncertowapolonia.com/wydarzenie/trenton-wielkie-koledowanie/",
+  "ig": "",
+  "o": "niedziela 20.12.2026 · drzwi 18:30, start 19:30 · bilety u organizatora",
+  "v": true,
+  "lat": 40.2357,
+  "lng": -74.7505,
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": []
  }
 ]
