@@ -35,6 +35,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
 - [West Caldwell](https://lingomap.net/en/town/west-caldwell/)
+- [West Milford](https://lingomap.net/en/town/west-milford/)
 - [Z dojazdem](https://lingomap.net/en/town/z-dojazdem/)
 
 ## Categories
@@ -175,3 +176,4 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Zofia Spagnuolo – AAA Travel](https://lingomap.net/en/place/zofia-spagnuolo-aaa-travel/): Travel advisor, Hackensack (speaks Polish)
 - [Polska Szkoła w Manville](https://lingomap.net/en/place/polska-szkola-w-manville/): Polish Saturday school, also adults, Manville (speaks Polish)
 - [Dagmara Kubisiak – tłumaczka](https://lingomap.net/en/place/dagmara-kubisiak-tlumaczka/): Court & medical interpreter PL–EN, South Amboy (speaks Polish)
+- [Wieczór Kolęd w Polish Plates – West Milford](https://lingomap.net/en/place/wieczor-koled-w-polish-plates-west-milford/): Christmas carol evening with live music (Ino Dym), Dec 13, 2026, West Milford (speaks Polish)
