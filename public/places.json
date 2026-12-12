@@ -4,6 +4,19 @@
  "license": "Business contact data from public sources; please link back to lingomap.net",
  "places": [
   {
+   "name": "Evolution European Beauty Salon",
+   "category": "Salons",
+   "address": "51 Passaic St",
+   "town": "Garfield",
+   "state": "NJ",
+   "phone": "(973) 773-4360",
+   "website": null,
+   "polish_confirmed": true,
+   "pin_approximate": true,
+   "url_pl": "https://lingomap.net/miejsce/evolution-european-beauty-salon/",
+   "url_en": "https://lingomap.net/en/place/evolution-european-beauty-salon/"
+  },
+  {
    "name": "Akademia Młodej Polonii / Young Polonia Academy",
    "category": "Polish schools",
    "address": "61 Wesley St",
@@ -41,6 +54,32 @@
    "pin_approximate": true,
    "url_pl": "https://lingomap.net/miejsce/udzielanie-slubow-po-polsku/",
    "url_en": "https://lingomap.net/en/place/udzielanie-slubow-po-polsku/"
+  },
+  {
+   "name": "Bayshore Beauty",
+   "category": "Salons",
+   "address": "57 East Front St",
+   "town": "Keyport",
+   "state": "NJ",
+   "phone": "(646) 588-9688",
+   "website": "https://www.bayshore.beauty",
+   "polish_confirmed": true,
+   "pin_approximate": false,
+   "url_pl": "https://lingomap.net/miejsce/bayshore-beauty/",
+   "url_en": "https://lingomap.net/en/place/bayshore-beauty/"
+  },
+  {
+   "name": "Anna's Custom Designs",
+   "category": "Seamstresses & alterations",
+   "address": "47 Svea Ave",
+   "town": "Clifton",
+   "state": "NJ",
+   "phone": "(201) 390-0573",
+   "website": null,
+   "polish_confirmed": true,
+   "pin_approximate": false,
+   "url_pl": "https://lingomap.net/miejsce/anna-s-custom-designs/",
+   "url_en": "https://lingomap.net/en/place/anna-s-custom-designs/"
   },
   {
    "name": "Dr Krystyna Szewczyk-Szczech",
@@ -951,19 +990,6 @@
    "pin_approximate": true,
    "url_pl": "https://lingomap.net/miejsce/warner-wozniak-funeral-service/",
    "url_en": "https://lingomap.net/en/place/warner-wozniak-funeral-service/"
-  },
-  {
-   "name": "Evolution European Beauty Salon",
-   "category": "Salons",
-   "address": "51 Passaic St",
-   "town": "Garfield",
-   "state": "NJ",
-   "phone": "(973) 773-4360",
-   "website": null,
-   "polish_confirmed": true,
-   "pin_approximate": true,
-   "url_pl": "https://lingomap.net/miejsce/evolution-european-beauty-salon/",
-   "url_en": "https://lingomap.net/en/place/evolution-european-beauty-salon/"
   },
   {
    "name": "Prestige European Salon & Spa",

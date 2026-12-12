@@ -1050,7 +1050,10 @@
   "x": -74.1086,
   "q": true,
   "p": "(973) 773-4360",
-  "o": "fryzjerka Danuta mówi po polsku"
+  "o": "fryzjerka Danuta mówi po polsku · wizyty po umówieniu · zgłoszenie od właściciela",
+  "f": "2027-03-11",
+  "hrs": "Wizyty po umówieniu",
+  "desc": "Salon fryzjersko-kosmetyczny w Garfield, obsługa po polsku. Wizyty po wcześniejszym umówieniu."
  },
  {
   "k": "sal",
@@ -1639,5 +1642,43 @@
   "o": "obsługa po polsku i angielsku · z dojazdem · zgłoszenie od właściciela",
   "hrs": "",
   "desc": "Już prawie dekadę udzielam ślubów po polsku w obrębie NJ, NY, PA i DE. Usługa z dojazdem."
+ },
+ {
+  "k": "sal",
+  "n": "Bayshore Beauty",
+  "s": [
+   "Kosmetyka: zabiegi na twarz, Kobido, henna, woskowanie",
+   "Facials, Kobido massage, brows & lashes, waxing"
+  ],
+  "a": "57 East Front St",
+  "t": "Keyport",
+  "p": "(646) 588-9688",
+  "v": true,
+  "y": 40.43833,
+  "x": -74.19996,
+  "w": "https://www.bayshore.beauty",
+  "ig": "https://www.instagram.com/bayshorebeauty/",
+  "f": "2027-03-11",
+  "o": "obsługa po polsku i angielsku · wizyty po umówieniu · zgłoszenie od właściciela",
+  "hrs": "Wizyty po umówieniu",
+  "desc": "Zabiegi na twarz, mikrodermabrazja, hydrodermabrazja, Oxygeneo, Hydrodiamond, masaże twarzy Kobido, nanoinfuzja, mezoterapia bezigłowa, henna brwi i rzęs, woskowanie ciała."
+ },
+ {
+  "k": "sew",
+  "n": "Anna's Custom Designs",
+  "s": [
+   "Dekoracja okien i poprawki krawieckie",
+   "Window treatments & alterations"
+  ],
+  "a": "47 Svea Ave",
+  "t": "Clifton",
+  "p": "(201) 390-0573",
+  "v": true,
+  "y": 40.86969,
+  "x": -74.15887,
+  "f": "2027-03-11",
+  "o": "obsługa po polsku i angielsku · kontakt telefoniczny lub SMS · zgłoszenie od właściciela",
+  "hrs": "",
+  "desc": "Dekoracja okien i poprawki krawieckie. Kontakt telefoniczny lub wiadomość."
  }
 ]
