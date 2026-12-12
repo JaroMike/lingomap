@@ -1846,5 +1846,45 @@
   "end": "2026-12-12",
   "tm": "17:00–20:00",
   "added": "2026-12-12"
+ },
+ {
+  "k": "fest",
+  "n": "Christmas Festival – Morristown Green",
+  "s": [
+   "Świąteczny festiwal na Morristown Green: atrakcje dla dzieci, zdjęcia z Mikołajem (po angielsku)",
+   "Christmas Festival on the Morristown Green: kids activities, photos with Santa"
+  ],
+  "a": "Morristown Green, 10 N Park Pl",
+  "t": "Morristown",
+  "o": "sobota 12.12.2026 · 12:00–19:00 · wstęp wolny, zdjęcie z Mikołajem $15 · wydarzenie po angielsku, dla rodzin z dziećmi · datę sprawdź u organizatora",
+  "v": false,
+  "eng": true,
+  "q": true,
+  "y": 40.7968,
+  "x": -74.4815,
+  "d": "2026-12-12",
+  "end": "2026-12-12",
+  "tm": "12:00–19:00",
+  "added": "2026-12-12"
+ },
+ {
+  "k": "fest",
+  "n": "Candyland – Clifton",
+  "s": [
+   "Świąteczna zabawa dla dzieci: Mikołaj, pociąg, szukanie cukrowych lasek (po angielsku)",
+   "Kids holiday fun: Santa, train, candy cane hunt"
+  ],
+  "a": "City Hall, 900 Clifton Ave",
+  "t": "Clifton",
+  "o": "sobota 12.12.2026 · 17:00–20:00 · wydarzenie po angielsku, dla dzieci · szczegóły u organizatora (City of Clifton)",
+  "v": false,
+  "eng": true,
+  "q": true,
+  "y": 40.8717,
+  "x": -74.163,
+  "d": "2026-12-12",
+  "end": "2026-12-12",
+  "tm": "17:00–20:00",
+  "added": "2026-12-12"
  }
 ]

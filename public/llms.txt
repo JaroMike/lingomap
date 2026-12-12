@@ -23,6 +23,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Mahwah](https://lingomap.net/en/town/mahwah/)
 - [Manalapan](https://lingomap.net/en/town/manalapan/)
 - [Manville](https://lingomap.net/en/town/manville/)
+- [Morristown](https://lingomap.net/en/town/morristown/)
 - [Newark](https://lingomap.net/en/town/newark/)
 - [Parsippany](https://lingomap.net/en/town/parsippany/)
 - [Passaic](https://lingomap.net/en/town/passaic/)
@@ -183,3 +184,5 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Holiday Celebration – Bloomfield](https://lingomap.net/en/place/holiday-celebration-bloomfield/): Kids holiday celebration: Santa meet-and-greet and magic show, Bloomfield (Polish to be confirmed)
 - [Christmas in the Park – Lyndhurst](https://lingomap.net/en/place/christmas-in-the-park-lyndhurst/): Christmas in the Park: tree lighting, Santa, live music, Lyndhurst (Polish to be confirmed)
 - [Santa's Arrival & Tree Lighting – Parsippany](https://lingomap.net/en/place/santa-s-arrival-tree-lighting-parsippany/): Holiday festival: photos with Santa, trackless train, snow machine, face painting, Parsippany (Polish to be confirmed)
+- [Christmas Festival – Morristown Green](https://lingomap.net/en/place/christmas-festival-morristown-green/): Christmas Festival on the Morristown Green: kids activities, photos with Santa, Morristown (Polish to be confirmed)
+- [Candyland – Clifton](https://lingomap.net/en/place/candyland-clifton/): Kids holiday fun: Santa, train, candy cane hunt, Clifton (Polish to be confirmed)
