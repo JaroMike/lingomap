@@ -273,3 +273,6 @@ dd{margin:0}
 .first10 .left{color:#7a2633}
 .first10 h2{margin-top:0}
 @media(max-width:759px){.home .first10{margin:6px 12px 14px;padding:16px}.first10 h2{font-size:24px}.first10 p{font-size:15px;line-height:1.5;margin:8px 0}.first10 .btn{width:100%;justify-content:center}}
+/* 11.12 SEO – krótki tekst na górze kategorii */
+.town .intro{max-width:72ch;font-size:17px;line-height:1.6;color:#3b3536;margin:8px 0 4px}
+@media(max-width:759px){.town .intro{font-size:15.5px}}

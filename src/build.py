@@ -56,6 +56,63 @@ CAT = {
  "school": {"pl": "Polskie szkoły", "en": "Polish schools", "slug_pl": "polskie-szkoly", "slug_en": "polish-schools", "c": "#9fc3e8", "schema": "EducationalOrganization"},
  "kid": {"pl": "Zajęcia dla dzieci", "en": "Kids activities", "slug_pl": "zajecia-dla-dzieci", "slug_en": "kids-activities", "c": "#e8cf7f", "schema": "EducationalOrganization"},
 }
+SEO_INTRO = {
+ "doc": ("Szukasz lekarza, który mówi po polsku? Tu znajdziesz internistów, pediatrów i specjalistów w New Jersey, z którymi porozmawiasz w swoim języku. Przy wpisach telefon, adres i dojazd w Mapie Google.",
+         "Looking for a Polish-speaking doctor? Find internists, pediatricians and specialists in New Jersey who speak Polish. Each listing has a phone number, address and Google Maps directions."),
+ "den": ("Dentyści mówiący po polsku w New Jersey. Wizyta, leczenie i rozmowa o kosztach w Twoim języku, bez stresu z tłumaczeniem.",
+         "Polish-speaking dentists in New Jersey. Visits, treatment and cost questions in Polish, without the stress of translating."),
+ "pt": ("Fizjoterapia po polsku w New Jersey: rehabilitacja, ćwiczenia i terapia z fizjoterapeutą, który mówi po polsku.",
+        "Physical therapy in Polish in New Jersey: rehab and therapy with a Polish-speaking therapist."),
+ "sal": ("Polskie salony w New Jersey: fryzjer, kosmetyczka, manicure i pedicure. Umów się po polsku.",
+         "Polish salons in New Jersey: hair, beauty, nails. Book in Polish."),
+ "shop": ("Polskie sklepy i delikatesy w New Jersey: wędliny, pieczywo, słodycze i produkty prosto z Polski.",
+          "Polish stores and delis in New Jersey: cold cuts, bread, sweets and products from Poland."),
+ "food": ("Polskie restauracje i sale w New Jersey: pierogi, domowe obiady, przyjęcia rodzinne i wesela.",
+          "Polish restaurants and venues in New Jersey: pierogi, home-style meals, family parties and weddings."),
+ "law": ("Prawnicy mówiący po polsku w New Jersey. Sprawy w Polsce i USA, nieruchomości, spadki i inne – porozmawiasz o nich w swoim języku.",
+         "Polish-speaking lawyers in New Jersey. Cases in Poland and the US, real estate, inheritance and more, discussed in Polish."),
+ "tax": ("Księgowość i podatki po polsku w New Jersey: rozliczenia podatkowe, ITIN, księgowość dla firm. Wszystko wyjaśnione po polsku.",
+         "Accounting and taxes in Polish in New Jersey: tax returns, ITIN, bookkeeping for businesses, explained in Polish."),
+ "bank": ("Banki i unie kredytowe z obsługą po polsku w New Jersey: konto, oszczędności i kredyty.",
+          "Banks and credit unions with Polish-speaking staff in New Jersey: accounts, savings and loans."),
+ "travel": ("Biura podróży i paczki do Polski z New Jersey: bilety lotnicze, wysyłka paczek i sprawy urzędowe po polsku.",
+            "Travel agencies and parcels to Poland from New Jersey: flights, shipping and paperwork in Polish."),
+ "auto": ("Mechanicy mówiący po polsku w New Jersey: naprawy, przeglądy i serwis samochodu.",
+          "Polish-speaking auto mechanics in New Jersey: repairs, inspections and service."),
+ "build": ("Polscy kontraktorzy i ekipy remontowe w New Jersey: remonty, wykończenia, łazienki i kuchnie.",
+           "Polish contractors in New Jersey: renovations, finishing work, bathrooms and kitchens."),
+ "svc": ("Inne polskie usługi w New Jersey: tłumaczenia, sprawy urzędowe i wszystko, co da się załatwić po polsku.",
+         "Other Polish services in New Jersey: translations, paperwork and more, in Polish."),
+ "church": ("Polskie parafie i msze po polsku w New Jersey. Sprawdź, gdzie w okolicy odprawiana jest msza w języku polskim.",
+            "Polish parishes and Polish-language Mass in New Jersey. Find a Polish Mass near you."),
+ "fun": ("Zakłady pogrzebowe z obsługą po polsku w New Jersey. Pomoc w trudnym czasie, w Twoim języku.",
+         "Funeral homes with Polish-speaking staff in New Jersey. Help in a difficult time, in Polish."),
+ "fest": ("Polskie festiwale, koncerty i wydarzenia w New Jersey. Sprawdź, co dzieje się w polskiej społeczności w najbliższym czasie.",
+          "Polish festivals, concerts and events in New Jersey. See what is coming up in the Polish community."),
+ "party": ("Wesela, imprezy i animatorzy po polsku w New Jersey: udzielanie ślubów, DJ, dekoracje, makijaż i Mikołaj na wizytę w domu.",
+           "Weddings, parties and entertainers in Polish in New Jersey: wedding officiants, DJs, decor, makeup and Santa visits."),
+ "cake": ("Polskie piekarnie i domowe wypieki w New Jersey: chleb, pączki, ciasta i torty na zamówienie.",
+          "Polish bakeries and home baking in New Jersey: bread, pączki, cakes and custom cakes."),
+ "cat": ("Polski catering w New Jersey: jedzenie na przyjęcia, komunie, chrzciny i imprezy firmowe.",
+         "Polish catering in New Jersey: food for parties, communions, christenings and events."),
+ "sew": ("Krawcowe i poprawki krawieckie po polsku w New Jersey: skracanie, przeróbki i szycie na miarę.",
+         "Polish-speaking seamstresses and alterations in New Jersey: hemming, alterations and custom sewing."),
+ "flow": ("Polskie kwiaciarnie w New Jersey: bukiety, kwiaty na wesela i okazje, zamówienia po polsku.",
+          "Polish florists in New Jersey: bouquets and flowers for weddings and occasions, ordered in Polish."),
+ "pre": ("Przedszkola i żłobki z językiem polskim w New Jersey. Opieka nad dzieckiem po polsku.",
+         "Preschools and daycare with Polish in New Jersey. Childcare in Polish."),
+ "tutor": ("Korepetycje po polsku w New Jersey: matematyka, angielski, polski, przygotowanie do egzaminów i lekcje muzyki.",
+           "Tutoring in Polish in New Jersey: math, English, Polish, test prep and music lessons."),
+ "nat": ("Naturalne produkty od polskich firm w New Jersey: kosmetyki, zioła i zdrowa żywność.",
+         "Natural products from Polish businesses in New Jersey: cosmetics, herbs and healthy food."),
+ "dom": ("Usługi z domu po polsku w New Jersey: torty, szycie, makijaż, paznokcie, korepetycje i Mikołaj na wizytę. Małe usługi prowadzone w domu.",
+         "Home-based services in Polish in New Jersey: cakes, sewing, makeup, nails, tutoring and Santa visits."),
+ "school": ("Polskie szkoły sobotnie i dokształcające w New Jersey: język polski, historia i tradycje dla dzieci i młodzieży.",
+            "Polish Saturday schools in New Jersey: Polish language, history and traditions for kids and teens."),
+ "kid": ("Zajęcia dla dzieci po polsku w New Jersey: taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.",
+         "Kids activities in Polish in New Jersey: dance, scouting, sports, workshops and family activities."),
+}
+
 CAT = {k: CAT[k] for k in ["school", "kid", "dom", "fest"] + [k for k in CAT if k not in ("school", "kid", "dom", "fest")]}
 T = {
  "pl": {"lang": "pl", "home": "/", "place": "miejsce", "town": "miasto", "cat": "kategoria", "biz": "dla-firm",
@@ -389,13 +446,18 @@ for L in ("pl", "en"):
         fsub = [p for p in sub if p["f"]]
         if fsub: groups = f'<h2>{"Wyróżnione" if L=="pl" else "Featured"}</h2><div class="list">{"".join(card(p, L) for p in fsub)}</div>' + groups
         desc = f"{t['places'](len(sub))}: " + ", ".join(sorted({p['t'] for p in sub})) + "."
+        intro_txt = SEO_INTRO.get(k, ("", ""))[0 if L == "pl" else 1]
+        meta_desc = (intro_txt + " " + desc).strip() if intro_txt else desc
+        seo_title = (f"{CAT[k]['pl']} mówiący po polsku w New Jersey" if k in ("doc", "den", "law") else f"{CAT[k]['pl']} po polsku – New Jersey") if L == "pl" else \
+                    (f"Polish-speaking {CAT[k]['en'].lower()} in New Jersey" if k in ("doc", "den", "law") else f"{CAT[k]['en']} in Polish – New Jersey")
         body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(CAT[k][L])}</nav>
-  <h1>{e(h1)}</h1><p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
+  <h1>{e(h1)}</h1>{('<p class="intro">'+e(intro_txt)+'</p>') if intro_txt else ''}<p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
   <div class="tgrid"><div>{groups}</div><div class="pmap"><div id="map" class="small-map multi" aria-label="{t['nav_map']}"></div></div></div></main>
 <script id="data" type="application/json">{mapdata(sub, L)}</script>
 <script id="ui" type="application/json">{ui_json(L)}</script>
 <script src="/assets/leaflet.js" defer></script><script src="/assets/maplibre-gl.js" defer></script><script src="/assets/leaflet-maplibre-gl.js" defer></script>"""
-        write(u, page(L, f"{h1} | Lingomap", desc, u, body, url_cat(k, O), map_needed=True))
+        write(u, page(L, f"{seo_title} | Lingomap", meta_desc, u, body, url_cat(k, O), map_needed=True,
+                      json_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": seo_title, "itemListElement": [{"@type": "ListItem", "position": i+1, "url": SITE + url_place(p, L), "name": p["n"]} for i, p in enumerate(sub)]}]))
         sitemap.append(u)
 
     # dla firm
