@@ -21,7 +21,12 @@
   "fd": "2027-03-11",
   "desc": "Salon fryzjersko-kosmetyczny w Garfield, obsługa po polsku. Wizyty po wcześniejszym umówieniu.",
   "hrs": "Wizyty po umówieniu",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "akademia-mlodej-polonii-young-polonia-academy",
@@ -45,7 +50,25 @@
   "fd": "2027-03-10",
   "desc": "Uczymy języka polskiego i kultury polskiej. Uwrażliwiamy na piękno, folklor i tradycje Polski. Polska szkoła i zajęcia dodatkowe dla dzieci.",
   "hrs": "Piątki 17:30–20:30 (klasy starsze) · soboty 10:00–13:00 (klasy młodsze)",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [
+   {
+    "day": 5,
+    "tm": "17:30–20:30",
+    "pl": "klasy starsze",
+    "en": "older classes"
+   },
+   {
+    "day": 6,
+    "tm": "10:00–13:00",
+    "pl": "klasy młodsze",
+    "en": "younger classes"
+   }
+  ],
+  "added": "2026-12-10"
  },
  {
   "id": "major-bookkeeping-tax-services-llc",
@@ -69,7 +92,12 @@
   "fd": "2027-03-11",
   "desc": "Księgowość i rozliczenia podatkowe po polsku i angielsku.",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-11"
  },
  {
   "id": "udzielanie-slubow-po-polsku",
@@ -93,7 +121,12 @@
   "fd": "2027-03-11",
   "desc": "Już prawie dekadę udzielam ślubów po polsku w obrębie NJ, NY, PA i DE. Usługa z dojazdem.",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-11"
  },
  {
   "id": "bayshore-beauty",
@@ -117,7 +150,12 @@
   "fd": "2027-03-11",
   "desc": "Zabiegi na twarz, mikrodermabrazja, hydrodermabrazja, Oxygeneo, Hydrodiamond, masaże twarzy Kobido, nanoinfuzja, mezoterapia bezigłowa, henna brwi i rzęs, woskowanie ciała.",
   "hrs": "Wizyty po umówieniu",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-11"
  },
  {
   "id": "anna-s-custom-designs",
@@ -141,7 +179,12 @@
   "fd": "2027-03-11",
   "desc": "Dekoracja okien i poprawki krawieckie. Kontakt telefoniczny lub wiadomość.",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-11"
  },
  {
   "id": "dr-krystyna-szewczyk-szczech",
@@ -165,7 +208,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-michal-dusza",
@@ -189,7 +237,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "urszula-poweska",
@@ -213,7 +266,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-ewa-czyzewski",
@@ -237,7 +295,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-piotr-huskowski",
@@ -261,7 +324,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-violetta-zaleska",
@@ -285,7 +353,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-kinga-budnicka",
@@ -309,7 +382,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-tadeusz-pyz",
@@ -333,7 +411,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-chester-klimek-dpm",
@@ -357,7 +440,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-alicja-uczkowska",
@@ -381,7 +469,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-christopha-rozdeba",
@@ -405,7 +498,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-stanislaw-sliwowski",
@@ -429,7 +527,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-mariola-perkowska-dds",
@@ -453,7 +556,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-ewa-ciecierega-dmd",
@@ -477,7 +585,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "prosynergy-physical-therapy",
@@ -501,7 +614,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "theraphysical",
@@ -525,7 +643,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "piast-meats-provisions-zamek",
@@ -549,7 +672,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "piast-polish-deli",
@@ -573,7 +701,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "bratek-deli",
@@ -597,7 +730,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "krakus-foods",
@@ -621,7 +759,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "adam-s-food-market",
@@ -645,7 +788,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polish-slavic-fcu-wallington",
@@ -669,7 +817,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polska-szkola-im-sw-stanislawa-kostki",
@@ -693,7 +846,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "zwiazek-podhalan-polish-highlanders-alliance-of-nj",
@@ -717,7 +875,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "wallington-cub-scout-pack-67",
@@ -741,7 +904,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-dariusz-nowak",
@@ -765,7 +933,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-ewa-czyzewski-linden",
@@ -789,7 +962,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-zygmunt-wawrzyniak",
@@ -813,7 +991,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "dr-jacek-grzybowski",
@@ -837,7 +1020,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "borowski-borowski-mds",
@@ -861,7 +1049,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "hmh-pulmonology-internal-medicine",
@@ -885,7 +1078,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "prosynergy-physical-therapy-cranford",
@@ -909,7 +1107,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "pulaski-meat-products",
@@ -933,7 +1136,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "syrena-polish-deli",
@@ -957,7 +1165,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polonez-deli",
@@ -981,7 +1194,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "zabka-polska",
@@ -1005,7 +1223,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polska-szkola-im-karola-wojtyly",
@@ -1029,7 +1252,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polska-szkola-doksztalcajaca-im-kazimierza-pulaskiego",
@@ -1053,7 +1281,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polska-szkola-jagiellonow",
@@ -1077,7 +1310,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polska-szkola-sw-michala",
@@ -1101,7 +1339,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "szkola-im-mikolaja-kopernika",
@@ -1125,7 +1368,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "psd-im-sw-kazimierza-krolewicza",
@@ -1149,7 +1397,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polska-szkola-im-wladyslawa-reymonta",
@@ -1173,7 +1426,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polish-festival-linden",
@@ -1197,7 +1455,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "35-final-wosp-garfield",
@@ -1221,7 +1484,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "teofil-glebocki-polish-lawyer-s-office",
@@ -1245,7 +1513,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "welt-kuzemczak-llc",
@@ -1269,7 +1542,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "kiczek-rachinsky-llc",
@@ -1293,7 +1571,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "g-michael-brucki-esq",
@@ -1317,7 +1600,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "pol-tax-llc",
@@ -1341,7 +1629,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polskie-biuro",
@@ -1365,7 +1658,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polamer-wallington",
@@ -1389,7 +1687,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "wawel-travel",
@@ -1413,7 +1716,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polish-slavic-fcu-garfield",
@@ -1437,7 +1745,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polish-slavic-fcu-clifton",
@@ -1461,7 +1774,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polish-slavic-fcu-linden",
@@ -1485,7 +1803,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "tatra-haus",
@@ -1509,7 +1832,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "krakus-restaurant",
@@ -1533,7 +1861,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "wallington-exchange",
@@ -1557,7 +1890,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "banas-bakery",
@@ -1581,7 +1919,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "homemade-pirogi",
@@ -1605,7 +1948,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polonia-bakery",
@@ -1629,7 +1977,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "most-sacred-heart-of-jesus",
@@ -1653,7 +2006,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "st-joseph-sw-jozefa",
@@ -1677,7 +2035,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "st-stanislaus-kostka",
@@ -1701,7 +2064,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "st-john-kanty",
@@ -1725,7 +2093,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "st-theresa-sw-teresy",
@@ -1749,7 +2122,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "krowicki-mccracken-funeral-home",
@@ -1773,7 +2151,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "kamienski-funeral-homes",
@@ -1797,7 +2180,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "warner-wozniak-funeral-service",
@@ -1821,7 +2209,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "prestige-european-salon-spa",
@@ -1845,7 +2238,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "salon-enessa",
@@ -1869,7 +2267,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "la-salon",
@@ -1893,7 +2296,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "monika-mazurkiewicz-european-nail-art-studio",
@@ -1917,7 +2325,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "goldilocks-children-learning-center",
@@ -1941,7 +2354,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "goldilocks-learning-center-rutherford",
@@ -1965,7 +2383,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "happy-times-daycare",
@@ -1989,7 +2412,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polstar-djs",
@@ -2013,7 +2441,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "alpine-entertainment",
@@ -2037,7 +2470,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "ladyslipperposy-floral-couture",
@@ -2061,7 +2499,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "puzio-brothers-llc",
@@ -2085,7 +2528,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "sylwester-z-dj-em-kubaskiem-wallington",
@@ -2109,7 +2557,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "2026-12-31",
+  "end": "2026-12-31",
+  "tm": "od 17:00",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "piotr-rubik-koncert-swiateczny-newark",
@@ -2133,7 +2586,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "2027-01-08",
+  "end": "2027-01-08",
+  "tm": "20:00",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "prof-camila-krysicka-janniger-md",
@@ -2157,7 +2615,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "dr-alina-borkowska",
@@ -2181,7 +2644,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "irena-bartman-fila",
@@ -2205,7 +2673,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "dr-iwona-wysocka-dds",
@@ -2229,7 +2702,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "dr-scott-dubowsky-dmd",
@@ -2253,7 +2731,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "dr-ewa-baginski-dmd",
@@ -2277,7 +2760,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "jerry-moczerniuk-pt-dpt",
@@ -2301,7 +2789,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "our-lady-of-czestochowa-mb-czestochowskiej",
@@ -2325,7 +2818,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "st-casimir-sw-kazimierza",
@@ -2349,7 +2847,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "st-adalbert-sw-wojciecha",
@@ -2373,7 +2876,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "st-mary-of-ostrabrama-mb-ostrobramskiej",
@@ -2397,7 +2905,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "st-john-paul-ii-sw-jana-pawla-ii",
@@ -2421,7 +2934,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "sacred-heart-najsw-serca-pana-jezusa",
@@ -2445,7 +2963,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "holy-cross-sw-krzyza",
@@ -2469,7 +2992,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "st-hedwig-sw-jadwigi",
@@ -2493,7 +3021,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "st-joseph-sw-jozefa-camden",
@@ -2517,7 +3050,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "heart-of-europe",
@@ -2541,7 +3079,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "henry-s-deli-trenton",
@@ -2565,7 +3108,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "sawa-deli",
@@ -2589,7 +3137,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "wysocki-cpa-llc",
@@ -2613,7 +3166,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "zofia-spagnuolo-aaa-travel",
@@ -2637,7 +3195,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "polska-szkola-w-manville",
@@ -2661,7 +3224,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "dagmara-kubisiak-tlumaczka",
@@ -2685,7 +3253,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-10"
  },
  {
   "id": "wieczor-koled-w-polish-plates-west-milford",
@@ -2709,7 +3282,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "2026-12-13",
+  "end": "2026-12-13",
+  "tm": "14:00 i 17:00",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "polka-family-band-bayway-polish-club-clark",
@@ -2733,7 +3311,12 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "2026-12-13",
+  "end": "2026-12-13",
+  "tm": "14:00",
+  "wk": [],
+  "added": ""
  },
  {
   "id": "wielkie-koledowanie-trenton",
@@ -2757,6 +3340,11 @@
   "fd": "",
   "desc": "",
   "hrs": "",
-  "img": []
+  "img": [],
+  "d": "2026-12-20",
+  "end": "2026-12-20",
+  "tm": "19:30",
+  "wk": [],
+  "added": ""
  }
 ]

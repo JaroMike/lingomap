@@ -135,3 +135,31 @@ if(act)send(CF,{'entry.535114890':id,'entry.106406192':act});},true);
 document.querySelectorAll('.nlform').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();var v=f.querySelector('input').value.trim();if(!v)return;
 send(NF,{'entry.1259993646':v});f.innerHTML='<p class="nlok">'+f.getAttribute('data-ok')+'</p>';});});
 })();
+
+/* Dziś / Jutro / W ten weekend (v17) */
+(function(){
+var box=document.getElementById('when'),src=document.getElementById('whendata');if(!box||!src)return;
+var L=box.getAttribute('data-l'),pl=L!=='en',EV=[];try{EV=JSON.parse(src.textContent)}catch(e){return}
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var now=new Date();now.setHours(0,0,0,0);
+var days=[];for(var i=0;i<45;i++){var d=new Date(now);d.setDate(now.getDate()+i);days.push(d)}
+var DN=pl?['niedz.','pon.','wt.','śr.','czw.','pt.','sob.']:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var MN=pl?['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru']:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var dow=now.getDay(),toSat=(6-dow+7)%7,sat=new Date(now);sat.setDate(now.getDate()+toSat);var sun=new Date(sat);sun.setDate(sat.getDate()+1);
+if(dow===0){sat=new Date(now);sun=new Date(now)}
+var B={today:[],tom:[],wknd:[],soon:[]};
+days.forEach(function(d,i){var s=iso(d),wd=d.getDay()===0?7:d.getDay();
+ EV.forEach(function(e){var hit=null;
+  if(e.d&&e.d<=s&&e.e>=s)hit={tm:e.tm,x:''};
+  e.wk.forEach(function(w){if(w.day===wd)hit={tm:w.tm,x:w.x}});
+  if(!hit)return;var it={e:e,d:d,tm:hit.tm,x:hit.x,i:i};
+  if(i===0)B.today.push(it);else if(i===1)B.tom.push(it);
+  else if(d>=sat&&d<=sun)B.wknd.push(it);
+  else if(i<=30&&e.d&&!B.soon.some(function(z){return z.e===e}))B.soon.push(it);});});
+// tygodniowe zajęcia nie zapychają „Wkrótce”
+var T=pl?{today:'Dziś',tom:'Jutro',wknd:'W ten weekend',soon:'Wkrótce',none:'Na razie nic – zajrzyj niedługo albo dodaj wydarzenie.'}:{today:'Today',tom:'Tomorrow',wknd:'This weekend',soon:'Coming up',none:'Nothing yet – check back soon or add an event.'};
+function item(it){var e=it.e;return '<a class="witem" href="'+e.u+'" style="--c:'+e.c+'"><span class="wd">'+DN[it.d.getDay()]+' '+it.d.getDate()+' '+MN[it.d.getMonth()]+(it.tm?' · '+esc(it.tm):'')+'</span><b>'+esc(e.n)+'</b><small>'+esc(e.k)+' · '+esc(e.t)+(it.x?' · '+esc(it.x):'')+'</small></a>'}
+var html='';['today','tom','wknd','soon'].forEach(function(k){if(!B[k].length)return;html+='<div class="wcol"><h3>'+T[k]+'</h3>'+B[k].slice(0,6).map(item).join('')+'</div>'});
+box.innerHTML=html||'<p class="small">'+T.none+'</p>';
+})();

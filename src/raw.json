@@ -1239,7 +1239,10 @@
   "v": true,
   "q": true,
   "y": 40.8531,
-  "x": -74.1118
+  "x": -74.1118,
+  "d": "2026-12-31",
+  "end": "2026-12-31",
+  "tm": "od 17:00"
  },
  {
   "k": "fest",
@@ -1254,7 +1257,10 @@
   "v": true,
   "q": true,
   "y": 40.7287,
-  "x": -74.1533
+  "x": -74.1533,
+  "d": "2027-01-08",
+  "end": "2027-01-08",
+  "tm": "20:00"
  },
  {
   "k": "doc",
@@ -1269,7 +1275,8 @@
   "o": "profesor dermatologii (Rutgers NJMS)",
   "v": true,
   "y": 40.8509,
-  "x": -74.1131
+  "x": -74.1131,
+  "added": "2026-12-10"
  },
  {
   "k": "doc",
@@ -1284,7 +1291,8 @@
   "o": "Union MediHealth · badania imigracyjne · studia: Poznań",
   "v": true,
   "y": 40.6755,
-  "x": -74.2653
+  "x": -74.2653,
+  "added": "2026-12-10"
  },
  {
   "k": "doc",
@@ -1298,7 +1306,8 @@
   "p": "(973) 748-5302",
   "v": true,
   "y": 40.8011,
-  "x": -74.1964
+  "x": -74.1964,
+  "added": "2026-12-10"
  },
  {
   "k": "den",
@@ -1312,7 +1321,8 @@
   "o": "także rosyjski · studia: Gdańsk",
   "v": true,
   "y": 40.6606,
-  "x": -74.1245
+  "x": -74.1245,
+  "added": "2026-12-10"
  },
  {
   "k": "den",
@@ -1326,7 +1336,8 @@
   "o": "Dubowsky & Dubowsky, PA",
   "v": true,
   "y": 40.6633,
-  "x": -74.1195
+  "x": -74.1195,
+  "added": "2026-12-10"
  },
  {
   "k": "den",
@@ -1342,7 +1353,8 @@
   "v": true,
   "q": true,
   "y": 40.629,
-  "x": -74.247
+  "x": -74.247,
+  "added": "2026-12-10"
  },
  {
   "k": "pt",
@@ -1357,7 +1369,8 @@
   "w": "http://www.dborthopt.com/",
   "v": true,
   "y": 40.2869,
-  "x": -74.2952
+  "x": -74.2952,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1371,7 +1384,8 @@
   "p": "(973) 483-2255",
   "v": true,
   "y": 40.7449,
-  "x": -74.1584
+  "x": -74.1584,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1386,7 +1400,8 @@
   "w": "http://www.stcnewark.com/",
   "v": true,
   "y": 40.7235,
-  "x": -74.1591
+  "x": -74.1591,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1400,7 +1415,8 @@
   "p": "(908) 352-2791",
   "v": true,
   "y": 40.6509,
-  "x": -74.1906
+  "x": -74.1906,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1415,7 +1431,8 @@
   "w": "https://stmarysr.org/",
   "v": true,
   "y": 40.4499,
-  "x": -74.3776
+  "x": -74.3776,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1430,7 +1447,8 @@
   "w": "https://johnpaulsecond.com/",
   "v": true,
   "y": 40.5155,
-  "x": -74.2645
+  "x": -74.2645,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1444,7 +1462,8 @@
   "p": "(732) 721-0040",
   "v": true,
   "y": 40.48,
-  "x": -74.2901
+  "x": -74.2901,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1458,7 +1477,8 @@
   "p": "(609) 393-4826",
   "v": true,
   "y": 40.2065,
-  "x": -74.7506
+  "x": -74.7506,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1471,7 +1491,8 @@
   "t": "Trenton",
   "v": true,
   "y": 40.2385,
-  "x": -74.7501
+  "x": -74.7501,
+  "added": "2026-12-10"
  },
  {
   "k": "church",
@@ -1485,7 +1506,8 @@
   "p": "(856) 963-1285",
   "v": true,
   "y": 39.9307,
-  "x": -75.1099
+  "x": -75.1099,
+  "added": "2026-12-10"
  },
  {
   "k": "shop",
@@ -1498,7 +1520,8 @@
   "t": "East Brunswick",
   "v": true,
   "y": 40.4206,
-  "x": -74.3763
+  "x": -74.3763,
+  "added": "2026-12-10"
  },
  {
   "k": "shop",
@@ -1512,7 +1535,8 @@
   "p": "(609) 392-3537",
   "v": true,
   "y": 40.2391,
-  "x": -74.7496
+  "x": -74.7496,
+  "added": "2026-12-10"
  },
  {
   "k": "shop",
@@ -1525,7 +1549,8 @@
   "t": "Bayonne",
   "v": true,
   "y": 40.6672,
-  "x": -74.1187
+  "x": -74.1187,
+  "added": "2026-12-10"
  },
  {
   "k": "tax",
@@ -1539,7 +1564,8 @@
   "w": "https://wysockicpa.com",
   "v": true,
   "y": 40.6179,
-  "x": -74.3228
+  "x": -74.3228,
+  "added": "2026-12-10"
  },
  {
   "k": "travel",
@@ -1553,7 +1579,8 @@
   "p": "(551) 999-6483",
   "v": true,
   "y": 40.9098,
-  "x": -74.0302
+  "x": -74.0302,
+  "added": "2026-12-10"
  },
  {
   "k": "school",
@@ -1568,7 +1595,8 @@
   "v": true,
   "q": true,
   "y": 40.541,
-  "x": -74.5875
+  "x": -74.5875,
+  "added": "2026-12-10"
  },
  {
   "k": "svc",
@@ -1582,7 +1610,8 @@
   "v": true,
   "q": true,
   "y": 40.4821,
-  "x": -74.2829
+  "x": -74.2829,
+  "added": "2026-12-10"
  },
  {
   "k": "school",
@@ -1603,7 +1632,22 @@
   "ig": "https://www.instagram.com/youngpoloniaacademy/",
   "f": "2027-03-10",
   "desc": "Uczymy języka polskiego i kultury polskiej. Uwrażliwiamy na piękno, folklor i tradycje Polski. Polska szkoła i zajęcia dodatkowe dla dzieci.",
-  "hrs": "Piątki 17:30–20:30 (klasy starsze) · soboty 10:00–13:00 (klasy młodsze)"
+  "hrs": "Piątki 17:30–20:30 (klasy starsze) · soboty 10:00–13:00 (klasy młodsze)",
+  "added": "2026-12-10",
+  "wk": [
+   {
+    "day": 5,
+    "tm": "17:30–20:30",
+    "pl": "klasy starsze",
+    "en": "older classes"
+   },
+   {
+    "day": 6,
+    "tm": "10:00–13:00",
+    "pl": "klasy młodsze",
+    "en": "younger classes"
+   }
+  ]
  },
  {
   "k": "tax",
@@ -1622,7 +1666,8 @@
   "f": "2027-03-11",
   "o": "obsługa po polsku i angielsku · zgłoszenie od właściciela",
   "hrs": "",
-  "desc": "Księgowość i rozliczenia podatkowe po polsku i angielsku."
+  "desc": "Księgowość i rozliczenia podatkowe po polsku i angielsku.",
+  "added": "2026-12-11"
  },
  {
   "k": "party",
@@ -1641,7 +1686,8 @@
   "f": "2027-03-11",
   "o": "obsługa po polsku i angielsku · z dojazdem · zgłoszenie od właściciela",
   "hrs": "",
-  "desc": "Już prawie dekadę udzielam ślubów po polsku w obrębie NJ, NY, PA i DE. Usługa z dojazdem."
+  "desc": "Już prawie dekadę udzielam ślubów po polsku w obrębie NJ, NY, PA i DE. Usługa z dojazdem.",
+  "added": "2026-12-11"
  },
  {
   "k": "sal",
@@ -1661,7 +1707,8 @@
   "f": "2027-03-11",
   "o": "obsługa po polsku i angielsku · wizyty po umówieniu · zgłoszenie od właściciela",
   "hrs": "Wizyty po umówieniu",
-  "desc": "Zabiegi na twarz, mikrodermabrazja, hydrodermabrazja, Oxygeneo, Hydrodiamond, masaże twarzy Kobido, nanoinfuzja, mezoterapia bezigłowa, henna brwi i rzęs, woskowanie ciała."
+  "desc": "Zabiegi na twarz, mikrodermabrazja, hydrodermabrazja, Oxygeneo, Hydrodiamond, masaże twarzy Kobido, nanoinfuzja, mezoterapia bezigłowa, henna brwi i rzęs, woskowanie ciała.",
+  "added": "2026-12-11"
  },
  {
   "k": "sew",
@@ -1679,7 +1726,8 @@
   "f": "2027-03-11",
   "o": "obsługa po polsku i angielsku · kontakt telefoniczny lub SMS · zgłoszenie od właściciela",
   "hrs": "",
-  "desc": "Dekoracja okien i poprawki krawieckie. Kontakt telefoniczny lub wiadomość."
+  "desc": "Dekoracja okien i poprawki krawieckie. Kontakt telefoniczny lub wiadomość.",
+  "added": "2026-12-11"
  },
  {
   "k": "fest",
@@ -1697,7 +1745,9 @@
   "q": true,
   "y": 41.1305,
   "x": -74.3662,
-  "end": "2026-12-13"
+  "end": "2026-12-13",
+  "d": "2026-12-13",
+  "tm": "14:00 i 17:00"
  },
  {
   "k": "fest",
@@ -1713,7 +1763,9 @@
   "v": true,
   "y": 40.62205,
   "x": -74.30128,
-  "end": "2026-12-13"
+  "end": "2026-12-13",
+  "d": "2026-12-13",
+  "tm": "14:00"
  },
  {
   "k": "fest",
@@ -1730,6 +1782,8 @@
   "q": true,
   "y": 40.2357,
   "x": -74.7505,
-  "end": "2026-12-20"
+  "end": "2026-12-20",
+  "d": "2026-12-20",
+  "tm": "19:30"
  }
 ]

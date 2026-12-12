@@ -276,3 +276,23 @@ dd{margin:0}
 /* 11.12 SEO – krótki tekst na górze kategorii */
 .town .intro{max-width:72ch;font-size:17px;line-height:1.6;color:#3b3536;margin:8px 0 4px}
 @media(max-width:759px){.town .intro{font-size:15.5px}}
+/* 12.12 – Dziś/Jutro/Weekend, Nowe na mapie, mini newsletter */
+.home .when,.home .newmap,.home .nlmini{max-width:1400px;margin:8px max(4vw,16px) 18px;box-sizing:border-box}
+@media(min-width:1480px){.home .when,.home .newmap,.home .nlmini{margin-left:auto;margin-right:auto}}
+.whengrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.wcol h3{margin:4px 0 8px;color:#7a2633;font-size:20px}
+.witem{display:block;text-decoration:none;color:inherit;background:color-mix(in srgb,var(--c) 14%,#fffcf7);border:2px solid color-mix(in srgb,var(--c) 45%,#fff);border-left:8px solid var(--c);border-radius:14px;padding:10px 12px;margin-bottom:10px}
+.witem:hover{box-shadow:0 4px 14px rgba(122,38,51,.12)}
+.witem .wd{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:#7a2633;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.witem b{display:block;color:#5c1622;font-size:16px;line-height:1.3}
+.witem small{color:#5a5052}
+.newmap h2{margin:0 0 10px}
+.newrow{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.newchip{flex:0 0 auto;scroll-snap-align:start;min-width:200px;max-width:260px;text-decoration:none;color:inherit;background:color-mix(in srgb,var(--c) 14%,#fffcf7);border:2px solid color-mix(in srgb,var(--c) 45%,#fff);border-radius:14px;padding:10px 12px}
+.newchip b{display:block;color:#5c1622;line-height:1.3}
+.newchip small{color:#5a5052}
+.nlmini{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;background:linear-gradient(90deg,#fbeee6,#f7e3e6);border:1px solid #e3c9a0;border-radius:16px;padding:12px 18px}
+.nlmini p{margin:0;flex:1 1 320px}
+.nlmini .nlform{display:flex;gap:8px;flex:1 1 300px}
+.nlmini input{flex:1;min-width:0;padding:10px 12px;border:1px solid #d9c09a;border-radius:10px}
+@media(max-width:759px){.home .when,.home .newmap,.home .nlmini{margin:6px 12px 14px}.whengrid{grid-template-columns:1fr}.nlmini{padding:12px}}

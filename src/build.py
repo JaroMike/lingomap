@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generator strony Lingomap: z raw.json buduje statyczną stronę w dist/ (PL + EN)."""
 import json, os, re, shutil, unicodedata, html
-from datetime import date
+from datetime import date, timedelta
 
 SITE = "https://lingomap.net"
 TODAY = date.today().isoformat()
@@ -177,7 +177,7 @@ for d in raw:
     places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
                    "p": d.get("p", ""), "w": d.get("w", ""), "ig": d.get("ig", ""), "o": d.get("o", ""), "v": bool(d["v"]),
                    "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx,
-                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", [])})
+                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", "")})
 places.sort(key=lambda p: not p["f"])  # wyróżnione na górze list
 towns = sorted({p["t"] for p in places})
 json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
@@ -356,6 +356,33 @@ def first10_section(L):
             f'<p>Add your business, classes with a schedule or an event through a short form. The first 10 businesses to apply through the form, including those already on the map, get 3 months of Featured listing for free. <strong class="left">{"1 spot left." if left==1 else f"{left} spots left."}</strong></p>'
             f'<p><a class="btn main" href="{FORM_URL}" target="_blank" rel="noopener">Add business or classes →</a></p></section>')
 
+def when_section(L):
+    ev = []
+    for p in places:
+        if p["d"] or p["wk"]:
+            ev.append({"n": p["n"], "t": p["t"], "u": url_place(p, L), "d": p["d"], "e": p["end"] or p["d"], "tm": p["tm"],
+                       "wk": [{"day": w["day"], "tm": w["tm"], "x": w["pl" if L == "pl" else "en"]} for w in p["wk"]], "c": CAT[p["k"]]["c"],
+                       "k": CAT[p["k"]][L]})
+    if not ev: return ""
+    h = ("Dziś, jutro i w ten weekend" if L == "pl" else "Today, tomorrow and this weekend")
+    sub = ("Polskie wydarzenia i zajęcia w okolicy – sprawdzaj co tydzień." if L == "pl" else "Polish events and classes nearby – check back every week.")
+    return (f'<section class="when"><div class="boardhead"><div><h2>{h}</h2><p>{sub}</p></div></div>'
+            f'<div class="whengrid" id="when" data-l="{L}"></div>'
+            f'<script id="whendata" type="application/json">{json.dumps(ev, ensure_ascii=False)}</script></section>')
+
+def new_section(L):
+    lim = (date.today() - timedelta(days=30)).isoformat()
+    sub = sorted([p for p in places if p["added"] and p["added"] >= lim], key=lambda p: p["added"], reverse=True)[:8]
+    if not sub: return ""
+    h = "Nowe na mapie" if L == "pl" else "New on the map"
+    items = "".join(f'<a class="newchip" href="{url_place(p, L)}" style="--c:{CAT[p["k"]]["c"]}"><b>{e(p["n"])}</b><small>{e(CAT[p["k"]][L])} · {e(p["t"])}</small></a>' for p in sub)
+    return f'<section class="newmap"><h2>{h}</h2><div class="newrow">{items}</div></section>'
+
+def nl_mini(L):
+    if L == "pl":
+        return '<section class="nlmini"><p><b>Co w ten weekend?</b> Raz w tygodniu krótki mail z polskimi wydarzeniami i zajęciami w okolicy.</p><form class="nlform" data-ok="Dziękujemy! Do zobaczenia w skrzynce 💛"><input type="email" required name="em" placeholder="Twój e-mail" aria-label="e-mail"><button class="btn gold" type="submit">Zapisz się</button></form></section>'
+    return '<section class="nlmini"><p><b>What’s on this weekend?</b> One short weekly email with Polish events and classes nearby.</p><form class="nlform" data-ok="Thank you! See you in your inbox 💛"><input type="email" required name="em" placeholder="Your email" aria-label="e-mail"><button class="btn gold" type="submit">Sign up</button></form></section>'
+
 sitemap = []
 for L in ("pl", "en"):
     t = T[L]; O = "en" if L == "pl" else "pl"
@@ -364,7 +391,10 @@ for L in ("pl", "en"):
     cat_links = "".join(f'<a class="chip" href="{url_cat(k, L)}"><span class="dot" style="background:{v["c"]}"></span>{e(v[L])}</a>' for k, v in CAT.items() if any(p["k"]==k for p in places) or k in INV)
     body = f"""<main class="home">
   <section class="hero"><h1>{'Załatwisz po polsku' if L=='pl' else 'Get it done in Polish'}</h1><p>{t['tag']}</p><p class="contactline">{'Przy większości miejsc telefon i strona, kontakt jednym kliknięciem.' if L=='pl' else 'Most places list a phone and website, so you can reach them in one click.'}</p></section>
+  {when_section(L)}
+  {nl_mini(L)}
   {first10_section(L)}
+  {new_section(L)}
   {board_section(L)}
   {feat_section(L)}
   <section class="explore">
