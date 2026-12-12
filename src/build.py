@@ -15,7 +15,7 @@ FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSd1GU1pfnUwP9_TG4X5CRQFxcqi
 INV = {
  "auto": {"pl": "Prowadzisz warsztat samochodowy, gdzie obsługujecie po polsku?", "en": "Run an auto repair shop with Polish-speaking service?"},
  "build": {"pl": "Robisz remonty, łazienki, kuchnie, dachy, malowanie albo elektrykę i rozmawiasz z klientami po polsku?", "en": "Do renovations, roofing, painting or electrical work in Polish?"},
- "party": {"pl": "DJ, Święty Mikołaj na wizytę w domu, balony i dekoracje, makijaż na wesela, magicy i animatorzy dla dzieci. Robisz takie rzeczy po polsku?", "en": "DJs, Santa home visits, balloons and decor, event makeup, magicians and kids entertainers. Do this in Polish?"},
+ "party": {"pl": "Udzielanie ślubów, DJ, Święty Mikołaj na wizytę w domu, balony i dekoracje, makijaż na wesela, magicy i animatorzy dla dzieci. Robisz takie rzeczy po polsku?", "en": "Wedding officiants, DJs, Santa home visits, balloons and decor, event makeup, magicians and kids entertainers. Do this in Polish?"},
  "cake": {"pl": "Pieczesz w domu ciasta, torty albo pierniki na zamówienie?", "en": "Do you bake cakes or cookies to order at home?"},
  "cat": {"pl": "Robisz catering na wesela, komunie, chrzciny albo pierogi na zamówienie?", "en": "Do you cater weddings, communions or make pierogi to order?"},
  "kid": {"pl": "Prowadzisz zajęcia dla dzieci po polsku: taniec, sport, plastykę, harcerstwo?", "en": "Run kids activities in Polish: dance, sports, art, scouts?"},
@@ -44,7 +44,7 @@ CAT = {
  "church":{"pl": "Parafie, msze po polsku", "en": "Parishes, Polish Mass", "slug_pl": "parafie", "slug_en": "parishes", "c": "#d8b4a0", "schema": "Church"},
  "fun": {"pl": "Zakłady pogrzebowe", "en": "Funeral homes", "slug_pl": "zaklady-pogrzebowe", "slug_en": "funeral-homes", "c": "#9aa3ad", "schema": "LocalBusiness"},
  "fest":{"pl": "Festiwale i wydarzenia", "en": "Festivals & events", "slug_pl": "festiwale", "slug_en": "festivals", "c": "#e6a1b8", "schema": "Event"},
- "party":{"pl": "Imprezy i animatorzy", "en": "Parties & entertainers", "slug_pl": "imprezy", "slug_en": "parties", "c": "#c9a3e0", "schema": "LocalBusiness"},
+ "party":{"pl": "Wesela, imprezy i animatorzy", "en": "Weddings, parties & entertainers", "slug_pl": "imprezy", "slug_en": "parties", "c": "#c9a3e0", "schema": "LocalBusiness"},
  "cake": {"pl": "Piekarnie i domowe wypieki", "en": "Bakeries & home baking", "slug_pl": "piekarnie", "slug_en": "bakeries", "c": "#e9b3a0", "schema": "Bakery"},
  "cat":  {"pl": "Catering", "en": "Catering", "slug_pl": "catering", "slug_en": "catering", "c": "#d9a77a", "schema": "FoodEstablishment"},
  "sew":  {"pl": "Krawcowe i poprawki", "en": "Seamstresses & alterations", "slug_pl": "krawcowe", "slug_en": "alterations", "c": "#b8c4e6", "schema": "LocalBusiness"},

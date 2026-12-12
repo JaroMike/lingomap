@@ -30,6 +30,19 @@
    "url_en": "https://lingomap.net/en/place/major-bookkeeping-tax-services-llc/"
   },
   {
+   "name": "Udzielanie ślubów po polsku",
+   "category": "Weddings, parties & entertainers",
+   "address": "Dojazd: NJ, NY, PA, DE",
+   "town": "New Jersey",
+   "state": "NJ",
+   "phone": "(609) 254-0658",
+   "website": null,
+   "polish_confirmed": true,
+   "pin_approximate": true,
+   "url_pl": "https://lingomap.net/miejsce/udzielanie-slubow-po-polsku/",
+   "url_en": "https://lingomap.net/en/place/udzielanie-slubow-po-polsku/"
+  },
+  {
    "name": "Dr Krystyna Szewczyk-Szczech",
    "category": "Doctors",
    "address": "1033 Clifton Ave, Ste 210",
@@ -1045,7 +1058,7 @@
   },
   {
    "name": "PolStar DJs",
-   "category": "Parties & entertainers",
+   "category": "Weddings, parties & entertainers",
    "address": "Dojazd na imprezę",
    "town": "Saddle Brook",
    "state": "NJ",
@@ -1058,7 +1071,7 @@
   },
   {
    "name": "Alpine Entertainment",
-   "category": "Parties & entertainers",
+   "category": "Weddings, parties & entertainers",
    "address": "Dojazd na imprezę",
    "town": "Elmwood Park",
    "state": "NJ",
