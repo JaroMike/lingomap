@@ -284,6 +284,20 @@ def feat_section(L):
         return '<section class="feat">' + tile("school", "Szkoły sobotnie i dokształcające: język polski, historia i tradycje.") + tile("kid", "Taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.") + tile("dom", "Torty, szycie, makijaż, paznokcie, korepetycje, przebieranie się za Mikołaja: usługi robione w domu przez sąsiadki.") + '</section>'
     return '<section class="feat">' + tile("school", "Polish Saturday schools: language, history and traditions.") + tile("kid", "Dance, scouts, sports, workshops and family activities.") + tile("dom", "Cakes, sewing, makeup, nails, tutoring and Santa visits, made at home by neighbors.") + '</section>'
 
+def first10_section(L):
+    left = max(0, 10 - sum(1 for p in places if p.get("f")))
+    if left == 0:
+        return ""
+    if L == "pl":
+        return (f'<section class="cta first10"><h2>Chcesz być wśród pierwszych?</h2>'
+                f'<p><strong>Nie musisz mieć dużej firmy.</strong> Wystarczy, że robisz usługę po polsku: pieczesz torty, szyjesz, prowadzisz zajęcia dla dzieci, grasz jako DJ albo przebierasz się za Mikołaja.</p>'
+                f'<p>Dodaj firmę, zajęcia z harmonogramem albo wydarzenie przez krótki formularz. Pierwsze 10 firm, które zgłoszą się przez formularz, także te, które już są na mapie, dostanie 3 miesiące Wyróżnienia za darmo. <strong class="left">{"Zostało jeszcze 1 miejsce." if left==1 else f"Zostały jeszcze {left} miejsca." if left in (2,3,4) else f"Zostało jeszcze {left} miejsc."}</strong></p>'
+                f'<p><a class="btn main" href="{FORM_URL}" target="_blank" rel="noopener">Dodaj firmę lub zajęcia →</a></p></section>')
+    return (f'<section class="cta first10"><h2>Want to be among the first?</h2>'
+            f'<p><strong>You don’t need a big business.</strong> It’s enough to offer a service in Polish: baking cakes, sewing, kids’ classes, DJing or dressing up as Santa.</p>'
+            f'<p>Add your business, classes with a schedule or an event through a short form. The first 10 businesses to apply through the form, including those already on the map, get 3 months of Featured listing for free. <strong class="left">{"1 spot left." if left==1 else f"{left} spots left."}</strong></p>'
+            f'<p><a class="btn main" href="{FORM_URL}" target="_blank" rel="noopener">Add business or classes →</a></p></section>')
+
 sitemap = []
 for L in ("pl", "en"):
     t = T[L]; O = "en" if L == "pl" else "pl"
@@ -291,7 +305,8 @@ for L in ("pl", "en"):
     town_links = "".join(f'<a class="chip" href="{url_town(x, L)}">{e(x)} <small>{sum(1 for p in places if p["t"]==x)}</small></a>' for x in towns)
     cat_links = "".join(f'<a class="chip" href="{url_cat(k, L)}"><span class="dot" style="background:{v["c"]}"></span>{e(v[L])}</a>' for k, v in CAT.items() if any(p["k"]==k for p in places) or k in INV)
     body = f"""<main class="home">
-  <section class="hero"><h1>{'Załatwisz po polsku' if L=='pl' else 'Get it done in Polish'}</h1><p>{t['tag']}</p><p class="contactline">{'Przy większości miejsc telefon i strona, kontakt jednym kliknięciem.' if L=='pl' else 'Most places list a phone and website, so you can reach them in one click.'}</p><p class="addline">{'Brakuje Twojej usługi? Kliknij' if L=='pl' else 'Missing your service? Click'} <a href="{FORM_URL}" target="_blank" rel="noopener">{'„Dodaj firmę”' if L=='pl' else '“Add business”'}</a> {'i bądź na mapie. Nie musisz mieć dużej firmy, wystarczy, że robisz usługę po polsku.' if L=='pl' else 'and get on the map. You don’t need a big business, just a service you offer in Polish.'}</p></section>
+  <section class="hero"><h1>{'Załatwisz po polsku' if L=='pl' else 'Get it done in Polish'}</h1><p>{t['tag']}</p><p class="contactline">{'Przy większości miejsc telefon i strona, kontakt jednym kliknięciem.' if L=='pl' else 'Most places list a phone and website, so you can reach them in one click.'}</p></section>
+  {first10_section(L)}
   {board_section(L)}
   {feat_section(L)}
   <section class="explore">
