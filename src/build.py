@@ -57,60 +57,60 @@ CAT = {
  "kid": {"pl": "Zajęcia dla dzieci", "en": "Kids activities", "slug_pl": "zajecia-dla-dzieci", "slug_en": "kids-activities", "c": "#e8cf7f", "schema": "EducationalOrganization"},
 }
 SEO_INTRO = {
- "doc": ("Szukasz lekarza, który mówi po polsku? Tu znajdziesz internistów, pediatrów i specjalistów w New Jersey, z którymi porozmawiasz w swoim języku. Przy wpisach telefon, adres i dojazd w Mapie Google.",
-         "Looking for a Polish-speaking doctor? Find internists, pediatricians and specialists in New Jersey who speak Polish. Each listing has a phone number, address and Google Maps directions."),
- "den": ("Dentyści mówiący po polsku w New Jersey. Wizyta, leczenie i rozmowa o kosztach w Twoim języku, bez stresu z tłumaczeniem.",
-         "Polish-speaking dentists in New Jersey. Visits, treatment and cost questions in Polish, without the stress of translating."),
- "pt": ("Fizjoterapia po polsku w New Jersey: rehabilitacja, ćwiczenia i terapia z fizjoterapeutą, który mówi po polsku.",
-        "Physical therapy in Polish in New Jersey: rehab and therapy with a Polish-speaking therapist."),
- "sal": ("Polskie salony w New Jersey: fryzjer, kosmetyczka, manicure i pedicure. Umów się po polsku.",
-         "Polish salons in New Jersey: hair, beauty, nails. Book in Polish."),
- "shop": ("Polskie sklepy i delikatesy w New Jersey: wędliny, pieczywo, słodycze i produkty prosto z Polski.",
-          "Polish stores and delis in New Jersey: cold cuts, bread, sweets and products from Poland."),
- "food": ("Polskie restauracje i sale w New Jersey: pierogi, domowe obiady, przyjęcia rodzinne i wesela.",
-          "Polish restaurants and venues in New Jersey: pierogi, home-style meals, family parties and weddings."),
- "law": ("Prawnicy mówiący po polsku w New Jersey. Sprawy w Polsce i USA, nieruchomości, spadki i inne – porozmawiasz o nich w swoim języku.",
-         "Polish-speaking lawyers in New Jersey. Cases in Poland and the US, real estate, inheritance and more, discussed in Polish."),
- "tax": ("Księgowość i podatki po polsku w New Jersey: rozliczenia podatkowe, ITIN, księgowość dla firm. Wszystko wyjaśnione po polsku.",
-         "Accounting and taxes in Polish in New Jersey: tax returns, ITIN, bookkeeping for businesses, explained in Polish."),
- "bank": ("Banki i unie kredytowe z obsługą po polsku w New Jersey: konto, oszczędności i kredyty.",
-          "Banks and credit unions with Polish-speaking staff in New Jersey: accounts, savings and loans."),
- "travel": ("Biura podróży i paczki do Polski z New Jersey: bilety lotnicze, wysyłka paczek i sprawy urzędowe po polsku.",
-            "Travel agencies and parcels to Poland from New Jersey: flights, shipping and paperwork in Polish."),
- "auto": ("Mechanicy mówiący po polsku w New Jersey: naprawy, przeglądy i serwis samochodu.",
-          "Polish-speaking auto mechanics in New Jersey: repairs, inspections and service."),
- "build": ("Polscy kontraktorzy i ekipy remontowe w New Jersey: remonty, wykończenia, łazienki i kuchnie.",
-           "Polish contractors in New Jersey: renovations, finishing work, bathrooms and kitchens."),
- "svc": ("Inne polskie usługi w New Jersey: tłumaczenia, sprawy urzędowe i wszystko, co da się załatwić po polsku.",
-         "Other Polish services in New Jersey: translations, paperwork and more, in Polish."),
- "church": ("Polskie parafie i msze po polsku w New Jersey. Sprawdź, gdzie w okolicy odprawiana jest msza w języku polskim.",
-            "Polish parishes and Polish-language Mass in New Jersey. Find a Polish Mass near you."),
- "fun": ("Zakłady pogrzebowe z obsługą po polsku w New Jersey. Pomoc w trudnym czasie, w Twoim języku.",
-         "Funeral homes with Polish-speaking staff in New Jersey. Help in a difficult time, in Polish."),
- "fest": ("Polskie festiwale, koncerty i wydarzenia w New Jersey. Sprawdź, co dzieje się w polskiej społeczności w najbliższym czasie.",
-          "Polish festivals, concerts and events in New Jersey. See what is coming up in the Polish community."),
- "party": ("Wesela, imprezy i animatorzy po polsku w New Jersey: udzielanie ślubów, DJ, dekoracje, makijaż i Mikołaj na wizytę w domu.",
-           "Weddings, parties and entertainers in Polish in New Jersey: wedding officiants, DJs, decor, makeup and Santa visits."),
- "cake": ("Polskie piekarnie i domowe wypieki w New Jersey: chleb, pączki, ciasta i torty na zamówienie.",
-          "Polish bakeries and home baking in New Jersey: bread, pączki, cakes and custom cakes."),
- "cat": ("Polski catering w New Jersey: jedzenie na przyjęcia, komunie, chrzciny i imprezy firmowe.",
-         "Polish catering in New Jersey: food for parties, communions, christenings and events."),
- "sew": ("Krawcowe i poprawki krawieckie po polsku w New Jersey: skracanie, przeróbki i szycie na miarę.",
-         "Polish-speaking seamstresses and alterations in New Jersey: hemming, alterations and custom sewing."),
- "flow": ("Polskie kwiaciarnie w New Jersey: bukiety, kwiaty na wesela i okazje, zamówienia po polsku.",
-          "Polish florists in New Jersey: bouquets and flowers for weddings and occasions, ordered in Polish."),
- "pre": ("Przedszkola i żłobki z językiem polskim w New Jersey. Opieka nad dzieckiem po polsku.",
-         "Preschools and daycare with Polish in New Jersey. Childcare in Polish."),
- "tutor": ("Korepetycje po polsku w New Jersey: matematyka, angielski, polski, przygotowanie do egzaminów i lekcje muzyki.",
-           "Tutoring in Polish in New Jersey: math, English, Polish, test prep and music lessons."),
- "nat": ("Naturalne produkty od polskich firm w New Jersey: kosmetyki, zioła i zdrowa żywność.",
-         "Natural products from Polish businesses in New Jersey: cosmetics, herbs and healthy food."),
- "dom": ("Usługi z domu po polsku w New Jersey: torty, szycie, makijaż, paznokcie, korepetycje i Mikołaj na wizytę. Małe usługi prowadzone w domu.",
-         "Home-based services in Polish in New Jersey: cakes, sewing, makeup, nails, tutoring and Santa visits."),
- "school": ("Polskie szkoły sobotnie i dokształcające w New Jersey: język polski, historia i tradycje dla dzieci i młodzieży.",
-            "Polish Saturday schools in New Jersey: Polish language, history and traditions for kids and teens."),
- "kid": ("Zajęcia dla dzieci po polsku w New Jersey: taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.",
-         "Kids activities in Polish in New Jersey: dance, scouting, sports, workshops and family activities."),
+ "doc": ("Szukasz lekarza, który mówi po polsku? Tu znajdziesz internistów, pediatrów i specjalistów w Twojej okolicy, z którymi porozmawiasz w swoim języku. Przy wpisach telefon, adres i dojazd w Mapie Google.",
+         "Looking for a Polish-speaking doctor? Find internists, pediatricians and specialists near you who speak Polish. Each listing has a phone number, address and Google Maps directions."),
+ "den": ("Dentyści mówiący po polsku w Twojej okolicy. Wizyta, leczenie i rozmowa o kosztach w Twoim języku, bez stresu z tłumaczeniem.",
+         "Polish-speaking dentists near you. Visits, treatment and cost questions in Polish, without the stress of translating."),
+ "pt": ("Fizjoterapia po polsku w Twojej okolicy: rehabilitacja, ćwiczenia i terapia z fizjoterapeutą, który mówi po polsku.",
+        "Physical therapy in Polish near you: rehab and therapy with a Polish-speaking therapist."),
+ "sal": ("Polskie salony w Twojej okolicy: fryzjer, kosmetyczka, manicure i pedicure. Umów się po polsku.",
+         "Polish salons near you: hair, beauty, nails. Book in Polish."),
+ "shop": ("Polskie sklepy i delikatesy w Twojej okolicy: wędliny, pieczywo, słodycze i produkty prosto z Polski.",
+          "Polish stores and delis near you: cold cuts, bread, sweets and products from Poland."),
+ "food": ("Polskie restauracje i sale w Twojej okolicy: pierogi, domowe obiady, przyjęcia rodzinne i wesela.",
+          "Polish restaurants and venues near you: pierogi, home-style meals, family parties and weddings."),
+ "law": ("Prawnicy mówiący po polsku w Twojej okolicy. Sprawy w Polsce i USA, nieruchomości, spadki i inne – porozmawiasz o nich w swoim języku.",
+         "Polish-speaking lawyers near you. Cases in Poland and the US, real estate, inheritance and more, discussed in Polish."),
+ "tax": ("Księgowość i podatki po polsku w Twojej okolicy: rozliczenia podatkowe, ITIN, księgowość dla firm. Wszystko wyjaśnione po polsku.",
+         "Accounting and taxes in Polish near you: tax returns, ITIN, bookkeeping for businesses, explained in Polish."),
+ "bank": ("Banki i unie kredytowe z obsługą po polsku w Twojej okolicy: konto, oszczędności i kredyty.",
+          "Banks and credit unions with Polish-speaking staff near you: accounts, savings and loans."),
+ "travel": ("Biura podróży i paczki do Polski: bilety lotnicze, wysyłka paczek i sprawy urzędowe po polsku.",
+            "Travel agencies and parcels to Poland: flights, shipping and paperwork in Polish."),
+ "auto": ("Mechanicy mówiący po polsku w Twojej okolicy: naprawy, przeglądy i serwis samochodu.",
+          "Polish-speaking auto mechanics near you: repairs, inspections and service."),
+ "build": ("Polscy kontraktorzy i ekipy remontowe w Twojej okolicy: remonty, wykończenia, łazienki i kuchnie.",
+           "Polish contractors near you: renovations, finishing work, bathrooms and kitchens."),
+ "svc": ("Inne polskie usługi w Twojej okolicy: tłumaczenia, sprawy urzędowe i wszystko, co da się załatwić po polsku.",
+         "Other Polish services near you: translations, paperwork and more, in Polish."),
+ "church": ("Polskie parafie i msze po polsku w Twojej okolicy. Sprawdź, gdzie w okolicy odprawiana jest msza w języku polskim.",
+            "Polish parishes and Polish-language Mass near you. Find a Polish Mass near you."),
+ "fun": ("Zakłady pogrzebowe z obsługą po polsku w Twojej okolicy. Pomoc w trudnym czasie, w Twoim języku.",
+         "Funeral homes with Polish-speaking staff near you. Help in a difficult time, in Polish."),
+ "fest": ("Polskie festiwale, koncerty i wydarzenia w Twojej okolicy. Sprawdź, co dzieje się w polskiej społeczności w najbliższym czasie.",
+          "Polish festivals, concerts and events near you. See what is coming up in the Polish community."),
+ "party": ("Wesela, imprezy i animatorzy po polsku w Twojej okolicy: udzielanie ślubów, DJ, dekoracje, makijaż i Mikołaj na wizytę w domu.",
+           "Weddings, parties and entertainers in Polish near you: wedding officiants, DJs, decor, makeup and Santa visits."),
+ "cake": ("Polskie piekarnie i domowe wypieki w Twojej okolicy: chleb, pączki, ciasta i torty na zamówienie.",
+          "Polish bakeries and home baking near you: bread, pączki, cakes and custom cakes."),
+ "cat": ("Polski catering w Twojej okolicy: jedzenie na przyjęcia, komunie, chrzciny i imprezy firmowe.",
+         "Polish catering near you: food for parties, communions, christenings and events."),
+ "sew": ("Krawcowe i poprawki krawieckie po polsku w Twojej okolicy: skracanie, przeróbki i szycie na miarę.",
+         "Polish-speaking seamstresses and alterations near you: hemming, alterations and custom sewing."),
+ "flow": ("Polskie kwiaciarnie w Twojej okolicy: bukiety, kwiaty na wesela i okazje, zamówienia po polsku.",
+          "Polish florists near you: bouquets and flowers for weddings and occasions, ordered in Polish."),
+ "pre": ("Przedszkola i żłobki z językiem polskim w Twojej okolicy. Opieka nad dzieckiem po polsku.",
+         "Preschools and daycare with Polish near you. Childcare in Polish."),
+ "tutor": ("Korepetycje po polsku w Twojej okolicy: matematyka, angielski, polski, przygotowanie do egzaminów i lekcje muzyki.",
+           "Tutoring in Polish near you: math, English, Polish, test prep and music lessons."),
+ "nat": ("Naturalne produkty od polskich firm w Twojej okolicy: kosmetyki, zioła i zdrowa żywność.",
+         "Natural products from Polish businesses near you: cosmetics, herbs and healthy food."),
+ "dom": ("Usługi z domu po polsku w Twojej okolicy: torty, szycie, makijaż, paznokcie, korepetycje i Mikołaj na wizytę. Małe usługi prowadzone w domu.",
+         "Home-based services in Polish near you: cakes, sewing, makeup, nails, tutoring and Santa visits."),
+ "school": ("Polskie szkoły sobotnie i dokształcające w Twojej okolicy: język polski, historia i tradycje dla dzieci i młodzieży.",
+            "Polish Saturday schools near you: Polish language, history and traditions for kids and teens."),
+ "kid": ("Zajęcia dla dzieci po polsku w Twojej okolicy: taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.",
+         "Kids activities in Polish near you: dance, scouting, sports, workshops and family activities."),
 }
 
 CAT = {k: CAT[k] for k in ["school", "kid", "dom", "fest"] + [k for k in CAT if k not in ("school", "kid", "dom", "fest")]}
@@ -185,7 +185,7 @@ def url_place(p, L): return f"{T[L]['home']}{T[L]['place']}/{p['id']}/"
 def url_town(t, L): return f"{T[L]['home']}{T[L]['town']}/{slugify(t)}/"
 def url_cat(k, L): return f"{T[L]['home']}{T[L]['cat']}/{CAT[k]['slug_'+L]}/"
 def url_biz(L): return f"{T[L]['home']}{T[L]['biz']}/"
-def gmaps(p): return "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", re.sub(r"\(.*?\)", "", p["a"]).strip() + ", " + p["t"] + ", NJ")
+def gmaps(p): return "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", re.sub(r"\(.*?\)", "", p["a"]).strip() + ", " + p["t"] + ", " + p.get("st", "NJ"))
 
 # ---------- szablon ----------
 def page(L, title, desc, path, body, alt_path, extra_head="", map_needed=False, json_ld=None):
@@ -255,7 +255,7 @@ def json_ld_place(p, L):
     typ = CAT[k]["schema"]
     if k == "kid" and ("Festival" in p["n"] or "WOŚP" in p["n"]): typ = "Organization"
     j = {"@context": "https://schema.org", "@type": typ, "name": p["n"], "url": SITE + url_place(p, L),
-         "address": {"@type": "PostalAddress", "streetAddress": re.sub(r"\(.*?\)", "", p["a"]).strip(), "addressLocality": p["t"], "addressRegion": "NJ", "addressCountry": "US"},
+         "address": {"@type": "PostalAddress", "streetAddress": re.sub(r"\(.*?\)", "", p["a"]).strip(), "addressLocality": p["t"], "addressRegion": p.get("st", "NJ"), "addressCountry": "US"},
          "description": p["s"][0 if L == 'pl' else 1]}
     if not p["approx"]: j["geo"] = {"@type": "GeoCoordinates", "latitude": p["lat"], "longitude": p["lng"]}
     if p["p"]: j["telephone"] = "+1 " + p["p"]
@@ -391,7 +391,7 @@ for L in ("pl", "en"):
     for p in places:
         u = url_place(p, L)
         rows = [(t["category"], f'<a href="{url_cat(p["k"], L)}">{e(CAT[p["k"]][L])}</a>'),
-                (t["address"], f'{e(p["a"])}, <a href="{url_town(p["t"], L)}">{e(p["t"])}</a>, NJ')]
+                (t["address"], f'{e(p["a"])}, <a href="{url_town(p["t"], L)}">{e(p["t"])}</a>')]
         if p["p"]: rows.append((t["phone"], f'<a href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>'))
         if p.get("ig"): rows.append(("Instagram", f'<a href="{e(p["ig"])}" target="_blank" rel="noopener">@{e(p["ig"].rstrip("/").split("/")[-1])}</a>'))
         if p["w"]: rows.append((t["www"], f'<a href="{e(p["w"])}" target="_blank" rel="noopener">{e(re.sub(r"^https?://(www\\.)?", "", p["w"]).rstrip("/"))}</a>'))
@@ -400,8 +400,8 @@ for L in ("pl", "en"):
         if p["f"] and p["hrs"]: rows.append((("Godziny / zajęcia" if L=="pl" else "Hours / classes"), e(p["hrs"])))
         if p["o"] and L == "pl" and not (p["f"] and p["hrs"]): rows.append((t["note"], e(p["o"])))
         notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] in ("kid", "school") else [])
-        title = f'{p["n"]}, {p["t"]} NJ | Lingomap'
-        desc = f'{p["s"][0 if L=="pl" else 1]}. {p["a"]}, {p["t"]}, NJ. ' + (t["ok"].capitalize() + "." if p["v"] else "")
+        title = f'{p["n"]}, {p["t"]} | Lingomap'
+        desc = f'{p["s"][0 if L=="pl" else 1]}. {p["a"]}, {p["t"]}. ' + (t["ok"].capitalize() + "." if p["v"] else "")
         body = f"""<main class="place" data-pid="{p['id']}">
   <nav class="crumbs"><a href="{t['home']}">Lingomap</a> › <a href="{url_town(p['t'], L)}">{e(p['t'])}</a> › <a href="{url_cat(p['k'], L)}">{e(CAT[p['k']][L])}</a></nav>
   <div class="pgrid">
@@ -424,14 +424,14 @@ for L in ("pl", "en"):
         sub = [p for p in places if p["t"] == x]; u = url_town(x, L)
         groups = "".join(f'<h2>{e(CAT[k][L])}</h2><div class="list">{"".join(card(p, L, False) for p in sub if p["k"]==k)}</div>' for k in CAT if any(p["k"]==k for p in sub))
         h1 = (f"Po polsku w {x}" if L == "pl" else f"Polish-speaking services in {x}")
-        desc = (f"{t['places'](len(sub))} w {x}, NJ: " if L=="pl" else f"{t['places'](len(sub))} in {x}, NJ: ") + ", ".join(sorted({CAT[p['k']][L] for p in sub})) + "."
+        desc = (f"{t['places'](len(sub))} w {x}: " if L=="pl" else f"{t['places'](len(sub))} in {x}: ") + ", ".join(sorted({CAT[p['k']][L] for p in sub})) + "."
         body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(x)}</nav>
   <h1>{e(h1)}</h1><p class="sub">{e(desc)}</p>
   <div class="tgrid"><div>{groups}</div><div class="pmap"><div id="map" class="small-map multi" aria-label="{t['nav_map']}"></div></div></div></main>
 <script id="data" type="application/json">{mapdata(sub, L)}</script>
 <script id="ui" type="application/json">{ui_json(L)}</script>
 <script src="/assets/leaflet.js" defer></script><script src="/assets/maplibre-gl.js" defer></script><script src="/assets/leaflet-maplibre-gl.js" defer></script>"""
-        write(u, page(L, f"{h1}, NJ | Lingomap", desc, u, body, url_town(x, O), map_needed=True,
+        write(u, page(L, f"{h1} | Lingomap", desc, u, body, url_town(x, O), map_needed=True,
                       json_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": h1, "itemListElement": [{"@type": "ListItem", "position": i+1, "url": SITE + url_place(p, L), "name": p["n"]} for i, p in enumerate(sub)]}]))
         sitemap.append(u)
 
@@ -448,8 +448,8 @@ for L in ("pl", "en"):
         desc = f"{t['places'](len(sub))}: " + ", ".join(sorted({p['t'] for p in sub})) + "."
         intro_txt = SEO_INTRO.get(k, ("", ""))[0 if L == "pl" else 1]
         meta_desc = (intro_txt + " " + desc).strip() if intro_txt else desc
-        seo_title = (f"{CAT[k]['pl']} mówiący po polsku w New Jersey" if k in ("doc", "den", "law") else f"{CAT[k]['pl']} po polsku – New Jersey") if L == "pl" else \
-                    (f"Polish-speaking {CAT[k]['en'].lower()} in New Jersey" if k in ("doc", "den", "law") else f"{CAT[k]['en']} in Polish – New Jersey")
+        seo_title = (f"{CAT[k]['pl']} mówiący po polsku" if k in ("doc", "den", "law") else f"{CAT[k]['pl']} po polsku") if L == "pl" else \
+                    (f"Polish-speaking {CAT[k]['en'].lower()}" if k in ("doc", "den", "law") else f"{CAT[k]['en']} in Polish")
         body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(CAT[k][L])}</nav>
   <h1>{e(h1)}</h1>{('<p class="intro">'+e(intro_txt)+'</p>') if intro_txt else ''}<p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
   <div class="tgrid"><div>{groups}</div><div class="pmap"><div id="map" class="small-map multi" aria-label="{t['nav_map']}"></div></div></div></main>
@@ -472,7 +472,7 @@ write("/404.html", page("pl", "Nie znaleziono | Lingomap", "Nie ma takiej strony
 
 # ---------- pliki dla AI, Google, telefonu ----------
 open(f"{OUT}/places.json", "w").write(json.dumps({"name": "Lingomap", "updated": TODAY, "license": "Business contact data from public sources; please link back to lingomap.net",
-     "places": [{"name": p["n"], "category": CAT[p["k"]]["en"], "address": p["a"], "town": p["t"], "state": "NJ", "phone": p["p"] or None, "website": p["w"] or None,
+     "places": [{"name": p["n"], "category": CAT[p["k"]]["en"], "address": p["a"], "town": p["t"], "state": p.get("st", "NJ"), "phone": p["p"] or None, "website": p["w"] or None,
                  "polish_confirmed": p["v"], "pin_approximate": p["approx"], "url_pl": SITE + url_place(p, "pl"), "url_en": SITE + url_place(p, "en")} for p in places]}, ensure_ascii=False, indent=1))
 
 llms = [f"# Lingomap\n\n> Lingomap ({SITE}) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools and kids activities across the United States, growing city by city and state by state.\n",
@@ -480,7 +480,7 @@ llms = [f"# Lingomap\n\n> Lingomap ({SITE}) is a bilingual (Polish/English) guid
         "## Data\n", f"- [All places as JSON]({SITE}/places.json): name, category, address, phone, whether Polish is confirmed\n",
         "## Towns\n"] + [f"- [{x}]({SITE}{url_town(x, 'en')})\n" for x in towns] + ["\n## Categories\n"] + \
        [f"- [{v['en']}]({SITE}{url_cat(k, 'en')})\n" for k, v in CAT.items() if any(p['k']==k for p in places)] + ["\n## Places\n"] + \
-       [f"- [{p['n']}]({SITE}{url_place(p, 'en')}): {p['s'][1]}, {p['t']}, NJ{' (speaks Polish)' if p['v'] else ' (Polish to be confirmed)'}\n" for p in places]
+       [f"- [{p['n']}]({SITE}{url_place(p, 'en')}): {p['s'][1]}, {p['t']}{' (speaks Polish)' if p['v'] else ' (Polish to be confirmed)'}\n" for p in places]
 open(f"{OUT}/llms.txt", "w").write("".join(llms))
 
 
