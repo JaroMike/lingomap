@@ -281,8 +281,8 @@ def feat_section(L):
         n = sum(1 for p in places if p["k"] == k)
         return f'<a class="ftile" href="{url_cat(k, L)}" style="--c:{CAT[k]["c"]}"><h3>{e(CAT[k][L])}</h3><p>{txt}</p><span>{T[L]["places"](n) if n else ("Dodaj się jako pierwsza →" if L=="pl" else "Be the first to join →")}</span></a>'
     if L == "pl":
-        return '<section class="feat">' + tile("school", "Szkoły sobotnie i dokształcające: język polski, historia i tradycje.") + tile("kid", "Taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.") + tile("dom", "Torty, szycie, makijaż, paznokcie, korepetycje, przebieranie się za Mikołaja: usługi robione w domu przez sąsiadki.") + '</section>'
-    return '<section class="feat">' + tile("school", "Polish Saturday schools: language, history and traditions.") + tile("kid", "Dance, scouts, sports, workshops and family activities.") + tile("dom", "Cakes, sewing, makeup, nails, tutoring and Santa visits, made at home by neighbors.") + '</section>'
+        return '<section class="feat">' + tile("school", "Szkoły sobotnie i dokształcające: język polski, historia i tradycje.") + tile("kid", "Taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.") + tile("dom", "Torty, szycie, makijaż, paznokcie, korepetycje, przebieranie się za Mikołaja: usługi robione w domu.") + '</section>'
+    return '<section class="feat">' + tile("school", "Polish Saturday schools: language, history and traditions.") + tile("kid", "Dance, scouts, sports, workshops and family activities.") + tile("dom", "Cakes, sewing, makeup, nails, tutoring and Santa visits, made at home.") + '</section>'
 
 def first10_section(L):
     left = max(0, 10 - sum(1 for p in places if p.get("f")))
