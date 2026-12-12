@@ -163,3 +163,26 @@ function item(it){var e=it.e;return '<a class="witem" href="'+e.u+'" style="--c:
 var html='';['today','tom','wknd','soon'].forEach(function(k){if(!B[k].length)return;html+='<div class="wcol"><h3>'+T[k]+'</h3>'+B[k].slice(0,6).map(item).join('')+'</div>'});
 box.innerHTML=html||'<p class="small">'+T.none+'</p>';
 })();
+
+/* Gwiazdki (v17): ocena 1–5, jedna na przeglądarkę; średnia z opublikowanej zakładki arkusza */
+(function(){
+var RATE_CSV='';/* uzupełnić po opublikowaniu zakładki ocen (pub?gid=2142906403&single=true&output=csv) */
+var CF='https://docs.google.com/forms/d/e/1FAIpQLSfLHe8nrcCZDJHard-ZFOiMEyQUWWDfueymn4vlm7NcjVCSJg/formResponse';
+document.querySelectorAll('.rate').forEach(function(box){
+var id=box.getAttribute('data-rid'),pl=box.getAttribute('data-l')!=='en',key='lm_rate_'+id,mine=0;
+try{mine=+localStorage.getItem(key)||0}catch(e){}
+var bs=box.querySelectorAll('.rstars button'),avg=box.querySelector('.ravg');
+function paint(v){bs.forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-v')<=v)})}
+paint(mine);
+bs.forEach(function(b){b.addEventListener('mouseenter',function(){if(!mine)paint(+b.getAttribute('data-v'))});
+b.addEventListener('mouseleave',function(){paint(mine)});
+b.addEventListener('click',function(){if(mine)return;mine=+b.getAttribute('data-v');paint(mine);
+try{localStorage.setItem(key,String(mine))}catch(e){}
+var d=new URLSearchParams({'entry.535114890':id,'entry.106406192':'ocena-'+mine});
+try{fetch(CF,{method:'POST',mode:'no-cors',body:d})}catch(e){}
+avg.textContent=pl?'Dziękujemy za ocenę!':'Thanks for rating!';box.classList.add('done')})});
+if(mine){box.classList.add('done')}
+if(RATE_CSV)fetch(RATE_CSV,{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var s=0,n=0;
+t.split('\n').forEach(function(l){var c=l.split(',');if(c[0]&&c[0].replace(/"/g,'')===id){var m=(c[1]||'').match(/ocena-([1-5])/);if(m){s+=+m[1];n++}}});
+if(n&&!avg.textContent)avg.textContent=(s/n).toFixed(1).replace('.',pl?',':'.')+' ★ ('+n+(pl?(n===1?' ocena':n<5?' oceny':' ocen'):(n===1?' rating':' ratings'))+')';}).catch(function(){});
+});})();

@@ -296,3 +296,10 @@ dd{margin:0}
 .nlmini .nlform{display:flex;gap:8px;flex:1 1 300px}
 .nlmini input{flex:1;min-width:0;padding:10px 12px;border:1px solid #d9c09a;border-radius:10px}
 @media(max-width:759px){.home .when,.home .newmap,.home .nlmini{margin:6px 12px 14px}.whengrid{grid-template-columns:1fr}.nlmini{padding:12px}}
+/* gwiazdki */
+.rate{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.rate .rlab{font-weight:700;color:#5c1622}
+.rstars button{background:none;border:0;padding:0 2px;font-size:28px;line-height:1;color:#dccdb6;cursor:pointer}
+.rstars button.on{color:#c9a24a;text-shadow:0 1px 0 #8a6a1f}
+.rate.done .rstars button{cursor:default}
+.ravg{color:#5a5052;font-size:14px}

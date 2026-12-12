@@ -441,6 +441,7 @@ for L in ("pl", "en"):
       <div class="acts big">{f'<a class="btn main" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{t["call"]}</a>' if p['p'] else ''}<a class="btn" href="{gmaps(p)}" target="_blank" rel="noopener">{t['gmaps']} ↗</a></div>
       {share_block(L, u, p['n'])}
       <p class="small">{' '.join(notes)}</p><p class="small">{t['report']}</p>
+      <div class="rate" data-rid="{p['id']}" data-l="{L}"><span class="rlab">{'Oceń' if L=='pl' else 'Rate'}:</span><span class="rstars">{''.join(f'<button type="button" data-v="{i}" aria-label="{i}">★</button>' for i in range(1,6))}</span><span class="ravg"></span></div>
     </section>
     <div class="pmap"><div id="map" class="small-map" data-lat="{p['lat']}" data-lng="{p['lng']}" data-c="{CAT[p['k']]['c']}" aria-label="{t['nav_map']}"></div></div>
   </div>
