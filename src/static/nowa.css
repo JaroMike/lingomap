@@ -91,7 +91,14 @@ body.nw{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 var(--sans)
 .fstar{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;background:var(--terra);color:var(--bg);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
 .fk{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-d)}
 .fcard b{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1.1;color:var(--head)}
-.fgo{font-size:15px;font-weight:600;color:var(--terra)}
+.fgo{font-size:15px;font-weight:600;color:var(--terra) !important}
+.fname{display:block}
+.fs{margin:0;font-size:15px;line-height:1.5;color:var(--txt)}
+.fa{margin:0;font-size:14px;color:var(--mute)}
+.fok{color:var(--sage-d);font-weight:600}
+.fbtm{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:auto;padding-top:8px}
+.ftel{font-size:15px;font-weight:600;color:var(--bg) !important;background:var(--terra);border-radius:999px;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center}
+.ftel:hover{background:var(--terra-d)}
 
 /* tablica */
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;align-items:start}

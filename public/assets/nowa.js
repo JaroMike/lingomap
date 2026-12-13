@@ -52,7 +52,9 @@ if(box&&EV){
 var fb=document.getElementById('featgrid'),F=J('featdata');
 if(fb&&F&&F.length){
  for(var a=F.length-1;a>0;a--){var b=Math.floor(Math.random()*(a+1)),t=F[a];F[a]=F[b];F[b]=t}
- fb.innerHTML=F.slice(0,3).map(function(p){return '<a class="fcard" href="'+esc(p.u)+'"><span class="fstar">★ Wyróżnione</span><span class="fk">'+esc(p.k)+' · '+esc(p.t)+'</span><b>'+esc(p.n)+'</b><span class="fgo">Zobacz →</span></a>'}).join('');
+ fb.innerHTML=F.slice(0,3).map(function(p){var tel=p.p?'<a class="ftel" href="tel:'+esc(p.p.replace(/[^0-9+]/g,''))+'">'+esc(p.p)+'</a>':'';
+  return '<article class="fcard"><span class="fstar">★ Wyróżnione</span><span class="fk">'+esc(p.k)+'</span><a class="fname" href="'+esc(p.u)+'"><b>'+esc(p.n)+'</b></a><p class="fs">'+esc(p.s)+'</p>'+
+   '<p class="fa">'+esc(p.a)+', '+esc(p.t)+(p.v?' · <span class="fok">mówi po polsku</span>':'')+'</p><span class="fbtm">'+tel+'<a class="fgo" href="'+esc(p.u)+'">Zobacz →</a></span></article>'}).join('');
 }
 
 /* ---- Tablica: posty z arkusza Google na żywo ---- */

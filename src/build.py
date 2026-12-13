@@ -675,7 +675,7 @@ def n_home():
     ev = [{"n": p["n"], "t": p["t"], "u": url_place(p, "pl"), "d": p["d"], "e": p["end"] or p["d"], "tm": p["tm"],
            "wk": [{"day": w["day"], "tm": w["tm"], "x": w["pl"]} for w in p["wk"]], "img": n_img_for_event(p), "ic": n_ev_icon(p)}
           for p in places if p["d"] or p["wk"]]
-    feat = [{"n": p["n"], "k": CAT[p["k"]]["pl"], "t": p["t"], "u": url_place(p, "pl")} for p in places if p["f"]]
+    feat = [{"n": p["n"], "k": CAT[p["k"]]["pl"], "t": p["t"], "u": url_place(p, "pl"), "s": p["s"][0], "a": p["a"], "p": p["p"], "v": p["v"]} for p in places if p["f"]]
     mini = [[p["lng"], p["lat"], bool(p["f"])] for p in places]
     ncat = sum(1 for k in CAT if any(p["k"] == k for p in places) or k in INV)
     cats = "".join(f'<a href="{url_cat(k, "pl")}"><span class="cc">{n_svg(NI[k])}</span><span>{e(n)}</span></a>' for k, n in NCATS if k in CAT)
