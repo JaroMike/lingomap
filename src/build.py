@@ -231,7 +231,7 @@ def page(L, title, desc, path, body, alt_path, extra_head="", map_needed=False, 
 <header class="top">
   <a class="brand" href="{t['home']}"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Lingomap</span></a>
   <nav class="nav" aria-label="Menu">
-    <a href="{t['home']}">{t['nav_map']}</a><a href="{t['home']}#miasta">{t['nav_towns']}</a><a href="{'/tablica/' if L=='pl' else '/en/board/'}">{'Tablica' if L=='pl' else 'Board'}</a><a href="{url_biz(L)}">{t['nav_biz']}</a><a class="addbiz" href="{FORM_URL}" target="_blank" rel="noopener">{'Dodaj firmę' if L=='pl' else 'Add business'}</a>
+    <a href="{'/mapa/' if L=='pl' else t['home']}">{t['nav_map']}</a><a href="{'/mapa/#miasta' if L=='pl' else t['home']+'#miasta'}">{t['nav_towns']}</a><a href="{'/tablica/' if L=='pl' else '/en/board/'}">{'Tablica' if L=='pl' else 'Board'}</a><a href="{url_biz(L)}">{t['nav_biz']}</a><a class="addbiz" href="{FORM_URL}" target="_blank" rel="noopener">{'Dodaj firmę' if L=='pl' else 'Add business'}</a>
   </nav>
   <a class="lang" href="{alt_path}" hreflang="{t['other_lang']}" lang="{t['other_lang']}">{t['other']}</a>
 </header>
@@ -748,14 +748,27 @@ def n_map():
     <button class="btn more" id="more" type="button" hidden>Pokaż więcej</button>
   </div>
 </section>
+<section class="wrap" id="miasta" style="padding-bottom:80px"><h2 class="h2" style="font-size:40px;margin-bottom:18px">Miasta</h2><div class="chipsn" style="justify-content:flex-start">{"".join(f'<a href="{url_town(x, "pl")}">{e(x)}<small>{sum(1 for p in places if p["t"]==x)}</small></a>' for x in towns)}</div></section>
 </main>
 <script id="data" type="application/json">{mapdata(places, 'pl')}</script>
 <script id="ui" type="application/json">{ui_json('pl')}</script>"""
     scripts = '<script src="/assets/leaflet.js" defer></script><script src="/assets/maplibre-gl.js" defer></script><script src="/assets/leaflet-maplibre-gl.js" defer></script>'
     return n_page("Mapa – Lingomap (podgląd)", T["pl"]["tag"], body, extra_head='<link rel="stylesheet" href="/assets/leaflet.css">', scripts=scripts)
 
-write("/nowa/", n_home())
-write("/nowa/mapa/", n_map())
+def n_live(html_, path, title, desc):
+    html_ = html_.replace('"/nowa/mapa/', '"/mapa/').replace('"/nowa/', '"/')
+    seo = (f'<link rel="canonical" href="{SITE}{path}">'
+           f'<link rel="alternate" hreflang="pl" href="{SITE}{path}"><link rel="alternate" hreflang="en" href="{SITE}/en/"><link rel="alternate" hreflang="x-default" href="{SITE}{path}">'
+           f'<meta property="og:type" content="website"><meta property="og:site_name" content="Lingomap"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
+           f'<meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{SITE}/assets/og.png"><meta property="og:locale" content="pl_PL"><meta name="twitter:card" content="summary_large_image">'
+           f'<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/icon-192.png">'
+           f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": "Lingomap", "url": SITE + path, "inLanguage": "pl", "description": desc}, ensure_ascii=False)}</script>')
+    html_ = html_.replace('<meta name="robots" content="noindex">', seo)
+    return re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", html_, count=1)
+
+write("/", n_live(n_home(), "/", T["pl"]["title"], T["pl"]["tag"]))
+write("/mapa/", n_live(n_map(), "/mapa/", "Mapa polskich usług i zajęć | Lingomap", "Mapa polskojęzycznych usług, zajęć dla dzieci i wydarzeń w Twojej okolicy. Wyszukaj po nazwie, kategorii albo mieście."))
+sitemap.append("/mapa/")
 
 for L in ("pl", "en"):
     b = BT[L]; O = "en" if L == "pl" else "pl"
@@ -768,6 +781,7 @@ if os.path.isdir("place_img"): shutil.copytree("place_img", os.path.join(OUT, "z
 if os.path.isdir("social_img"): shutil.copytree("social_img", os.path.join(OUT, "social"), dirs_exist_ok=True)
 if os.path.isdir("posts_img"): shutil.copytree("posts_img", os.path.join(OUT, "posts"), dirs_exist_ok=True)
 
+open(f"{OUT}/_redirects", "w").write("/nowa/ / 301\n/nowa/mapa/ /mapa/ 301\n")
 open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
      "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in sitemap) + "</urlset>\n")
