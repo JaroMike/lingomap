@@ -29,6 +29,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Rahway](https://lingomap.net/en/town/rahway/)
 - [Rutherford](https://lingomap.net/en/town/rutherford/)
 - [Saddle Brook](https://lingomap.net/en/town/saddle-brook/)
+- [Sayreville](https://lingomap.net/en/town/sayreville/)
 - [South Amboy](https://lingomap.net/en/town/south-amboy/)
 - [South River](https://lingomap.net/en/town/south-river/)
 - [Staten Island](https://lingomap.net/en/town/staten-island/)
@@ -182,3 +183,5 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Polka Family Band – Bayway Polish Club, Clark](https://lingomap.net/en/place/polka-family-band-bayway-polish-club-clark/): Polka dance with Polka Family Band, Dec 13, 2026, Clark (speaks Polish)
 - [Wspólne kolędowanie – Akademia Młodej Polonii](https://lingomap.net/en/place/wspolne-koledowanie-akademia-mlodej-polonii/): Carol singing by the bonfire: hot chocolate and pea soup, Dec 18, 2026, Clifton (speaks Polish)
 - [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): Polish carol concert with Kayah, Halina Mlynkova, Kamil Bednarek and more, Dec 20, 2026, Trenton (speaks Polish)
+- [Świąteczny Kiermasz – Polska Szkoła im. Karola Wojtyły, Linden](https://lingomap.net/en/place/swiateczny-kiermasz-polska-szkola-im-karola-wojtyly-linden/): Polish Christmas fair: homemade baked goods, holiday centerpieces, raffle, Linden (speaks Polish)
+- [Santa Breakfast & Holiday Marketplace – Sayreville](https://lingomap.net/en/place/santa-breakfast-holiday-marketplace-sayreville/): Santa Breakfast & Marketplace: local vendors, tricky tray, Santa and the Grinch, Sayreville (Polish to be confirmed)

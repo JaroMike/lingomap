@@ -515,12 +515,13 @@
    "Polska szkoła",
    "Polish school"
   ],
-  "a": "Linden (adres do potwierdzenia)",
+  "a": "705 Clinton St",
   "t": "Linden",
-  "o": "pinezka przy parafii św. Teresy",
+  "o": "przy parafii św. Teresy od Dzieciątka Jezus",
   "v": true,
-  "y": 40.6248,
-  "x": -74.2368
+  "y": 40.6281,
+  "x": -74.2431,
+  "p": "(908) 380-7405"
  },
  {
   "k": "school",
@@ -1913,5 +1914,46 @@
   "end": "2026-12-12",
   "tm": "17:00–20:00",
   "added": "2026-12-12"
+ },
+ {
+  "k": "fest",
+  "n": "Świąteczny Kiermasz – Polska Szkoła im. Karola Wojtyły, Linden",
+  "s": [
+   "Kiermasz świąteczny: domowe wypieki, stroiki, loteria fantowa, kawa i herbata",
+   "Polish Christmas fair: homemade baked goods, holiday centerpieces, raffle"
+  ],
+  "a": "Polska Szkoła im. Karola Wojtyły, 705 Clinton St",
+  "t": "Linden",
+  "p": "(908) 380-7405",
+  "o": "niedziela 13.12.2026 · 8:00–13:30 · domowe polskie wypieki, stroiki świąteczne, loteria fantowa, stoiska z prezentami, kawa i herbata · szczegóły u organizatora",
+  "v": true,
+  "q": true,
+  "y": 40.6281,
+  "x": -74.2431,
+  "d": "2026-12-13",
+  "end": "2026-12-13",
+  "tm": "8:00–13:30",
+  "added": "2026-12-13"
+ },
+ {
+  "k": "fest",
+  "n": "Santa Breakfast & Holiday Marketplace – Sayreville",
+  "s": [
+   "Śniadanie z Mikołajem i Grinchem, kiermasz lokalnych sprzedawców, tricky tray (po angielsku)",
+   "Santa Breakfast & Marketplace: local vendors, tricky tray, Santa and the Grinch"
+  ],
+  "a": "St. Stanislaus Kostka School, 221 MacArthur Ave",
+  "t": "Sayreville",
+  "w": "https://sskparish.org/school",
+  "o": "niedziela 13.12.2026 · 10:00–14:00 · wstęp na kiermasz wolny, śniadanie płatne osobno · wydarzenie po angielsku, dla rodzin z dziećmi · szczegóły u organizatora (St. Stan's School)",
+  "v": false,
+  "eng": true,
+  "q": true,
+  "y": 40.467,
+  "x": -74.3638,
+  "d": "2026-12-13",
+  "end": "2026-12-13",
+  "tm": "10:00–14:00",
+  "added": "2026-12-13"
  }
 ]
