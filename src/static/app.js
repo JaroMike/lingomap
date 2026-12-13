@@ -167,7 +167,7 @@ box.innerHTML=html||'<p class="small">'+T.none+'</p>';
 
 /* Gwiazdki (v17): ocena 1–5, jedna na przeglądarkę; średnia z opublikowanej zakładki arkusza */
 (function(){
-var RATE_CSV='';/* uzupełnić po opublikowaniu zakładki ocen (pub?gid=2142906403&single=true&output=csv) */
+var RATE_CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vSClM_7C4Xxb0L64exCmi_SOhO-EY1OeXAuFbjvzM389jvOi9CATJV0BYd9YeboUPfx5N2gYFiLrsbJ/pub?gid=2142906403&single=true&output=csv';
 var CF='https://docs.google.com/forms/d/e/1FAIpQLSfLHe8nrcCZDJHard-ZFOiMEyQUWWDfueymn4vlm7NcjVCSJg/formResponse';
 document.querySelectorAll('.rate').forEach(function(box){
 var id=box.getAttribute('data-rid'),pl=box.getAttribute('data-l')!=='en',key='lm_rate_'+id,mine=0;
