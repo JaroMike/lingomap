@@ -5,7 +5,7 @@ from PIL import Image, ImageOps
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src")
 name, files = sys.argv[1], sys.argv[2:]
 raw = json.load(open(os.path.join(root, "raw.json")))
-hits = [p for p in raw if name.lower() in p["n"].lower() and p["k"] != "fest"]
+hits = [p for p in raw if name.lower() in p["n"].lower() and p["k"] not in ("fest", "nye")]
 assert len(hits) == 1, f"znaleziono {len(hits)} wpisów: {[p['n'] for p in hits]}"
 p = hits[0]
 import unicodedata; slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", p["n"].lower().replace("ł", "l")).encode("ascii", "ignore").decode()).strip("-")[:40]

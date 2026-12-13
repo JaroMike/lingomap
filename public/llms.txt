@@ -45,6 +45,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Polish schools](https://lingomap.net/en/category/polish-schools/)
 - [Kids activities](https://lingomap.net/en/category/kids-activities/)
 - [Festivals & events](https://lingomap.net/en/category/festivals/)
+- [New Year's Eve](https://lingomap.net/en/category/new-years-eve/)
 - [Doctors](https://lingomap.net/en/category/doctors/)
 - [Dentists](https://lingomap.net/en/category/dentists/)
 - [Physical therapy](https://lingomap.net/en/category/physical-therapy/)

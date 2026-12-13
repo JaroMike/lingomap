@@ -24,6 +24,7 @@ INV = {
  "dom": {"pl": "Robisz coś w domu: torty, szycie, makijaż, paznokcie, korepetycje, opiekę nad dziećmi albo przebierasz się za Mikołaja? Dodaj się za darmo, nie musisz mieć firmy ani lokalu.", "en": "Do you offer something from home: cakes, sewing, makeup, nails, tutoring, babysitting or Santa visits? Add yourself for free, no shop needed."},
  "tutor": {"pl": "Uczysz po polsku: korepetycje z matematyki, angielskiego, polskiego, przygotowanie do egzaminów, lekcje muzyki? Dodaj się za darmo.", "en": "Do you tutor in Polish: math, English, Polish, test prep or music lessons? Add yourself for free."},
  "nat": {"pl": "Robisz naturalne kosmetyki, mydła, świece, zioła, miód, przetwory albo zdrowe przekąski? Dodaj się za darmo, nie musisz mieć sklepu.", "en": "Do you make natural cosmetics, soaps, candles, herbs, honey, preserves or healthy snacks? Add yourself for free, no shop needed."},
+ "nye": {"pl": "Organizujesz polskiego Sylwestra: bal, zabawę z DJ-em albo kolację sylwestrową? Dodaj swoje wydarzenie za darmo.", "en": "Hosting a Polish New Year's Eve party, ball or dinner? Add your event for free."},
  "flow": {"pl": "Prowadzisz kwiaciarnię albo robisz bukiety i dekoracje po polsku?", "en": "Run a florist or make arrangements in Polish?"},
 }
 
@@ -43,6 +44,7 @@ CAT = {
  "svc": {"pl": "Inne usługi", "en": "Other services", "slug_pl": "polskie-uslugi", "slug_en": "polish-services", "c": "#b3a6dd", "schema": "LocalBusiness"},
  "church":{"pl": "Parafie, msze po polsku", "en": "Parishes, Polish Mass", "slug_pl": "parafie", "slug_en": "parishes", "c": "#d8b4a0", "schema": "Church"},
  "fun": {"pl": "Zakłady pogrzebowe", "en": "Funeral homes", "slug_pl": "zaklady-pogrzebowe", "slug_en": "funeral-homes", "c": "#9aa3ad", "schema": "LocalBusiness"},
+ "nye": {"pl": "Sylwester", "en": "New Year's Eve", "slug_pl": "sylwester", "slug_en": "new-years-eve", "c": "#d4af37", "schema": "Event"},
  "fest":{"pl": "Festiwale i wydarzenia", "en": "Festivals & events", "slug_pl": "festiwale", "slug_en": "festivals", "c": "#e6a1b8", "schema": "Event"},
  "party":{"pl": "Wesela, imprezy i animatorzy", "en": "Weddings, parties & entertainers", "slug_pl": "imprezy", "slug_en": "parties", "c": "#c9a3e0", "schema": "LocalBusiness"},
  "cake": {"pl": "Piekarnie i domowe wypieki", "en": "Bakeries & home baking", "slug_pl": "piekarnie", "slug_en": "bakeries", "c": "#e9b3a0", "schema": "Bakery"},
@@ -87,6 +89,8 @@ SEO_INTRO = {
             "Polish parishes and Polish-language Mass near you. Find a Polish Mass near you."),
  "fun": ("Zakłady pogrzebowe z obsługą po polsku w Twojej okolicy. Pomoc w trudnym czasie, w Twoim języku.",
          "Funeral homes with Polish-speaking staff near you. Help in a difficult time, in Polish."),
+ "nye": ("Polski Sylwester w Twojej okolicy: bale, zabawy z DJ-em i kolacje sylwestrowe. Sprawdź, gdzie powitać Nowy Rok po polsku.",
+         "Polish New Year's Eve near you: balls, DJ parties and NYE dinners. Find where to ring in the New Year the Polish way."),
  "fest": ("Polskie festiwale, koncerty i wydarzenia w Twojej okolicy. Sprawdź, co dzieje się w polskiej społeczności w najbliższym czasie.",
           "Polish festivals, concerts and events near you. See what is coming up in the Polish community."),
  "party": ("Wesela, imprezy i animatorzy po polsku w Twojej okolicy: udzielanie ślubów, DJ, dekoracje, makijaż i Mikołaj na wizytę w domu.",
@@ -113,7 +117,7 @@ SEO_INTRO = {
          "Kids activities in Polish near you: dance, scouting, sports, workshops and family activities."),
 }
 
-CAT = {k: CAT[k] for k in ["school", "kid", "dom", "fest"] + [k for k in CAT if k not in ("school", "kid", "dom", "fest")]}
+CAT = {k: CAT[k] for k in ["school", "kid", "dom", "fest", "nye"] + [k for k in CAT if k not in ("school", "kid", "dom", "fest", "nye")]}
 T = {
  "pl": {"lang": "pl", "home": "/", "place": "miejsce", "town": "miasto", "cat": "kategoria", "biz": "dla-firm",
         "title": "Lingomap: polskojęzyczne usługi w USA",
@@ -372,7 +376,7 @@ def when_section(L):
 
 def new_section(L):
     lim = (date.today() - timedelta(days=30)).isoformat()
-    sub = sorted([p for p in places if p["added"] and p["added"] >= lim and p["k"] != "fest"], key=lambda p: p["added"], reverse=True)[:8]
+    sub = sorted([p for p in places if p["added"] and p["added"] >= lim and p["k"] not in ("fest", "nye")], key=lambda p: p["added"], reverse=True)[:8]
     if not sub: return ""
     h = "Nowe na mapie" if L == "pl" else "New on the map"
     items = "".join(f'<a class="newchip" href="{url_place(p, L)}" style="--c:{CAT[p["k"]]["c"]}"><b>{e(p["n"])}</b><small>{e(CAT[p["k"]][L])} · {e(p["t"])}</small></a>' for p in sub)
