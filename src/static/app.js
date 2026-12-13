@@ -18,8 +18,9 @@ const PAL={
  a:{n:'Naturalna',bg:'#f4f1e8',land:'#efeadc',park:'#c6e2ad',water:'#9ccbec',ww:'#8fc2e6',mw:'#f6b66e',mwc:'#e39a4c',pr:'#fff3c4',prc:'#e2c98a',bd:'#c9bfa8',lab:'#2f3a33',rl:'#5b5446'},
  b:{n:'Świeża zieleń',bg:'#f5f8f2',land:'#eef4ea',park:'#b7dfae',water:'#8cc8ea',ww:'#7fbfe6',mw:'#fcd27d',mwc:'#e8b04d',pr:'#ffffff',prc:'#c9d6cc',bd:'#b9c9bb',lab:'#24403a',rl:'#4a5d55'},
  c:{n:'Lawenda i zieleń',bg:'#f6f2fa',land:'#f1ecf7',park:'#cde7bf',water:'#a3cdf2',ww:'#93c3ee',mw:'#c6a6ea',mwc:'#a684d1',pr:'#ffffff',prc:'#d6c8ea',bd:'#c7b6e2',lab:'#3b2858',rl:'#5e4c7d'},
+ j:{n:'Jasna',bg:'#f7f7f5',land:'#f3f3f0',park:'#e7efe1',water:'#d3e4f1',ww:'#c6dbec',mw:'#fbe7c0',mwc:'#ecd3a2',pr:'#ffffff',prc:'#e2e2de',bd:'#d8d8d3',lab:'#4f5664',rl:'#6b7180'},
  d:{n:'Ciepła brzoskwinia',bg:'#fbf5ec',land:'#f7efe2',park:'#cde5b2',water:'#93c9ea',ww:'#86c0e6',mw:'#f5a88a',mwc:'#df8a6c',pr:'#ffe7c2',prc:'#ecc795',bd:'#d9c3a6',lab:'#4a3426',rl:'#6b5040'}};
-const MQ=(location.search.match(/[?&]mapa=([a-d])/)||[])[1];
+const MQ=(location.search.match(/[?&]mapa=([a-dj])/)||[])[1];
 const PK=MQ||document.documentElement.dataset.mapa||'a';
 const tune=(g,key)=>{const C=PAL[key||PK]||PAL.a;try{(g.getStyle().layers||[]).forEach(l=>{const sl=l['source-layer'],id=l.id;
   const hide=()=>g.setLayoutProperty(id,'visibility','none');
@@ -62,7 +63,7 @@ if(el.dataset.lat){const ll=[+el.dataset.lat,+el.dataset.lng];map.setView(ll,15)
 const D=JSON.parse(document.getElementById('data').textContent),U=JSON.parse(document.getElementById('ui').textContent);
 const grp=L.layerGroup();
 grp.addTo(map);
-const mk={};D.forEach(d=>{mk[d.id]=L.marker([d.lat,d.lng],{icon:d.f?icon('#d4a640'):dot(U.cats[d.k].c),title:d.n,zIndexOffset:d.f?1000:0}).bindPopup(`<b>${esc(d.n)}</b><br>${esc(d.s)}<br>${esc(d.a)}, ${esc(d.t)}<br><a href="${d.u}">${U.L==='pl'?'Szczegóły':'Details'} →</a>`);grp.addLayer(mk[d.id]);
+const mk={};D.forEach(d=>{mk[d.id]=L.marker([d.lat,d.lng],{icon:d.f?icon(PK==='j'?'#A9573A':'#d4a640'):dot(U.cats[d.k].c),title:d.n,zIndexOffset:d.f?1000:0}).bindPopup(`<b>${esc(d.n)}</b><br>${esc(d.s)}<br>${esc(d.a)}, ${esc(d.t)}<br><a href="${d.u}">${U.L==='pl'?'Szczegóły':'Details'} →</a>`);grp.addLayer(mk[d.id]);
  mk[d.id].on('click',()=>{const c=document.querySelector(`.card[data-id="${d.id}"]`);if(c){if(c.hidden&&small()){lim=99999;apply(true)}document.querySelectorAll('.card.on').forEach(x=>x.classList.remove('on'));c.classList.add('on');if(window.innerWidth>=960)c.scrollIntoView({behavior:'smooth',block:'center'})}})});
 const fit=ids=>{const ll=ids.map(i=>mk[i].getLatLng());if(ll.length)map.fitBounds(L.latLngBounds(ll),{padding:[30,30],maxZoom:15})};
 // wybór startowy: okolice Clifton/Wallington, jeśli to strona główna

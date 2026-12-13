@@ -603,6 +603,160 @@ document.getElementById('b3').onclick=()=>g.flyTo({center:[-74.1418,40.8602],zoo
 </script></body></html>"""
 write("/mapy/3d/", _html3)
 
+# --- NOWY WYGLĄD (wariant H) – podgląd /nowa/ i /nowa/mapa/ (noindex, nie w sitemap) ---
+NI = {"school": "M3 9l9-5 9 5-9 5-9-5zM7 11v5c3 2 7 2 10 0v-5",
+      "kid": "M12 7a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM8 22l1.5-8M16 22l-1.5-8M6 10h12",
+      "dom": "M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6",
+      "fest": "M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7L12 3z",
+      "doc": "M12 4v16M4 12h16",
+      "sal": "M6 6a3 3 0 1 0 0 .01M6 18a3 3 0 1 0 0 .01M8.5 7.5 20 18M8.5 16.5 20 6",
+      "shop": "M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2",
+      "tax": "M5 3h14v18H5zM8 7h8M8 11h8M8 15h5"}
+NCATS = [("school", "Polskie szkoły"), ("kid", "Zajęcia dla dzieci"), ("dom", "Usługi z domu"), ("fest", "Wydarzenia"),
+         ("doc", "Lekarze"), ("sal", "Salony"), ("shop", "Sklepy i delikatesy"), ("tax", "Księgowość i podatki")]
+
+def n_svg(d, s=30):
+    return f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="#A9573A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{d}"></path></svg>'
+
+def n_page(title, desc, body, extra_head="", scripts=""):
+    return f"""<!DOCTYPE html>
+<html lang="pl" data-mapa="j">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta name="theme-color" content="#FEFCF9">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/maplibre-gl.css">{extra_head}
+<link rel="stylesheet" href="/assets/nowa.css">
+</head>
+<body class="nw">
+<header class="wrap nhead">
+  <a class="brandw" href="/nowa/">Lingomap</a>
+  <nav class="nnav" aria-label="Menu"><a href="/nowa/#wydarzenia">Wydarzenia</a><a href="/nowa/#kategorie">Kategorie</a><a href="/nowa/mapa/">Mapa</a><a href="/tablica/">Tablica</a><a href="/dla-firm/">Dla firm</a></nav>
+  <span class="sp"></span>
+  <a class="langl" href="/en/" hreflang="en" lang="en">EN</a>
+  <a class="pill" href="{FORM_URL}" target="_blank" rel="noopener">Dodaj firmę</a>
+  <details class="menu"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A3226" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary>
+    <div class="drop"><a href="/nowa/#wydarzenia">Wydarzenia</a><a href="/nowa/#kategorie">Kategorie</a><a href="/nowa/mapa/">Mapa</a><a href="/tablica/">Tablica</a><a href="/dla-firm/">Dla firm</a><a href="/en/" hreflang="en" lang="en">English</a></div></details>
+</header>
+{body}
+<footer class="wrap nfoot">
+  <span class="brandw" style="font-size:26px">Lingomap</span>
+  <span class="lk"><a href="https://www.instagram.com/lingomap.us/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/lingomap.us" target="_blank" rel="noopener">Facebook</a><a href="/dla-firm/">Dla firm</a><a href="/en/">English</a></span>
+  <p>{T['pl']['foot']}</p>
+</footer>
+{scripts}
+<script src="/assets/app.js" defer></script>
+<script src="/assets/nowa.js" defer></script>
+</body>
+</html>"""
+
+def n_img_for_event(p):
+    if p["img"]: return "/zdjecia/" + p["img"][0]
+    if not p["d"]: return ""
+    for x in POSTS:
+        if x.get("img") and (x["n"][:18].lower() in p["n"].lower() or p["n"][:18].lower() in x["n"].lower()):
+            return "/posts/" + x["img"][0]
+    return ""
+
+def n_ev_icon(p):
+    n = p["n"].lower()
+    if p["k"] == "nye": return "nye"
+    if any(w in n for w in ("kolęd", "koncert", "band", "rubik", "muzyk")): return "music"
+    if p["k"] in ("kid", "school"): return p["k"]
+    return "fest"
+
+def n_home():
+    ev = [{"n": p["n"], "t": p["t"], "u": url_place(p, "pl"), "d": p["d"], "e": p["end"] or p["d"], "tm": p["tm"],
+           "wk": [{"day": w["day"], "tm": w["tm"], "x": w["pl"]} for w in p["wk"]], "img": n_img_for_event(p), "ic": n_ev_icon(p)}
+          for p in places if p["d"] or p["wk"]]
+    feat = [{"n": p["n"], "k": CAT[p["k"]]["pl"], "t": p["t"], "u": url_place(p, "pl")} for p in places if p["f"]]
+    mini = [[p["lng"], p["lat"], bool(p["f"])] for p in places]
+    ncat = sum(1 for k in CAT if any(p["k"] == k for p in places) or k in INV)
+    cats = "".join(f'<a href="{url_cat(k, "pl")}"><span class="cc">{n_svg(NI[k])}</span><span>{e(n)}</span></a>' for k, n in NCATS if k in CAT)
+    allc = "".join(f'<a href="{url_cat(k, "pl")}">{e(v["pl"])}<small>{sum(1 for p in places if p["k"]==k) or ""}</small></a>' for k, v in CAT.items() if any(p["k"]==k for p in places) or k in INV)
+    posts = ""
+    for x in POSTS[:3]:
+        img = x.get("img") or []
+        th = f'<img src="/posts/{e(img[0])}" alt="" loading="lazy">' if img else n_svg("M4 5h16v11H8l-4 4V5zM8 9h8M8 12h5", 34)
+        until = f' · ważne do {x["until"][8:10]}.{x["until"][5:7]}' if x.get("until") else ""
+        acts = (f'<a href="tel:{re.sub(r"[^0-9+]", "", x["tel"])}">Zadzwoń</a>' if x.get("tel") else "") + (f'<a href="{e(x["link"])}" target="_blank" rel="noopener">Więcej ↗</a>' if x.get("link") else "")
+        pa = '<div class="pa">' + acts + '</div>' if acts else ""
+        posts += f'<article class="post"><span class="pth">{th}</span><div><span class="pm">{e(x.get("t",""))}{until}</span><h3>{e(x["n"])}</h3><p>{e(x.get("txt_pl",""))}</p>{pa}</div></article>'
+    left = max(0, 10 - sum(1 for p in places if p.get("f")))
+    sage_p = ("Nie musisz mieć dużej firmy. Pierwsze 10 firm dostaje 3 miesiące Wyróżnienia za darmo. " + ("Zostało jeszcze 1 miejsce." if left == 1 else f"Zostały jeszcze {left} miejsca." if left in (2, 3, 4) else f"Zostało jeszcze {left} miejsc.")) if left else "Nie musisz mieć dużej firmy. Wystarczy, że robisz usługę po polsku: torty, szycie, zajęcia, DJ albo Mikołaj."
+    body = f"""<main>
+<section class="wrap hero2">
+  <div>
+    <p class="kick">Polskie usługi · zajęcia · wydarzenia</p>
+    <h1>Tworzymy tę stronę <i>wspólnie.</i></h1>
+    <p class="lead">Polecane przez Was polskie usługi, zajęcia dla dzieci i wydarzenia w Twojej okolicy. Dodaj swoje miejsce i polecaj innym.</p>
+    <form class="sbox" action="/nowa/mapa/" method="get" role="search"><label class="sr" for="hq">Czego szukasz?</label><input id="hq" name="q" type="search" placeholder="np. dentysta, tort, szkoła"><button class="pill" type="submit">Szukaj</button></form>
+    <p class="stats">{len(places)} miejsc · {ncat} kategorii · nowe co tydzień</p>
+  </div>
+  <a class="archmap" href="/nowa/mapa/" aria-label="Otwórz mapę"><div id="mini" aria-hidden="true"></div><span class="ov"></span><span class="tag2">Otwórz mapę <span>→</span></span></a>
+</section>
+<section class="sand" id="wydarzenia"><div class="wrap">
+  <div class="shead"><h2 class="h2">W ten weekend</h2>
+    <div class="tabs" role="tablist"><button role="tab" type="button" data-k="today">Dziś</button><button role="tab" type="button" data-k="tom">Jutro</button><button role="tab" type="button" data-k="wknd">Weekend</button><button role="tab" type="button" data-k="soon">Wkrótce</button></div></div>
+  <div id="evlist"></div>
+  <p style="margin:28px 0 0"><a class="more" href="{url_cat('fest', 'pl')}">Wszystkie wydarzenia →</a></p>
+</div></section>
+<section class="wrap catsec" id="kategorie">
+  <h2 class="h2">Czego szukasz?</h2>
+  <div class="cats">{cats}</div>
+  <details class="allcats"><summary>Wszystkie kategorie ({ncat}) →</summary><div class="chipsn">{allc}</div></details>
+</section>
+<section class="wrap featsec">
+  <div class="shead" style="margin-bottom:36px"><div><p class="kick" style="margin-bottom:10px">Wyróżnione</p><h2 class="h2">Polecamy</h2></div><a class="more" href="/nowa/mapa/">Wszystkie miejsca →</a></div>
+  <div class="g3" id="featgrid"></div>
+</section>
+<section class="sand"><div class="wrap row2">
+  <div><h2 class="h2">Tablica</h2><p class="bdesc">Promocje, wolne terminy i nowości od polskich usług z okolicy.</p><a class="pill" href="{POST_FORM_URL}" target="_blank" rel="noopener">Dodaj swój post</a>
+    <p style="margin:22px 0 0"><a class="more" href="/tablica/">Wszystkie posty →</a></p></div>
+  <div id="postlist" data-csv="{POSTS_CSV}">{posts}</div>
+</div></section>
+<section class="wrap nlsec">
+  {n_svg("M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1", 34)}
+  <h2 class="h2" style="margin:16px 0 12px">Co w ten weekend?</h2>
+  <p class="d">Raz w tygodniu krótki mail z polskimi wydarzeniami i zajęciami w okolicy.</p>
+  <form class="nlform" data-ok="Dziękujemy! Do zobaczenia w skrzynce 💛"><label class="sr" for="nle">Twój e-mail</label><input id="nle" type="email" required name="em" placeholder="Twój e-mail"><button class="pill" type="submit">Zapisz się</button></form>
+</section>
+<section class="sage"><div class="wrap"><div><h2>Robisz coś po polsku?</h2><p>{sage_p}</p></div><a class="pill dark" href="{FORM_URL}" target="_blank" rel="noopener">Dodaj firmę lub zajęcia →</a></div></section>
+</main>
+<script id="evdata" type="application/json">{json.dumps(ev, ensure_ascii=False).replace("<", "\\u003c")}</script>
+<script id="featdata" type="application/json">{json.dumps(feat, ensure_ascii=False).replace("<", "\\u003c")}</script>
+<script id="minidata" type="application/json">{json.dumps(mini)}</script>"""
+    return n_page("Lingomap – nowy wygląd (podgląd)", T["pl"]["tag"], body, scripts='<script src="/assets/maplibre-gl.js" defer></script>')
+
+def n_map():
+    t = T["pl"]
+    body = f"""<main>
+<section class="wrap mhead"><h1>Mapa</h1><p>{len(places)} polskich usług, zajęć i wydarzeń. Wyróżnione miejsca są na górze listy.</p></section>
+<section class="explore">
+  <div class="mapbox"><div id="map" role="region" aria-label="Mapa"></div><p class="note">Część pinezek jest orientacyjna, dokładny dojazd w Mapie Google przy każdym wpisie.</p></div>
+  <div class="side">
+    <input class="search" id="q" type="search" placeholder="{t['search']}" aria-label="{t['search']}">
+    <div class="chips" id="chips"></div>
+    <div class="row"><select id="town" aria-label="{t['all_towns']}"></select><label class="chk"><input type="checkbox" id="only"> {t['only']}</label><span class="count" id="count"></span></div>
+    <div class="list" id="list">{''.join(card(p, 'pl') for p in places)}</div>
+    <button class="btn more" id="more" type="button" hidden>Pokaż więcej</button>
+  </div>
+</section>
+</main>
+<script id="data" type="application/json">{mapdata(places, 'pl')}</script>
+<script id="ui" type="application/json">{ui_json('pl')}</script>"""
+    scripts = '<script src="/assets/leaflet.js" defer></script><script src="/assets/maplibre-gl.js" defer></script><script src="/assets/leaflet-maplibre-gl.js" defer></script>'
+    return n_page("Mapa – Lingomap (podgląd)", T["pl"]["tag"], body, extra_head='<link rel="stylesheet" href="/assets/leaflet.css">', scripts=scripts)
+
+write("/nowa/", n_home())
+write("/nowa/mapa/", n_map())
+
 for L in ("pl", "en"):
     b = BT[L]; O = "en" if L == "pl" else "pl"
     items = "".join(post_card(x, L, "pcard") for x in POSTS) or ""
