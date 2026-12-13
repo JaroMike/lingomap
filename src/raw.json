@@ -213,8 +213,8 @@
   ],
   "a": "259 Paterson Ave",
   "t": "Wallington",
-  "o": "Magdalena Buczek, DPT · także Garfield",
-  "v": false,
+  "o": "Magdalena Buczek, DPT · także Garfield (118 Outwater Ln)",
+  "v": true,
   "y": 40.8582,
   "x": -74.1142,
   "p": "(973) 315-1106"
@@ -1954,6 +1954,46 @@
   "d": "2026-12-13",
   "end": "2026-12-13",
   "tm": "10:00–14:00",
+  "added": "2026-12-13"
+ },
+ {
+  "k": "pt",
+  "n": "TheraPhysical – Garfield",
+  "s": [
+   "Fizjoterapia i terapia zajęciowa (PT i OT) dla dzieci i dorosłych",
+   "Physical & occupational therapy for kids and adults"
+  ],
+  "a": "118 Outwater Ln",
+  "t": "Garfield",
+  "p": "(973) 995-2190",
+  "w": "https://www.theraphysical.com",
+  "v": true,
+  "y": 40.8812,
+  "x": -74.1135,
+  "f": "2027-03-13",
+  "o": "obsługa po polsku, angielsku, ukraińsku i hiszpańsku · bezpłatna wstępna konsultacja · zgłoszenie od właściciela · także Wallington",
+  "hrs": "Pon–pt od 8:00 (godziny zamknięcia – zapytaj telefonicznie)",
+  "desc": "Oferujemy kompleksowe usługi fizjoterapii i terapii zajęciowej (PT i OT) dla dzieci od niemowląt, młodzieży i dorosłych. Nasz zespół specjalistów zapewnia indywidualnie dobraną terapię, nowoczesne metody leczenia oraz profesjonalną opiekę. Nasze usługi obejmują: fizjoterapia dziecięca (od niemowląt) · fizjoterapia ortopedyczna · rehabilitacja sportowa · fizjoterapia neurologiczna · terapia zajęciowa (Occupational Therapy) · terapia manualna · rehabilitacja pooperacyjna · rehabilitacja po urazach i kontuzjach · terapia bólu kręgosłupa i pleców · terapia skoliozy i wad postawy · terapia dna miednicy (Pelvic Floor Therapy) · rehabilitacja uroginekologiczna · terapia obrzęku limfatycznego (Lymphedema Therapy) · terapia zawrotów głowy i zaburzeń równowagi (Vestibular & Balance Therapy) · terapia migren i bólów głowy · suche igłowanie (Dry Needling) · terapia falą uderzeniową (Shockwave Therapy) · terapia ręki (Hand Therapy) · rehabilitacja po udarach i schorzeniach neurologicznych · indywidualne programy ćwiczeń i profilaktyka urazów. Oferujemy również bezpłatną wstępną konsultację / ocenę, indywidualne plany rehabilitacji oraz możliwość terapii stacjonarnej i wirtualnej. Naszym celem jest poprawa sprawności, zmniejszenie bólu i poprawa jakości życia pacjentów w każdym wieku.",
+  "added": "2026-12-13"
+ },
+ {
+  "k": "den",
+  "n": "Dr Nicole Czajka – ortodontka (Mountainside Family Dental)",
+  "s": [
+   "Ortodoncja dla dzieci i dorosłych: aparaty, expandery, nakładki Invisalign",
+   "Orthodontics for kids and adults: braces, expanders, clear aligners"
+  ],
+  "a": "1100 Springfield Ave",
+  "t": "Mountainside",
+  "p": "(908) 232-6900",
+  "w": "https://www.mountainsidefamilydental.org/",
+  "v": true,
+  "y": 40.6811,
+  "x": -74.3315,
+  "f": "2027-03-13",
+  "o": "obsługa po polsku i angielsku · zgłoszenie od właściciela",
+  "hrs": "Wybrane poniedziałki i piątki, 10:00–18:00",
+  "desc": "Jestem ortodontką urodzoną i wychowaną w USA, gdzie zdobyłam całe swoje wykształcenie oraz ukończyłam specjalistyczne szkolenie z ortodoncji i ortopedii twarzowo-szczękowej. Przyjmuję zarówno dzieci, jak i dorosłych, oferując leczenie aparatami ortodontycznymi (braces), aparatami rozszerzającymi szczękę (expanders) oraz nakładkami (clear aligners/Invisalign). Serdecznie zapraszam Polską społeczność!",
   "added": "2026-12-13"
  }
 ]
