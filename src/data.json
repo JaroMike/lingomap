@@ -3613,5 +3613,35 @@
   "wk": [],
   "added": "2026-12-13",
   "eng": true
+ },
+ {
+  "id": "children-s-holiday-smile-koncert-charytatywny",
+  "k": "fest",
+  "n": "Children's Holiday Smile – koncert charytatywny",
+  "s": [
+   "Świąteczny koncert dla dzieci z domu dziecka w Polsce, 19 grudnia 2026",
+   "Charity holiday concert for children from an orphanage in Poland, Dec 19, 2026"
+  ],
+  "a": "PSFCU, 140 Greenpoint Ave",
+  "t": "Brooklyn",
+  "p": "",
+  "w": "https://poland.us/en/concert-childrens-holiday-smile-at-psfcu-in-greenpoint/",
+  "ig": "",
+  "o": "sobota 19.12.2026 · 11:00 · występują: Kris (gitara, śpiew), Daga (śpiew), Krzysztof (organy) · datki dla dzieci z domu dziecka w Polsce",
+  "v": true,
+  "lat": 40.73,
+  "lng": -73.9555,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [],
+  "d": "2026-12-19",
+  "end": "2026-12-19",
+  "tm": "11:00",
+  "wk": [],
+  "added": "2026-12-13",
+  "eng": false
  }
 ]
