@@ -540,6 +540,43 @@ Object.keys(PAL).forEach(k=>{const d=document.createElement('div');d.className='
 </script></body></html>"""
 write("/mapy/", _html)
 
+# --- podgląd mapy 3D (nie w sitemap) ---
+_pts3=json.dumps([[p["lng"],p["lat"],CAT[p["k"]]["c"],p["n"],CAT[p["k"]]["pl"],p["t"],url_place(p,"pl"),bool(p["f"])] for p in places],ensure_ascii=False).replace("<","\\u003c")
+_html3="""<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mapa 3D – podgląd | Lingomap</title><link rel="stylesheet" href="/assets/maplibre-gl.css">
+<style>html,body{margin:0;height:100%;font:15px/1.45 Inter,system-ui,sans-serif;background:#f4f1e8}#m{position:absolute;inset:0}
+.bar{position:absolute;top:14px;left:14px;z-index:2;background:rgba(255,255,255,.94);border-radius:14px;padding:12px 16px;box-shadow:0 6px 24px rgba(0,0,0,.12);max-width:330px}
+.bar b{display:block;font:600 19px Georgia,serif;color:#6b1a2a}.bar span{color:#6a5f61;font-size:13px}
+.bar button{margin:8px 6px 0 0;font:inherit;font-size:13px;font-weight:600;border:1px solid #e3d6c3;background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;color:#6b1a2a}
+.pin{width:30px;height:38px;cursor:pointer;filter:drop-shadow(0 4px 4px rgba(0,0,0,.35));transition:transform .15s}.pin:hover{transform:translateY(-4px) scale(1.12)}
+.maplibregl-popup-content{border-radius:12px;padding:12px 14px;font:14px/1.4 Inter,system-ui,sans-serif}.maplibregl-popup-content a{color:#6b1a2a;font-weight:700;text-decoration:none}</style></head><body>
+<div id="m"></div><div class="bar"><b>Mapa 3D – podgląd</b><span>Przytrzymaj prawy przycisk myszy (albo dwa palce) i przesuń, żeby obrócić i pochylić mapę.</span><br>
+<button id="b1">Widok z góry</button><button id="b2">Widok 3D</button><button id="b3">Clifton z bliska</button></div>
+<script src="/assets/maplibre-gl.js"></script><script>
+const PTS="""+_pts3+r""";
+const g=new maplibregl.Map({container:'m',style:'https://tiles.openfreemap.org/styles/liberty',center:[-74.14,40.86],zoom:9.6,pitch:0,bearing:0,maxPitch:75,attributionControl:{compact:true}});
+g.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
+const pinSvg=(c,f)=>'<svg viewBox="0 0 30 38" width="30" height="38"><path d="M15 1C7.3 1 1 7.1 1 14.7 1 25 15 37 15 37s14-12 14-22.3C29 7.1 22.7 1 15 1z" fill="'+c+'" stroke="#fff" stroke-width="2"/><circle cx="15" cy="14.5" r="5.2" fill="'+(f?'#c9a46a':'#fff')+'"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+g.on('load',()=>{
+ (g.getStyle().layers||[]).forEach(l=>{const id=l.id,sl=l['source-layer'];const P=(k,v)=>{try{g.setPaintProperty(id,k,v)}catch(e){}};
+  if(l.type==='background')P('background-color','#f4f1e8');
+  if(l.type==='fill'&&sl==='water')P('fill-color','#8ec5ea');
+  if(l.type==='fill'&&(sl==='park'||/wood|grass|forest/.test(id)))P('fill-color','#bfe0a6');
+  if(l.type==='fill-extrusion'){P('fill-extrusion-color',['interpolate',['linear'],['get','render_height'],0,'#efe6d6',30,'#e2d2b8',120,'#c9b08a']);P('fill-extrusion-opacity',0.92)}
+  if(l.type==='symbol'&&(sl==='poi'||sl==='housenumber'))g.setLayoutProperty(id,'visibility','none');
+ });
+ try{g.setSky({'sky-color':'#cfe6f7','horizon-color':'#f6efe4','fog-color':'#f6efe4','sky-horizon-blend':0.6,'horizon-fog-blend':0.6,'fog-ground-blend':0.3})}catch(e){}
+ PTS.forEach(p=>{const e=document.createElement('div');e.className='pin';e.innerHTML=pinSvg(p[2],p[7]);
+  new maplibregl.Marker({element:e,anchor:'bottom'}).setLngLat([p[0],p[1]]).setPopup(new maplibregl.Popup({offset:30}).setHTML('<a href="'+p[6]+'">'+esc(p[3])+'</a><br><small>'+esc(p[4])+' · '+esc(p[5])+'</small>')).addTo(g)});
+ g.flyTo({center:[-74.135,40.865],zoom:11.6,pitch:58,bearing:-18,duration:3500,essential:true});
+});
+document.getElementById('b1').onclick=()=>g.easeTo({pitch:0,bearing:0,zoom:10.8,duration:1200});
+document.getElementById('b2').onclick=()=>g.easeTo({center:[-74.135,40.865],pitch:58,bearing:-18,zoom:11.6,duration:1200});
+document.getElementById('b3').onclick=()=>g.flyTo({center:[-74.1418,40.8602],zoom:16.2,pitch:65,bearing:-30,duration:2500});
+</script></body></html>"""
+write("/mapy/3d/", _html3)
+
 for L in ("pl", "en"):
     b = BT[L]; O = "en" if L == "pl" else "pl"
     items = "".join(post_card(x, L, "pcard") for x in POSTS) or ""
