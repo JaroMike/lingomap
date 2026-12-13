@@ -560,6 +560,7 @@ const S={
  noc:{n:'1 · Granatowa nocna',bg:'#121a2c',land:'#162036',park:'#18283a',water:'#0b1322',road:'#2a3856',major:'#3b4d74',mw:'#8a7346',casing:'#121a2c',lab:'#d3dbea',halo:'#121a2c',bld:'#22304d',bldTop:'#2c3c5e',pin:'#c9a46a',dot:'#121a2c',bar:'#c9a46a'},
  jasna:{n:'2 · Minimalistyczna jasna',bg:'#f7f7f5',land:'#f3f3f0',park:'#e7efe1',water:'#d3e4f1',road:'#ffffff',major:'#ffffff',mw:'#fbe7c0',casing:'#e2e2de',lab:'#4f5664',halo:'#ffffff',bld:'#ebebe8',bldTop:'#f1f1ee',pin:'#1f2a44',dot:'#c9a46a'},
  makieta:{n:'3 · Biała makieta 3D',bg:'#efede8',land:'#ecebe6',park:'#e2e7d9',water:'#cddbe7',road:'#fbfaf8',major:'#ffffff',mw:'#ffffff',casing:'#dedbd3',lab:'#3e4555',halo:'#ffffff',bld:'#ffffff',bldTop:'#ffffff',pin:'#1f2a44',dot:'#c9a46a',light:true},
+ boho:{n:'5 · Boho modern',bg:'#f1e9dc',land:'#efe5d6',park:'#d9dcc4',water:'#bfd0cf',road:'#fbf6ee',major:'#f7efe2',mw:'#e8c9a8',casing:'#e3d6c2',lab:'#5b4636',halo:'#fbf6ee',bld:'#e8dccb',bldTop:'#efe5d6',pin:'#c4704f',dot:'#fbf6ee'},
  architekt:{n:'4 · Rysunek architekta',bg:'#f6f0e4',land:'#f6f0e4',park:'#f6f0e4',water:'#e4e9e6',road:'#1f2a44',major:'#1f2a44',mw:'#1f2a44',casing:'#f6f0e4',lab:'#1f2a44',halo:'#f6f0e4',bld:'#f6f0e4',bldTop:'#f6f0e4',pin:'#1f2a44',dot:'#f6f0e4',flat:true}
 };
 let cur=(location.search.match(/[?&]styl=(\w+)/)||[])[1];if(!S[cur])cur='jasna';
