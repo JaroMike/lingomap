@@ -33,6 +33,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Saddle Brook](https://lingomap.net/en/town/saddle-brook/)
 - [South Amboy](https://lingomap.net/en/town/south-amboy/)
 - [South River](https://lingomap.net/en/town/south-river/)
+- [Staten Island](https://lingomap.net/en/town/staten-island/)
 - [Trenton](https://lingomap.net/en/town/trenton/)
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
@@ -67,6 +68,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 
 ## Places
 - [Evolution European Beauty Salon](https://lingomap.net/en/place/evolution-european-beauty-salon/): Hair & beauty salon, Garfield (speaks Polish)
+- [DF Studio – materiały budowlane](https://lingomap.net/en/place/df-studio-materialy-budowlane/): Premium building materials: wood flooring, microcement, acoustic panels, European windows, roofing, Staten Island (speaks Polish)
 - [Akademia Młodej Polonii / Young Polonia Academy](https://lingomap.net/en/place/akademia-mlodej-polonii-young-polonia-academy/): Polish school and extra activities for kids, Clifton (speaks Polish)
 - [Major Bookkeeping & Tax Services LLC](https://lingomap.net/en/place/major-bookkeeping-tax-services-llc/): Bookkeeping & taxes, Clark (speaks Polish)
 - [Udzielanie ślubów po polsku](https://lingomap.net/en/place/udzielanie-slubow-po-polsku/): Wedding officiant, Z dojazdem (speaks Polish)
