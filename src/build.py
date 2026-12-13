@@ -543,33 +543,58 @@ write("/mapy/", _html)
 # --- podgląd mapy 3D (nie w sitemap) ---
 _pts3=json.dumps([[p["lng"],p["lat"],CAT[p["k"]]["c"],p["n"],CAT[p["k"]]["pl"],p["t"],url_place(p,"pl"),bool(p["f"])] for p in places],ensure_ascii=False).replace("<","\\u003c")
 _html3="""<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Mapa 3D – podgląd | Lingomap</title><link rel="stylesheet" href="/assets/maplibre-gl.css">
+<title>Mapa – style | Lingomap</title><link rel="stylesheet" href="/assets/maplibre-gl.css">
 <style>html,body{margin:0;height:100%;font:15px/1.45 Inter,system-ui,sans-serif;background:#f4f1e8}#m{position:absolute;inset:0}
-.bar{position:absolute;top:14px;left:14px;z-index:2;background:rgba(255,255,255,.94);border-radius:14px;padding:12px 16px;box-shadow:0 6px 24px rgba(0,0,0,.12);max-width:330px}
-.bar b{display:block;font:600 19px Georgia,serif;color:#6b1a2a}.bar span{color:#6a5f61;font-size:13px}
-.bar button{margin:8px 6px 0 0;font:inherit;font-size:13px;font-weight:600;border:1px solid #e3d6c3;background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;color:#6b1a2a}
-.pin{width:30px;height:38px;cursor:pointer;filter:drop-shadow(0 4px 4px rgba(0,0,0,.35));transition:transform .15s}.pin:hover{transform:translateY(-4px) scale(1.12)}
-.maplibregl-popup-content{border-radius:12px;padding:12px 14px;font:14px/1.4 Inter,system-ui,sans-serif}.maplibregl-popup-content a{color:#6b1a2a;font-weight:700;text-decoration:none}</style></head><body>
-<div id="m"></div><div class="bar"><b>Mapa 3D – podgląd</b><span>Przytrzymaj prawy przycisk myszy (albo dwa palce) i przesuń, żeby obrócić i pochylić mapę.</span><br>
-<button id="b1">Widok z góry</button><button id="b2">Widok 3D</button><button id="b3">Clifton z bliska</button></div>
+.bar{position:absolute;top:14px;left:14px;z-index:2;background:rgba(255,255,255,.95);border-radius:16px;padding:14px 16px;box-shadow:0 8px 28px rgba(20,30,60,.16);max-width:360px}
+.bar b{display:block;font:600 19px Georgia,serif;color:#1f2a44}.bar small{display:block;color:#5a6272;font-size:12.5px;margin:2px 0 6px}
+.bar .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.bar button{font:inherit;font-size:13px;font-weight:600;border:0;background:#eef1f6;border-radius:999px;padding:7px 12px;cursor:pointer;color:#1f2a44}
+.bar button.on{background:#1f2a44;color:#fff}
+.pin{width:28px;height:36px;cursor:pointer;filter:drop-shadow(0 5px 5px rgba(0,0,0,.35));transition:transform .15s}.pin:hover{transform:translateY(-4px) scale(1.12)}
+.maplibregl-popup-content{border-radius:12px;padding:12px 14px;font:14px/1.4 Inter,system-ui,sans-serif}.maplibregl-popup-content a{color:#1f2a44;font-weight:700;text-decoration:none}</style></head><body>
+<div id="m"></div><div class="bar"><b>Mapa – style do wyboru</b><small>Prawy przycisk myszy albo dwa palce: obracanie i pochylanie.</small>
+<div class="row" id="st"></div><div class="row"><button id="b1">Z góry</button><button id="b2">3D</button><button id="b3">Clifton z bliska</button></div></div>
 <script src="/assets/maplibre-gl.js"></script><script>
 const PTS="""+_pts3+r""";
+const S={
+ noc:{n:'1 · Granatowa nocna',bg:'#121a2c',land:'#162036',park:'#18283a',water:'#0b1322',road:'#2a3856',major:'#3b4d74',mw:'#8a7346',casing:'#121a2c',lab:'#d3dbea',halo:'#121a2c',bld:'#22304d',bldTop:'#2c3c5e',pin:'#c9a46a',dot:'#121a2c',bar:'#c9a46a'},
+ jasna:{n:'2 · Minimalistyczna jasna',bg:'#f7f7f5',land:'#f3f3f0',park:'#e7efe1',water:'#d3e4f1',road:'#ffffff',major:'#ffffff',mw:'#fbe7c0',casing:'#e2e2de',lab:'#4f5664',halo:'#ffffff',bld:'#ebebe8',bldTop:'#f1f1ee',pin:'#1f2a44',dot:'#c9a46a'},
+ makieta:{n:'3 · Biała makieta 3D',bg:'#efede8',land:'#ecebe6',park:'#e2e7d9',water:'#cddbe7',road:'#fbfaf8',major:'#ffffff',mw:'#ffffff',casing:'#dedbd3',lab:'#3e4555',halo:'#ffffff',bld:'#ffffff',bldTop:'#ffffff',pin:'#1f2a44',dot:'#c9a46a',light:true},
+ architekt:{n:'4 · Rysunek architekta',bg:'#f6f0e4',land:'#f6f0e4',park:'#f6f0e4',water:'#e4e9e6',road:'#1f2a44',major:'#1f2a44',mw:'#1f2a44',casing:'#f6f0e4',lab:'#1f2a44',halo:'#f6f0e4',bld:'#f6f0e4',bldTop:'#f6f0e4',pin:'#1f2a44',dot:'#f6f0e4',flat:true}
+};
+let cur=(location.search.match(/[?&]styl=(\w+)/)||[])[1];if(!S[cur])cur='jasna';
 const g=new maplibregl.Map({container:'m',style:'https://tiles.openfreemap.org/styles/liberty',center:[-74.14,40.86],zoom:9.6,pitch:0,bearing:0,maxPitch:75,attributionControl:{compact:true}});
 g.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
-const pinSvg=(c,f)=>'<svg viewBox="0 0 30 38" width="30" height="38"><path d="M15 1C7.3 1 1 7.1 1 14.7 1 25 15 37 15 37s14-12 14-22.3C29 7.1 22.7 1 15 1z" fill="'+c+'" stroke="#fff" stroke-width="2"/><circle cx="15" cy="14.5" r="5.2" fill="'+(f?'#c9a46a':'#fff')+'"/></svg>';
+const pinSvg=(c,d)=>'<svg viewBox="0 0 30 38" width="28" height="36"><path d="M15 1C7.3 1 1 7.1 1 14.7 1 25 15 37 15 37s14-12 14-22.3C29 7.1 22.7 1 15 1z" fill="'+c+'" stroke="#fff" stroke-width="1.6"/><circle cx="15" cy="14.5" r="5.4" fill="'+d+'"/></svg>';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-g.on('load',()=>{
- (g.getStyle().layers||[]).forEach(l=>{const id=l.id,sl=l['source-layer'];const P=(k,v)=>{try{g.setPaintProperty(id,k,v)}catch(e){}};
-  if(l.type==='background')P('background-color','#f4f1e8');
-  if(l.type==='fill'&&sl==='water')P('fill-color','#8ec5ea');
-  if(l.type==='fill'&&(sl==='park'||/wood|grass|forest/.test(id)))P('fill-color','#bfe0a6');
-  if(l.type==='fill-extrusion'){P('fill-extrusion-color',['interpolate',['linear'],['get','render_height'],0,'#efe6d6',30,'#e2d2b8',120,'#c9b08a']);P('fill-extrusion-opacity',0.92)}
-  if(l.type==='symbol'&&(sl==='poi'||sl==='housenumber'))g.setLayoutProperty(id,'visibility','none');
+const pins=[];
+function apply(k){const C=S[k];cur=k;
+ (g.getStyle().layers||[]).forEach(l=>{const id=l.id,sl=l['source-layer'];const P=(a,v)=>{try{g.setPaintProperty(id,a,v)}catch(e){}};const V=v=>{try{g.setLayoutProperty(id,'visibility',v)}catch(e){}};
+  if(sl==='poi'||sl==='housenumber'||sl==='aerodrome_label'||sl==='mountain_peak'||/shield/.test(id))return V('none');
+  if(l.type==='background')P('background-color',C.bg);
+  if(l.type==='fill'){P('fill-pattern',undefined);P('fill-outline-color','rgba(0,0,0,0)');
+   if(sl==='water')P('fill-color',C.water);else if(sl==='building')P('fill-color',C.bld);
+   else if(sl==='park'||/wood|grass|forest|park|scrub|wetland/.test(id))P('fill-color',C.park);else P('fill-color',C.land)}
+  if(l.type==='line'){
+   if(sl==='waterway')P('line-color',C.water);
+   else if(sl==='transportation'){const cs=/casing/.test(id);P('line-color',cs?C.casing:(/motorway|trunk/.test(id)?C.mw:(/primary|secondary|major/.test(id)?C.major:C.road)));
+     if(C.flat)P('line-opacity',/motorway|trunk|primary|secondary|major/.test(id)?0.85:0.35);else P('line-opacity',1)}
+   else if(sl==='boundary')P('line-color',C.casing)}
+  if(l.type==='fill-extrusion'){V(C.flat?'none':'visible');P('fill-extrusion-color',C.light?['interpolate',['linear'],['get','render_height'],0,'#ffffff',60,'#f7f6f2']:C.bld);P('fill-extrusion-opacity',C.light?1:0.95)}
+  if(l.type==='symbol'){P('text-color',C.lab);P('text-halo-color',C.halo);P('text-halo-width',1.4);P('icon-opacity',0)}
  });
- try{g.setSky({'sky-color':'#cfe6f7','horizon-color':'#f6efe4','fog-color':'#f6efe4','sky-horizon-blend':0.6,'horizon-fog-blend':0.6,'fog-ground-blend':0.3})}catch(e){}
- PTS.forEach(p=>{const e=document.createElement('div');e.className='pin';e.innerHTML=pinSvg(p[2],p[7]);
+ try{g.setLight(C.light?{anchor:'viewport',color:'#ffffff',intensity:0.55,position:[1.4,200,35]}:{anchor:'viewport',color:'#ffffff',intensity:0.3,position:[1.15,210,30]})}catch(e){}
+ try{g.setSky(k==='noc'?{'sky-color':'#0b1322','horizon-color':'#1f2a44','fog-color':'#121a2c','sky-horizon-blend':0.5,'horizon-fog-blend':0.5,'fog-ground-blend':0.3}:{'sky-color':'#dfe9f3','horizon-color':C.bg,'fog-color':C.bg,'sky-horizon-blend':0.6,'horizon-fog-blend':0.6,'fog-ground-blend':0.3})}catch(e){}
+ pins.forEach(o=>o.el.innerHTML=pinSvg(o.f?(k==='noc'?'#e6c88f':'#c9a46a'):C.pin,o.f&&k!=='noc'?'#ffffff':C.dot));
+ document.querySelectorAll('#st button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+ history.replaceState(null,'','?styl='+k);
+}
+Object.keys(S).forEach(k=>{const b=document.createElement('button');b.textContent=S[k].n;b.dataset.k=k;b.onclick=()=>{apply(k);if(k==='makieta'&&g.getZoom()<13.5)g.flyTo({center:[-74.1418,40.8602],zoom:15.6,pitch:62,bearing:-28,duration:2200});if(k==='architekt')g.easeTo({pitch:35,duration:900})};document.getElementById('st').appendChild(b)});
+g.on('load',()=>{
+ PTS.forEach(p=>{const e=document.createElement('div');e.className='pin';pins.push({el:e,f:p[7]});
   new maplibregl.Marker({element:e,anchor:'bottom'}).setLngLat([p[0],p[1]]).setPopup(new maplibregl.Popup({offset:30}).setHTML('<a href="'+p[6]+'">'+esc(p[3])+'</a><br><small>'+esc(p[4])+' · '+esc(p[5])+'</small>')).addTo(g)});
- g.flyTo({center:[-74.135,40.865],zoom:11.6,pitch:58,bearing:-18,duration:3500,essential:true});
+ apply(cur);
+ g.flyTo({center:[-74.135,40.865],zoom:11.6,pitch:cur==='architekt'?35:58,bearing:-18,duration:3500,essential:true});
 });
 document.getElementById('b1').onclick=()=>g.easeTo({pitch:0,bearing:0,zoom:10.8,duration:1200});
 document.getElementById('b2').onclick=()=>g.easeTo({center:[-74.135,40.865],pitch:58,bearing:-18,zoom:11.6,duration:1200});
