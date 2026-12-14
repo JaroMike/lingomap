@@ -2019,5 +2019,25 @@
   "d": "2026-12-19",
   "tm": "11:00",
   "added": "2026-12-13"
+ },
+ {
+  "k": "fest",
+  "n": "BOYS – koncert w Wisła Club, Garfield",
+  "s": [
+   "Koncert zespołu BOYS + DJ Kubasek i DJ Kryskash, 8 stycznia 2027",
+   "BOYS live in concert with DJ Kubasek and DJ Kryskash, Jan 8, 2027"
+  ],
+  "a": "Wisła Club, 73 Main St",
+  "t": "Garfield",
+  "p": "(973) 772-2664",
+  "w": "https://biletuj.com/event/",
+  "o": "piątek 8.01.2027 · wejście 20:00, koncert 23:55 · DJ Kubasek, DJ Kryskash · bilety: biletuj.com · wstęp 18+",
+  "v": true,
+  "y": 40.8846,
+  "x": -74.1109,
+  "d": "2027-01-08",
+  "end": "2027-01-08",
+  "tm": "20:00",
+  "added": "2026-12-13"
  }
 ]
