@@ -68,6 +68,9 @@ SUBCAT = {"senior": [("home", "Opieka domowa", "Home care"), ("al", "Assisted li
 PRIV_NOTE = ("Opiekunki prywatne same podają swoje dane. Lingomap ich nie weryfikuje. Poproś o referencje i dokumenty, zanim zatrudnisz.",
              "Private caregivers provide their own details. Lingomap does not verify them. Ask for references and documents before hiring.")
 def is_priv(p): return "priv" in p.get("sc", [])
+# języki obsługi (pole "lang" w raw.json): na razie tylko linijka na stronie firmy; później podstawa wersji /ua/, /ru/, /sk/
+LANGN = {"pl": ("polsku", "Polish"), "uk": ("ukraińsku", "Ukrainian"), "ru": ("rosyjsku", "Russian"), "sk": ("słowacku", "Slovak"),
+         "en": ("angielsku", "English"), "es": ("hiszpańsku", "Spanish"), "tr": ("turecku", "Turkish")}
 CAT_NOTE = {"senior": ("Lista ma charakter informacyjny i nie jest rekomendacją. Przed wyborem opieki sprawdź licencję i opinie.",
                        "This list is for information only and is not a recommendation. Before choosing care, check the license and reviews.")}
 SEO_INTRO = {
@@ -197,7 +200,7 @@ for d in raw:
     places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
                    "p": d.get("p", ""), "w": d.get("w", ""), "ig": d.get("ig", ""), "o": d.get("o", ""), "v": bool(d["v"]),
                    "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx,
-                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng")), "st": d.get("st", "NJ"), "sc": d.get("sc", []), "lic": d.get("lic", "")})
+                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng")), "st": d.get("st", "NJ"), "sc": d.get("sc", []), "lic": d.get("lic", ""), "lang": d.get("lang", [])})
 places.sort(key=lambda p: not p["f"])  # wyróżnione na górze list
 towns = sorted({p["t"] for p in places})
 json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
@@ -469,6 +472,8 @@ for L in ("pl", "en"):
         if p["w"]: rows.append((t["www"], f'<a href="{e(p["w"])}" target="_blank" rel="noopener">{e(re.sub(r"^https?://(www\\.)?", "", p["w"]).rstrip("/"))}</a>'))
         rows.append((t["langs"], f'<span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'))
         if p["lic"]: rows.append(("Licencja" if L == "pl" else "License", e(p["lic"])))
+        _other = [x for x in p["lang"] if x != ("pl" if L == "pl" else "en") and x in LANGN and x != "pl"]
+        if _other: rows.append(("Obsługa także po" if L == "pl" else "Also served in", ", ".join(LANGN[x][0 if L == "pl" else 1] for x in _other)))
         if p["f"] and p["desc"]: rows.insert(0, (("O nas" if L=="pl" else "About"), e(p["desc"])))
         if p["f"] and p["hrs"]: rows.append((("Godziny / zajęcia" if L=="pl" else "Hours / classes"), e(p["hrs"])))
         if p["o"] and L == "pl" and not (p["f"] and p["hrs"]): rows.append((t["note"], e(p["o"])))

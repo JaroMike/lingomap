@@ -30,7 +30,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "df-studio-materialy-budowlane",
@@ -63,7 +66,11 @@
   "eng": false,
   "st": "NY",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "id": "akademia-mlodej-polonii-young-polonia-academy",
@@ -109,7 +116,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "major-bookkeeping-tax-services-llc",
@@ -142,7 +152,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "id": "udzielanie-slubow-po-polsku",
@@ -177,7 +191,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "id": "bayshore-beauty",
@@ -210,7 +228,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "id": "anna-s-custom-designs",
@@ -243,7 +265,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "id": "theraphysical-garfield",
@@ -276,7 +302,13 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "uk",
+   "en",
+   "es"
+  ]
  },
  {
   "id": "dr-nicole-czajka-ortodontka-mountainside-family-dental",
@@ -309,7 +341,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "id": "dr-michal-dusza",
@@ -342,7 +378,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "urszula-poweska",
@@ -375,7 +414,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-ewa-czyzewski",
@@ -408,7 +450,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-piotr-huskowski",
@@ -441,7 +486,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-violetta-zaleska",
@@ -474,7 +522,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "dr-kinga-budnicka",
@@ -507,7 +556,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-tadeusz-pyz",
@@ -540,7 +592,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "es"
+  ]
  },
  {
   "id": "dr-chester-klimek-dpm",
@@ -573,7 +629,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-alicja-uczkowska",
@@ -606,7 +665,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "dr-christopha-rozdeba",
@@ -639,7 +699,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "dr-stanislaw-sliwowski",
@@ -672,7 +733,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "dr-mariola-perkowska-dds",
@@ -705,7 +767,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-ewa-ciecierega-dmd",
@@ -738,7 +803,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "prosynergy-physical-therapy",
@@ -771,7 +837,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "theraphysical",
@@ -804,7 +873,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "piast-meats-provisions-zamek",
@@ -837,7 +909,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "piast-polish-deli",
@@ -870,7 +945,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "bratek-deli",
@@ -903,7 +981,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "krakus-foods",
@@ -936,7 +1017,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "adam-s-food-market",
@@ -969,7 +1053,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polish-slavic-fcu-wallington",
@@ -1002,7 +1089,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polska-szkola-im-sw-stanislawa-kostki",
@@ -1035,7 +1125,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "zwiazek-podhalan-polish-highlanders-alliance-of-nj",
@@ -1068,7 +1161,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "wallington-cub-scout-pack-67",
@@ -1101,7 +1195,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "dr-dariusz-nowak",
@@ -1134,7 +1229,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-ewa-czyzewski-linden",
@@ -1167,7 +1265,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-zygmunt-wawrzyniak",
@@ -1200,7 +1301,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "ru"
+  ]
  },
  {
   "id": "dr-jacek-grzybowski",
@@ -1233,7 +1338,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "borowski-borowski-mds",
@@ -1266,7 +1374,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "hmh-pulmonology-internal-medicine",
@@ -1299,7 +1410,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "prosynergy-physical-therapy-cranford",
@@ -1332,7 +1446,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "pulaski-meat-products",
@@ -1365,7 +1482,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "syrena-polish-deli",
@@ -1398,7 +1518,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polonez-deli",
@@ -1431,7 +1554,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "zabka-polska",
@@ -1464,7 +1590,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polska-szkola-im-karola-wojtyly",
@@ -1497,7 +1626,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polska-szkola-doksztalcajaca-im-kazimierza-pulaskiego",
@@ -1530,7 +1662,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polska-szkola-jagiellonow",
@@ -1563,7 +1698,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "polska-szkola-sw-michala",
@@ -1596,7 +1732,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "szkola-im-mikolaja-kopernika",
@@ -1629,7 +1768,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "psd-im-sw-kazimierza-krolewicza",
@@ -1662,7 +1804,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polska-szkola-im-wladyslawa-reymonta",
@@ -1695,7 +1840,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polish-festival-linden",
@@ -1728,7 +1876,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "35-final-wosp-garfield",
@@ -1761,7 +1912,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "teofil-glebocki-polish-lawyer-s-office",
@@ -1794,7 +1948,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "welt-kuzemczak-llc",
@@ -1827,7 +1984,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "kiczek-rachinsky-llc",
@@ -1860,7 +2020,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "g-michael-brucki-esq",
@@ -1893,7 +2056,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "pol-tax-llc",
@@ -1926,7 +2090,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polskie-biuro",
@@ -1959,7 +2126,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polamer-wallington",
@@ -1992,7 +2162,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "wawel-travel",
@@ -2025,7 +2198,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polish-slavic-fcu-garfield",
@@ -2058,7 +2234,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polish-slavic-fcu-clifton",
@@ -2091,7 +2270,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polish-slavic-fcu-linden",
@@ -2124,7 +2306,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "tatra-haus",
@@ -2157,7 +2342,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "krakus-restaurant",
@@ -2190,7 +2378,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "wallington-exchange",
@@ -2223,7 +2414,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "banas-bakery",
@@ -2256,7 +2448,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "homemade-pirogi",
@@ -2289,7 +2484,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "polonia-bakery",
@@ -2322,7 +2518,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "most-sacred-heart-of-jesus",
@@ -2355,7 +2552,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-joseph-sw-jozefa",
@@ -2388,7 +2588,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-stanislaus-kostka",
@@ -2421,7 +2624,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-john-kanty",
@@ -2454,7 +2660,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "st-theresa-sw-teresy",
@@ -2487,7 +2694,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "krowicki-mccracken-funeral-home",
@@ -2520,7 +2730,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "kamienski-funeral-homes",
@@ -2553,7 +2766,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "warner-wozniak-funeral-service",
@@ -2586,7 +2800,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "prestige-european-salon-spa",
@@ -2619,7 +2834,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "salon-enessa",
@@ -2652,7 +2870,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "la-salon",
@@ -2685,7 +2904,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "monika-mazurkiewicz-european-nail-art-studio",
@@ -2718,7 +2940,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "goldilocks-children-learning-center",
@@ -2751,7 +2976,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "goldilocks-learning-center-rutherford",
@@ -2784,7 +3012,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "happy-times-daycare",
@@ -2817,7 +3048,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polstar-djs",
@@ -2850,7 +3084,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "alpine-entertainment",
@@ -2883,7 +3120,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "id": "ladyslipperposy-floral-couture",
@@ -2916,7 +3157,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "puzio-brothers-llc",
@@ -2949,7 +3193,8 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "sylwester-z-dj-em-kubaskiem-wallington",
@@ -2982,7 +3227,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "piotr-rubik-koncert-swiateczny-newark",
@@ -3015,7 +3263,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "prof-camila-krysicka-janniger-md",
@@ -3048,7 +3299,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-alina-borkowska",
@@ -3081,7 +3335,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "irena-bartman-fila",
@@ -3114,7 +3371,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-iwona-wysocka-dds",
@@ -3147,7 +3407,11 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "ru"
+  ]
  },
  {
   "id": "dr-scott-dubowsky-dmd",
@@ -3180,7 +3444,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dr-ewa-baginski-dmd",
@@ -3213,7 +3480,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "jerry-moczerniuk-pt-dpt",
@@ -3246,7 +3516,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "our-lady-of-czestochowa-mb-czestochowskiej",
@@ -3279,7 +3552,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-casimir-sw-kazimierza",
@@ -3312,7 +3588,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-adalbert-sw-wojciecha",
@@ -3345,7 +3624,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-mary-of-ostrabrama-mb-ostrobramskiej",
@@ -3378,7 +3660,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-john-paul-ii-sw-jana-pawla-ii",
@@ -3411,7 +3696,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "sacred-heart-najsw-serca-pana-jezusa",
@@ -3444,7 +3732,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "holy-cross-sw-krzyza",
@@ -3477,7 +3768,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-hedwig-sw-jadwigi",
@@ -3510,7 +3804,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "st-joseph-sw-jozefa-camden",
@@ -3543,7 +3840,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "heart-of-europe",
@@ -3576,7 +3876,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "henry-s-deli-trenton",
@@ -3609,7 +3912,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "sawa-deli",
@@ -3642,7 +3948,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "wysocki-cpa-llc",
@@ -3675,7 +3984,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "zofia-spagnuolo-aaa-travel",
@@ -3708,7 +4020,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "polska-szkola-w-manville",
@@ -3741,7 +4056,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "dagmara-kubisiak-tlumaczka",
@@ -3774,7 +4092,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "wspolne-koledowanie-akademia-mlodej-polonii",
@@ -3807,7 +4128,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "wielkie-koledowanie-trenton",
@@ -3840,7 +4164,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "children-s-holiday-smile-koncert-charytatywny",
@@ -3873,7 +4200,10 @@
   "eng": false,
   "st": "NY",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "boys-koncert-w-wisla-club-garfield",
@@ -3906,7 +4236,10 @@
   "eng": false,
   "st": "NJ",
   "sc": [],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "id": "chestnut-hill-residence",
@@ -3943,7 +4276,11 @@
    "nh",
    "mem"
   ],
-  "lic": "16A001 (NJ)"
+  "lic": "16A001 (NJ)",
+  "lang": [
+   "pl",
+   "es"
+  ]
  },
  {
   "id": "gratitude-home-care-of-new-jersey",
@@ -3978,7 +4315,8 @@
   "sc": [
    "home"
   ],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "home-instead-millburn",
@@ -4013,7 +4351,8 @@
   "sc": [
    "home"
   ],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "american-polish-care",
@@ -4048,7 +4387,12 @@
   "sc": [
    "home"
   ],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "ru",
+   "en"
+  ]
  },
  {
   "id": "polish-homecare-service",
@@ -4083,7 +4427,8 @@
   "sc": [
    "home"
   ],
-  "lic": ""
+  "lic": "",
+  "lang": []
  },
  {
   "id": "polish-home-service",
@@ -4118,6 +4463,10 @@
   "sc": [
    "home"
   ],
-  "lic": ""
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
  }
 ]

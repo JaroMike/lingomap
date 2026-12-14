@@ -12,7 +12,10 @@
   "v": true,
   "y": 40.8659,
   "x": -74.1562,
-  "p": "(973) 473-4400"
+  "p": "(973) 473-4400",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -26,7 +29,10 @@
   "v": true,
   "y": 40.865,
   "x": -74.1577,
-  "p": "(973) 473-4400"
+  "p": "(973) 473-4400",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -40,7 +46,10 @@
   "o": "Linden Medical Group · także Linden",
   "v": true,
   "y": 40.8662,
-  "x": -74.158
+  "x": -74.158,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -55,7 +64,10 @@
   "v": true,
   "y": 40.8642,
   "x": -74.1588,
-  "p": "(973) 778-7882"
+  "p": "(973) 778-7882",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -84,7 +96,10 @@
   "v": true,
   "y": 40.8893,
   "x": -74.1068,
-  "p": "(973) 365-4477"
+  "p": "(973) 365-4477",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -99,7 +114,11 @@
   "o": "także hiszpański",
   "v": true,
   "y": 40.8549,
-  "x": -74.1047
+  "x": -74.1047,
+  "lang": [
+   "pl",
+   "es"
+  ]
  },
  {
   "k": "doc",
@@ -113,7 +132,10 @@
   "v": true,
   "y": 40.8543,
   "x": -74.104,
-  "p": "(201) 655-6617"
+  "p": "(201) 655-6617",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -172,7 +194,10 @@
   "w": "http://www.polskadentystka.com/",
   "v": true,
   "y": 40.8735,
-  "x": -74.145
+  "x": -74.145,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "den",
@@ -202,7 +227,10 @@
   "v": true,
   "y": 40.8647,
   "x": -74.1555,
-  "p": "(973) 434-2161"
+  "p": "(973) 434-2161",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "pt",
@@ -217,7 +245,10 @@
   "v": true,
   "y": 40.8582,
   "x": -74.1142,
-  "p": "(973) 315-1106"
+  "p": "(973) 315-1106",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "cat",
@@ -232,7 +263,10 @@
   "y": 40.8768,
   "x": -74.1108,
   "p": "(973) 614-1315",
-  "w": "https://www.piast.com/"
+  "w": "https://www.piast.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -247,7 +281,10 @@
   "v": true,
   "y": 40.8842,
   "x": -74.1163,
-  "w": "https://www.piast.com/"
+  "w": "https://www.piast.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -261,7 +298,10 @@
   "v": true,
   "y": 40.8775,
   "x": -74.114,
-  "p": "(973) 732-5134"
+  "p": "(973) 732-5134",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -275,7 +315,10 @@
   "v": true,
   "y": 40.8783,
   "x": -74.1148,
-  "p": "(973) 777-8200"
+  "p": "(973) 777-8200",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -288,7 +331,10 @@
   "t": "Wallington",
   "v": true,
   "y": 40.8528,
-  "x": -74.1062
+  "x": -74.1062,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "bank",
@@ -303,7 +349,10 @@
   "y": 40.8602,
   "x": -74.113,
   "p": "(201) 531-1430",
-  "w": "https://www.psfcu.com/"
+  "w": "https://www.psfcu.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -318,7 +367,10 @@
   "o": "telefon parafii",
   "v": true,
   "y": 40.8536,
-  "x": -74.1135
+  "x": -74.1135,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "kid",
@@ -361,7 +413,10 @@
   "o": "Linden Medical Group",
   "v": true,
   "y": 40.629,
-  "x": -74.2475
+  "x": -74.2475,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -376,7 +431,10 @@
   "o": "Linden Medical Group · także Clifton",
   "v": true,
   "y": 40.6294,
-  "x": -74.2469
+  "x": -74.2469,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -391,7 +449,11 @@
   "v": true,
   "y": 40.6346,
   "x": -74.2514,
-  "p": "(908) 925-7425"
+  "p": "(908) 925-7425",
+  "lang": [
+   "pl",
+   "ru"
+  ]
  },
  {
   "k": "doc",
@@ -406,7 +468,10 @@
   "o": "studia: Kraków (UJ)",
   "v": true,
   "y": 40.6332,
-  "x": -74.2496
+  "x": -74.2496,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -421,7 +486,10 @@
   "o": "m.in. Dr Jolanta Kibilska-Borowski",
   "v": true,
   "y": 40.6327,
-  "x": -74.2503
+  "x": -74.2503,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -435,7 +503,10 @@
   "o": "personel mówi m.in. po polsku",
   "v": true,
   "y": 40.6337,
-  "x": -74.249
+  "x": -74.249,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "pt",
@@ -450,7 +521,10 @@
   "o": "Agnieszka Mika, PT · także Clifton",
   "v": true,
   "y": 40.656,
-  "x": -74.3045
+  "x": -74.3045,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -464,7 +538,10 @@
   "v": true,
   "y": 40.624,
   "x": -74.244,
-  "p": "(908) 925-5380"
+  "p": "(908) 925-5380",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -480,7 +557,10 @@
   "y": 40.6115,
   "x": -74.267,
   "p": "(908) 486-0677",
-  "w": "http://www.syrenapolishdeli.com/"
+  "w": "http://www.syrenapolishdeli.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -493,7 +573,10 @@
   "t": "Linden",
   "v": true,
   "y": 40.6206,
-  "x": -74.251
+  "x": -74.251,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -506,7 +589,10 @@
   "t": "Linden",
   "v": true,
   "y": 40.6194,
-  "x": -74.2532
+  "x": -74.2532,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -521,7 +607,10 @@
   "v": true,
   "y": 40.6281,
   "x": -74.2431,
-  "p": "(908) 380-7405"
+  "p": "(908) 380-7405",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -535,7 +624,10 @@
   "o": "pinezka orientacyjna",
   "v": true,
   "y": 40.881,
-  "x": -74.113
+  "x": -74.113,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -562,7 +654,10 @@
   "t": "Lyndhurst",
   "v": true,
   "y": 40.812,
-  "x": -74.124
+  "x": -74.124,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -575,7 +670,10 @@
   "t": "Mahwah",
   "v": true,
   "y": 41.0887,
-  "x": -74.1438
+  "x": -74.1438,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -589,7 +687,10 @@
   "p": "(973) 342-7289",
   "v": true,
   "y": 40.7357,
-  "x": -74.1724
+  "x": -74.1724,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -603,7 +704,10 @@
   "o": "działa od ponad 30 lat",
   "v": true,
   "y": 40.6687,
-  "x": -74.1143
+  "x": -74.1143,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fest",
@@ -617,7 +721,10 @@
   "o": "wydarzenie coroczne · wstęp wolny · data do potwierdzenia",
   "v": true,
   "y": 40.6265,
-  "x": -74.2455
+  "x": -74.2455,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fest",
@@ -631,7 +738,10 @@
   "o": "31.01.2027 (Polska) · data i miejsce w NJ do potwierdzenia · pinezka orientacyjna",
   "v": true,
   "y": 40.883,
-  "x": -74.11
+  "x": -74.11,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "law",
@@ -648,7 +758,10 @@
   "q": true,
   "p": "(973) 977-2271",
   "w": "http://www.polishlaw.us/",
-  "o": "na liście polskojęzycznych adwokatów Konsulatu RP"
+  "o": "na liście polskojęzycznych adwokatów Konsulatu RP",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "law",
@@ -664,7 +777,10 @@
   "x": -74.1552,
   "q": true,
   "p": "(973) 773-9800",
-  "o": "na liście polskojęzycznych adwokatów Konsulatu RP"
+  "o": "na liście polskojęzycznych adwokatów Konsulatu RP",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "law",
@@ -681,7 +797,10 @@
   "q": true,
   "p": "(201) 437-8787",
   "w": "http://www.kiczeklaw.com/",
-  "o": "na liście polskojęzycznych adwokatów Konsulatu RP"
+  "o": "na liście polskojęzycznych adwokatów Konsulatu RP",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "law",
@@ -713,7 +832,10 @@
   "x": -74.1522,
   "q": true,
   "p": "(973) 546-3333",
-  "o": "agent akceptujący IRS"
+  "o": "agent akceptujący IRS",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "tax",
@@ -728,7 +850,10 @@
   "y": 40.8576,
   "x": -74.1074,
   "q": true,
-  "p": "(973) 777-7711"
+  "p": "(973) 777-7711",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "travel",
@@ -743,7 +868,10 @@
   "y": 40.8492,
   "x": -74.1055,
   "q": true,
-  "p": "(973) 779-6613"
+  "p": "(973) 779-6613",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "travel",
@@ -758,7 +886,10 @@
   "y": 40.6276,
   "x": -74.2446,
   "q": true,
-  "p": "(732) 609-2163"
+  "p": "(732) 609-2163",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "bank",
@@ -774,7 +905,10 @@
   "x": -74.1144,
   "q": true,
   "p": "(973) 777-4234",
-  "w": "https://www.psfcu.com/"
+  "w": "https://www.psfcu.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "bank",
@@ -790,7 +924,10 @@
   "x": -74.1556,
   "q": true,
   "p": "(973) 472-4404",
-  "w": "https://www.psfcu.com/"
+  "w": "https://www.psfcu.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "bank",
@@ -806,7 +943,10 @@
   "x": -74.2523,
   "q": true,
   "p": "(908) 862-6448",
-  "w": "https://www.psfcu.com/"
+  "w": "https://www.psfcu.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "food",
@@ -822,7 +962,10 @@
   "x": -74.1058,
   "q": true,
   "p": "(201) 393-2400",
-  "w": "https://www.tatra-haus.com/"
+  "w": "https://www.tatra-haus.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "food",
@@ -837,7 +980,10 @@
   "y": 40.8506,
   "x": -74.1051,
   "q": true,
-  "p": "(973) 779-1922"
+  "p": "(973) 779-1922",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "food",
@@ -867,7 +1013,10 @@
   "y": 40.8536,
   "x": -74.1104,
   "q": true,
-  "p": "(973) 779-2165"
+  "p": "(973) 779-2165",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "food",
@@ -911,7 +1060,10 @@
   "x": -74.1066,
   "q": true,
   "p": "(973) 778-7405",
-  "w": "https://mshchurch.com/"
+  "w": "https://mshchurch.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -927,7 +1079,10 @@
   "x": -74.1226,
   "q": true,
   "p": "(973) 473-2822",
-  "w": "https://stjosephrcpassaic.org/"
+  "w": "https://stjosephrcpassaic.org/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -942,7 +1097,10 @@
   "y": 40.8795,
   "x": -74.1088,
   "q": true,
-  "p": "(973) 772-7922"
+  "p": "(973) 772-7922",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -974,7 +1132,10 @@
   "x": -74.2377,
   "q": true,
   "p": "(908) 862-1116",
-  "w": "https://www.sttheresalinden.com/"
+  "w": "https://www.sttheresalinden.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fun",
@@ -990,7 +1151,10 @@
   "x": -74.2276,
   "q": true,
   "p": "(908) 352-9190",
-  "w": "https://www.krowickifuneralhome.com/"
+  "w": "https://www.krowickifuneralhome.com/",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fun",
@@ -1039,7 +1203,10 @@
   "o": "fryzjerka Danuta mówi po polsku · wizyty po umówieniu · zgłoszenie od właściciela",
   "f": "2027-03-11",
   "hrs": "Wizyty po umówieniu",
-  "desc": "Salon fryzjersko-kosmetyczny w Garfield, obsługa po polsku. Wizyty po wcześniejszym umówieniu."
+  "desc": "Salon fryzjersko-kosmetyczny w Garfield, obsługa po polsku. Wizyty po wcześniejszym umówieniu.",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "sal",
@@ -1054,7 +1221,10 @@
   "y": 40.6113,
   "x": -74.2768,
   "q": true,
-  "o": "„Polski Fryzjer NJ”"
+  "o": "„Polski Fryzjer NJ”",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "sal",
@@ -1083,7 +1253,10 @@
   "v": true,
   "y": 40.8842,
   "x": -74.0988,
-  "q": true
+  "q": true,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "sal",
@@ -1097,7 +1270,10 @@
   "v": true,
   "y": 40.8566,
   "x": -74.1087,
-  "q": true
+  "q": true,
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "pre",
@@ -1113,7 +1289,10 @@
   "y": 40.8492,
   "x": -74.1122,
   "q": true,
-  "p": "973-777-4730"
+  "p": "973-777-4730",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "pre",
@@ -1129,7 +1308,10 @@
   "y": 40.8262,
   "x": -74.104,
   "q": true,
-  "p": "973-777-4730"
+  "p": "973-777-4730",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "pre",
@@ -1145,7 +1327,10 @@
   "y": 40.8738,
   "x": -74.1041,
   "q": true,
-  "p": "(201) 615-9740"
+  "p": "(201) 615-9740",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "party",
@@ -1161,7 +1346,10 @@
   "y": 40.899,
   "x": -74.0926,
   "q": true,
-  "w": "https://www.weddingwire.com/biz/polstardjs-saddle-brook/3826c9fcc7e6deee.html"
+  "w": "https://www.weddingwire.com/biz/polstardjs-saddle-brook/3826c9fcc7e6deee.html",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "party",
@@ -1177,7 +1365,11 @@
   "y": 40.904,
   "x": -74.1185,
   "q": true,
-  "w": "https://www.weddingwire.com/biz/alpine-entertainment-dj-photo-booth-elmwood-park/b2ecbd344112d3fb.html"
+  "w": "https://www.weddingwire.com/biz/alpine-entertainment-dj-photo-booth-elmwood-park/b2ecbd344112d3fb.html",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "k": "flow",
@@ -1194,7 +1386,10 @@
   "x": -74.301,
   "q": true,
   "p": "(856) 823-3201",
-  "w": "https://www.ladyslipperposy.com"
+  "w": "https://www.ladyslipperposy.com",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "build",
@@ -1232,7 +1427,11 @@
   "o": "obsługa po polsku i angielsku · pon–pt 8:00–17:00 · zgłoszenie od właściciela",
   "hrs": "Pon–pt 8:00–17:00",
   "desc": "Welcome to DF Studio – Your Premier Destination for High-End Building Materials! From luxurious wood flooring and cutting-edge microcement to sleek acoustic panels, premium European windows, and roofing systems — we supply only the best. Visit our Staten Island distribution center and experience the quality in person! We proudly support architects, designers, and contractors across the U.S. with top-tier materials and expert service.",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "k": "nye",
@@ -1250,7 +1449,10 @@
   "x": -74.1118,
   "d": "2026-12-31",
   "end": "2026-12-31",
-  "tm": "od 17:00"
+  "tm": "od 17:00",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fest",
@@ -1268,7 +1470,10 @@
   "x": -74.1533,
   "d": "2027-01-08",
   "end": "2027-01-08",
-  "tm": "20:00"
+  "tm": "20:00",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -1284,7 +1489,10 @@
   "v": true,
   "y": 40.8509,
   "x": -74.1131,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "doc",
@@ -1300,7 +1508,10 @@
   "v": true,
   "y": 40.6755,
   "x": -74.2653,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "psy",
@@ -1315,7 +1526,10 @@
   "v": true,
   "y": 40.8011,
   "x": -74.1964,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "den",
@@ -1330,7 +1544,11 @@
   "v": true,
   "y": 40.6606,
   "x": -74.1245,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl",
+   "ru"
+  ]
  },
  {
   "k": "den",
@@ -1345,7 +1563,10 @@
   "v": true,
   "y": 40.6633,
   "x": -74.1195,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "den",
@@ -1362,7 +1583,10 @@
   "q": true,
   "y": 40.629,
   "x": -74.247,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "pt",
@@ -1378,7 +1602,10 @@
   "v": true,
   "y": 40.2869,
   "x": -74.2952,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1393,7 +1620,10 @@
   "v": true,
   "y": 40.7449,
   "x": -74.1584,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1409,7 +1639,10 @@
   "v": true,
   "y": 40.7235,
   "x": -74.1591,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1424,7 +1657,10 @@
   "v": true,
   "y": 40.6509,
   "x": -74.1906,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1440,7 +1676,10 @@
   "v": true,
   "y": 40.4499,
   "x": -74.3776,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1456,7 +1695,10 @@
   "v": true,
   "y": 40.5155,
   "x": -74.2645,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1471,7 +1713,10 @@
   "v": true,
   "y": 40.48,
   "x": -74.2901,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1486,7 +1731,10 @@
   "v": true,
   "y": 40.2065,
   "x": -74.7506,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1500,7 +1748,10 @@
   "v": true,
   "y": 40.2385,
   "x": -74.7501,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "church",
@@ -1515,7 +1766,10 @@
   "v": true,
   "y": 39.9307,
   "x": -75.1099,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -1529,7 +1783,10 @@
   "v": true,
   "y": 40.4206,
   "x": -74.3763,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -1544,7 +1801,10 @@
   "v": true,
   "y": 40.2391,
   "x": -74.7496,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "shop",
@@ -1558,7 +1818,10 @@
   "v": true,
   "y": 40.6672,
   "x": -74.1187,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "tax",
@@ -1573,7 +1836,10 @@
   "v": true,
   "y": 40.6179,
   "x": -74.3228,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "travel",
@@ -1588,7 +1854,10 @@
   "v": true,
   "y": 40.9098,
   "x": -74.0302,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -1604,7 +1873,10 @@
   "q": true,
   "y": 40.541,
   "x": -74.5875,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "svc",
@@ -1619,7 +1891,10 @@
   "q": true,
   "y": 40.4821,
   "x": -74.2829,
-  "added": "2026-12-10"
+  "added": "2026-12-10",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "school",
@@ -1655,6 +1930,9 @@
     "pl": "klasy młodsze",
     "en": "younger classes"
    }
+  ],
+  "lang": [
+   "pl"
   ]
  },
  {
@@ -1675,7 +1953,11 @@
   "o": "obsługa po polsku i angielsku · zgłoszenie od właściciela",
   "hrs": "",
   "desc": "Księgowość i rozliczenia podatkowe po polsku i angielsku.",
-  "added": "2026-12-11"
+  "added": "2026-12-11",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "k": "party",
@@ -1699,6 +1981,10 @@
   "w": "https://www.facebook.com/share/1ADd4SMgGk/",
   "img": [
    "udzielanie-slubow-po-polsku-1.jpg"
+  ],
+  "lang": [
+   "pl",
+   "en"
   ]
  },
  {
@@ -1720,7 +2006,11 @@
   "o": "obsługa po polsku i angielsku · wizyty po umówieniu · zgłoszenie od właściciela",
   "hrs": "Wizyty po umówieniu",
   "desc": "Zabiegi na twarz, mikrodermabrazja, hydrodermabrazja, Oxygeneo, Hydrodiamond, masaże twarzy Kobido, nanoinfuzja, mezoterapia bezigłowa, henna brwi i rzęs, woskowanie ciała.",
-  "added": "2026-12-11"
+  "added": "2026-12-11",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "k": "sew",
@@ -1739,7 +2029,11 @@
   "o": "obsługa po polsku i angielsku · kontakt telefoniczny lub SMS · zgłoszenie od właściciela",
   "hrs": "",
   "desc": "Dekoracja okien i poprawki krawieckie. Kontakt telefoniczny lub wiadomość.",
-  "added": "2026-12-11"
+  "added": "2026-12-11",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "k": "fest",
@@ -1759,7 +2053,11 @@
   "x": -74.3662,
   "end": "2026-12-13",
   "d": "2026-12-13",
-  "tm": "14:00 i 17:00"
+  "tm": "14:00 i 17:00",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "k": "fest",
@@ -1777,7 +2075,10 @@
   "x": -74.30128,
   "end": "2026-12-13",
   "d": "2026-12-13",
-  "tm": "14:00–18:00"
+  "tm": "14:00–18:00",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fest",
@@ -1797,7 +2098,10 @@
   "end": "2026-12-18",
   "d": "2026-12-18",
   "tm": "19:00",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fest",
@@ -1816,7 +2120,10 @@
   "x": -74.7505,
   "end": "2026-12-20",
   "d": "2026-12-20",
-  "tm": "19:30"
+  "tm": "19:30",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fest",
@@ -1836,7 +2143,10 @@
   "d": "2026-12-12",
   "end": "2026-12-12",
   "tm": "13:00–16:00",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "lang": [
+   "en"
+  ]
  },
  {
   "k": "fest",
@@ -1857,7 +2167,10 @@
   "d": "2026-12-12",
   "end": "2026-12-12",
   "tm": "17:30–21:00",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "lang": [
+   "en"
+  ]
  },
  {
   "k": "fest",
@@ -1877,7 +2190,10 @@
   "d": "2026-12-12",
   "end": "2026-12-12",
   "tm": "17:00–20:00",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "lang": [
+   "en"
+  ]
  },
  {
   "k": "fest",
@@ -1897,7 +2213,10 @@
   "d": "2026-12-12",
   "end": "2026-12-12",
   "tm": "12:00–19:00",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "lang": [
+   "en"
+  ]
  },
  {
   "k": "fest",
@@ -1917,7 +2236,10 @@
   "d": "2026-12-12",
   "end": "2026-12-12",
   "tm": "17:00–20:00",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "lang": [
+   "en"
+  ]
  },
  {
   "k": "fest",
@@ -1937,7 +2259,10 @@
   "d": "2026-12-13",
   "end": "2026-12-13",
   "tm": "8:00–13:30",
-  "added": "2026-12-13"
+  "added": "2026-12-13",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fest",
@@ -1958,7 +2283,10 @@
   "d": "2026-12-13",
   "end": "2026-12-13",
   "tm": "10:00–14:00",
-  "added": "2026-12-13"
+  "added": "2026-12-13",
+  "lang": [
+   "en"
+  ]
  },
  {
   "k": "pt",
@@ -1978,7 +2306,13 @@
   "o": "obsługa po polsku, angielsku, ukraińsku i hiszpańsku · bezpłatna wstępna konsultacja · zgłoszenie od właściciela · także Wallington",
   "hrs": "Pon–pt od 8:00 (godziny zamknięcia – zapytaj telefonicznie)",
   "desc": "Oferujemy kompleksowe usługi fizjoterapii i terapii zajęciowej (PT i OT) dla dzieci od niemowląt, młodzieży i dorosłych. Nasz zespół specjalistów zapewnia indywidualnie dobraną terapię, nowoczesne metody leczenia oraz profesjonalną opiekę. Nasze usługi obejmują: fizjoterapia dziecięca (od niemowląt) · fizjoterapia ortopedyczna · rehabilitacja sportowa · fizjoterapia neurologiczna · terapia zajęciowa (Occupational Therapy) · terapia manualna · rehabilitacja pooperacyjna · rehabilitacja po urazach i kontuzjach · terapia bólu kręgosłupa i pleców · terapia skoliozy i wad postawy · terapia dna miednicy (Pelvic Floor Therapy) · rehabilitacja uroginekologiczna · terapia obrzęku limfatycznego (Lymphedema Therapy) · terapia zawrotów głowy i zaburzeń równowagi (Vestibular & Balance Therapy) · terapia migren i bólów głowy · suche igłowanie (Dry Needling) · terapia falą uderzeniową (Shockwave Therapy) · terapia ręki (Hand Therapy) · rehabilitacja po udarach i schorzeniach neurologicznych · indywidualne programy ćwiczeń i profilaktyka urazów. Oferujemy również bezpłatną wstępną konsultację / ocenę, indywidualne plany rehabilitacji oraz możliwość terapii stacjonarnej i wirtualnej. Naszym celem jest poprawa sprawności, zmniejszenie bólu i poprawa jakości życia pacjentów w każdym wieku.",
-  "added": "2026-12-13"
+  "added": "2026-12-13",
+  "lang": [
+   "pl",
+   "uk",
+   "en",
+   "es"
+  ]
  },
  {
   "k": "den",
@@ -1998,7 +2332,11 @@
   "o": "obsługa po polsku i angielsku · zgłoszenie od właściciela",
   "hrs": "Wybrane poniedziałki i piątki, 10:00–18:00",
   "desc": "Jestem ortodontką urodzoną i wychowaną w USA, gdzie zdobyłam całe swoje wykształcenie oraz ukończyłam specjalistyczne szkolenie z ortodoncji i ortopedii twarzowo-szczękowej. Przyjmuję zarówno dzieci, jak i dorosłych, oferując leczenie aparatami ortodontycznymi (braces), aparatami rozszerzającymi szczękę (expanders) oraz nakładkami (clear aligners/Invisalign). Serdecznie zapraszam Polską społeczność!",
-  "added": "2026-12-13"
+  "added": "2026-12-13",
+  "lang": [
+   "pl",
+   "en"
+  ]
  },
  {
   "k": "fest",
@@ -2018,7 +2356,10 @@
   "end": "2026-12-19",
   "d": "2026-12-19",
   "tm": "11:00",
-  "added": "2026-12-13"
+  "added": "2026-12-13",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "fest",
@@ -2038,7 +2379,10 @@
   "d": "2027-01-08",
   "end": "2027-01-08",
   "tm": "20:00",
-  "added": "2026-12-13"
+  "added": "2026-12-13",
+  "lang": [
+   "pl"
+  ]
  },
  {
   "k": "senior",
@@ -2060,7 +2404,11 @@
   "y": 40.86502,
   "x": -74.13537,
   "added": "2026-12-14",
-  "lic": "16A001 (NJ)"
+  "lic": "16A001 (NJ)",
+  "lang": [
+   "pl",
+   "es"
+  ]
  },
  {
   "k": "senior",
@@ -2121,7 +2469,12 @@
   "v": true,
   "y": 39.96608,
   "x": -75.01472,
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "lang": [
+   "pl",
+   "ru",
+   "en"
+  ]
  },
  {
   "k": "senior",
@@ -2159,6 +2512,10 @@
   "v": true,
   "y": 40.72856,
   "x": -73.95918,
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "lang": [
+   "pl",
+   "en"
+  ]
  }
 ]
