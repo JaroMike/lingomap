@@ -234,3 +234,10 @@ body.nw{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 var(--sans)
 .snd.sm .sndh{display:inline;margin:0 8px 0 0;font-size:13px;font-weight:500;color:#7d7273}
 .snd.sm .sndb{display:inline-flex;gap:6px}
 .snd.sm .sndb a,.snd.sm .sndb button{padding:5px 11px;font-size:13px}
+/* Tło: zdjęcie festynu (Unsplash photo-1760822400631), rozjaśnione; ::before fixed działa też na iPhonie */
+html{background:#FEFCF9}
+body.nw{background:transparent;position:relative}
+body.nw::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(rgba(254,252,249,.72),rgba(254,252,249,.72)),url(https://images.unsplash.com/photo-1760822400631-60ace12d6e87?w=2000&q=70&auto=format) center/cover no-repeat,#FEFCF9}
+@media (max-width:700px){body.nw::before{background:linear-gradient(rgba(254,252,249,.74),rgba(254,252,249,.74)),url(https://images.unsplash.com/photo-1760822400631-60ace12d6e87?w=900&q=65&auto=format) center/cover no-repeat,#FEFCF9}}
+.sand{background:rgba(243,235,223,.70)}
