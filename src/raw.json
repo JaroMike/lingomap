@@ -2049,16 +2049,18 @@
   ],
   "sc": [
    "al",
-   "nh"
+   "nh",
+   "mem"
   ],
   "a": "338 Chestnut St",
   "t": "Passaic",
   "p": "(973) 777-7800",
-  "o": "według A Place for Mom personel mówi po polsku i hiszpańsku – do potwierdzenia telefonicznie",
-  "v": false,
+  "o": "personel mówi po polsku i hiszpańsku (wg A Place for Mom) · także memory care",
+  "v": true,
   "y": 40.86502,
   "x": -74.13537,
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "lic": "16A001 (NJ)"
  },
  {
   "k": "senior",
@@ -2073,12 +2075,13 @@
   "a": "Biuro w Paramus",
   "t": "Paramus",
   "p": "(551) 284-3777",
-  "o": "opieka domowa w hrabstwie Bergen · opiekunki mówiące po polsku i rosyjsku – do potwierdzenia",
+  "o": "opieka domowa, m.in. hrabstwo Bergen · szukali opiekunek mówiących po polsku i rosyjsku – polski personel do potwierdzenia",
   "q": true,
   "v": false,
   "y": 40.94529,
   "x": -74.07359,
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "w": "https://gratitudehomecarenj.com"
  },
  {
   "k": "senior",
@@ -2090,15 +2093,16 @@
   "sc": [
    "home"
   ],
-  "a": "Biuro w Millburn",
+  "a": "215 Millburn Ave",
   "t": "Millburn",
   "p": "(973) 379-4910",
-  "o": "obsługuje m.in. Clifton · opiekunki mówiące po polsku i angielsku – do potwierdzenia",
+  "o": "obsługuje hrabstwa Essex i Union, m.in. Clifton · szukali opiekunek polsko-angielskich – polski personel do potwierdzenia",
   "q": true,
   "v": false,
-  "y": 40.72444,
-  "x": -74.30691,
-  "added": "2026-12-14"
+  "y": 40.7225,
+  "x": -74.28783,
+  "added": "2026-12-14",
+  "w": "https://www.homeinstead.com/288"
  },
  {
   "k": "senior",
@@ -2113,8 +2117,8 @@
   "a": "310 Lanci Rd",
   "t": "Maple Shade",
   "p": "(856) 488-0055",
-  "o": "Region: południe stanu · obsługa po polsku, rosyjsku i angielsku – do potwierdzenia",
-  "v": false,
+  "o": "Region: południe stanu · języki: polski, rosyjski, angielski (wg Care.com)",
+  "v": true,
   "y": 39.96608,
   "x": -75.01472,
   "added": "2026-12-14"
@@ -2147,14 +2151,14 @@
   "sc": [
    "home"
   ],
-  "a": "176 Java St, Suite 10",
+  "a": "67 West St, Ste B47",
   "t": "Brooklyn",
   "st": "NY",
   "p": "(718) 389-6117",
-  "o": "Greenpoint · języki wg Care.com: polski i angielski – do potwierdzenia",
-  "v": false,
-  "y": 40.73153,
-  "x": -73.95352,
+  "o": "Greenpoint · opieka i towarzystwo dla seniorów od 1989 · języki: polski i angielski (wg Care.com) · adres z ogłoszenia z 2024 – do potwierdzenia",
+  "v": true,
+  "y": 40.72856,
+  "x": -73.95918,
   "added": "2026-12-14"
  }
 ]
