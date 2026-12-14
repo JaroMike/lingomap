@@ -1,7 +1,7 @@
 # Lingomap
 
 > Lingomap (https://lingomap.net) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools and kids activities across the United States, growing city by city and state by state.
-Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-13.
+Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-14.
 ## Data
 - [All places as JSON](https://lingomap.net/places.json): name, category, address, phone, whether Polish is confirmed
 ## Towns
@@ -31,7 +31,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Rahway](https://lingomap.net/en/town/rahway/)
 - [Rutherford](https://lingomap.net/en/town/rutherford/)
 - [Saddle Brook](https://lingomap.net/en/town/saddle-brook/)
-- [Sayreville](https://lingomap.net/en/town/sayreville/)
 - [South Amboy](https://lingomap.net/en/town/south-amboy/)
 - [South River](https://lingomap.net/en/town/south-river/)
 - [Staten Island](https://lingomap.net/en/town/staten-island/)
@@ -39,7 +38,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
 - [West Caldwell](https://lingomap.net/en/town/west-caldwell/)
-- [West Milford](https://lingomap.net/en/town/west-milford/)
 - [Z dojazdem](https://lingomap.net/en/town/z-dojazdem/)
 
 ## Categories
@@ -183,11 +181,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Zofia Spagnuolo – AAA Travel](https://lingomap.net/en/place/zofia-spagnuolo-aaa-travel/): Travel advisor, Hackensack (speaks Polish)
 - [Polska Szkoła w Manville](https://lingomap.net/en/place/polska-szkola-w-manville/): Polish Saturday school, also adults, Manville (speaks Polish)
 - [Dagmara Kubisiak – tłumaczka](https://lingomap.net/en/place/dagmara-kubisiak-tlumaczka/): Court & medical interpreter PL–EN, South Amboy (speaks Polish)
-- [Wieczór Kolęd w Polish Plates – West Milford](https://lingomap.net/en/place/wieczor-koled-w-polish-plates-west-milford/): Christmas carol evening with live music (Ino Dym), Dec 13, 2026, West Milford (speaks Polish)
-- [Polka Family Band – Bayway Polish Club, Clark](https://lingomap.net/en/place/polka-family-band-bayway-polish-club-clark/): Christmas Polka Dance with Polka Family Band, Dec 13, 2026, Clark (speaks Polish)
 - [Wspólne kolędowanie – Akademia Młodej Polonii](https://lingomap.net/en/place/wspolne-koledowanie-akademia-mlodej-polonii/): Carol singing by the bonfire: hot chocolate and pea soup, Dec 18, 2026, Clifton (speaks Polish)
 - [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): Polish carol concert with Kayah, Halina Mlynkova, Kamil Bednarek and more, Dec 20, 2026, Trenton (speaks Polish)
-- [Świąteczny Kiermasz – Polska Szkoła im. Karola Wojtyły, Linden](https://lingomap.net/en/place/swiateczny-kiermasz-polska-szkola-im-karola-wojtyly-linden/): Polish Christmas fair: homemade baked goods, holiday centerpieces, raffle, Linden (speaks Polish)
-- [Santa Breakfast & Holiday Marketplace – Sayreville](https://lingomap.net/en/place/santa-breakfast-holiday-marketplace-sayreville/): Santa Breakfast & Marketplace: local vendors, tricky tray, Santa and the Grinch, Sayreville (Polish to be confirmed)
 - [Children's Holiday Smile – koncert charytatywny](https://lingomap.net/en/place/children-s-holiday-smile-koncert-charytatywny/): Charity holiday concert for children from an orphanage in Poland, Dec 19, 2026, Brooklyn (speaks Polish)
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): BOYS live in concert with DJ Kubasek and DJ Kryskash, Jan 8, 2027, Garfield (speaks Polish)
