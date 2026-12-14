@@ -26,7 +26,7 @@ INV = {
  "nat": {"pl": "Robisz naturalne kosmetyki, mydła, świece, zioła, miód, przetwory albo zdrowe przekąski? Dodaj się za darmo, nie musisz mieć sklepu.", "en": "Do you make natural cosmetics, soaps, candles, herbs, honey, preserves or healthy snacks? Add yourself for free, no shop needed."},
  "nye": {"pl": "Organizujesz polskiego Sylwestra: bal, zabawę z DJ-em albo kolację sylwestrową? Dodaj swoje wydarzenie za darmo.", "en": "Hosting a Polish New Year's Eve party, ball or dinner? Add your event for free."},
  "psy": {"pl": "Jesteś psychologiem, psychoterapeutą albo terapeutą i prowadzisz terapię po polsku? Dodaj swój gabinet za darmo.", "en": "Are you a psychologist, psychotherapist or counselor offering therapy in Polish? Add your practice for free."},
- "senior": {"pl": "Prowadzisz agencję opieki domowej, dom opieki, assisted living, memory care albo dzienne centrum dla seniorów, gdzie personel mówi po polsku? Zgłoś swoją placówkę. Wpisujemy tylko firmy i placówki, nie pojedyncze opiekunki.", "en": "Run a home care agency, nursing home, assisted living, memory care or adult day care with Polish-speaking staff? Add your facility. We list companies and facilities only, not individual caregivers."},
+ "senior": {"pl": "Prowadzisz agencję opieki domowej, dom opieki, assisted living, memory care albo dzienne centrum dla seniorów, gdzie personel mówi po polsku? Albo jesteś opiekunką i pracujesz prywatnie? Zgłoś się, przy opiekunkach prywatnych pokazujemy tylko miasto i telefon.", "en": "Run a home care agency, nursing home, assisted living, memory care or adult day care with Polish-speaking staff? Or are you a private caregiver? Add yourself; for private caregivers we only show the town and phone."},
  "flow": {"pl": "Prowadzisz kwiaciarnię albo robisz bukiety i dekoracje po polsku?", "en": "Run a florist or make arrangements in Polish?"},
 }
 
@@ -64,7 +64,10 @@ CAT = {
 }
 # podkategorie (filtry) – pole "sc" w raw.json
 SUBCAT = {"senior": [("home", "Opieka domowa", "Home care"), ("al", "Assisted living", "Assisted living"), ("nh", "Dom opieki", "Nursing home"),
-                     ("mem", "Opieka nad osobami z demencją", "Memory care"), ("day", "Dzienne centrum dla seniorów", "Adult day care")]}
+                     ("mem", "Opieka nad osobami z demencją", "Memory care"), ("day", "Dzienne centrum dla seniorów", "Adult day care"), ("priv", "Opiekunki prywatne", "Private caregivers")]}
+PRIV_NOTE = ("Opiekunki prywatne same podają swoje dane. Lingomap ich nie weryfikuje. Poproś o referencje i dokumenty, zanim zatrudnisz.",
+             "Private caregivers provide their own details. Lingomap does not verify them. Ask for references and documents before hiring.")
+def is_priv(p): return "priv" in p.get("sc", [])
 CAT_NOTE = {"senior": ("Lista ma charakter informacyjny i nie jest rekomendacją. Przed wyborem opieki sprawdź licencję i opinie.",
                        "This list is for information only and is not a recommendation. Before choosing care, check the license and reviews.")}
 SEO_INTRO = {
@@ -203,7 +206,9 @@ def url_place(p, L): return f"{T[L]['home']}{T[L]['place']}/{p['id']}/"
 def url_town(t, L): return f"{T[L]['home']}{T[L]['town']}/{slugify(t)}/"
 def url_cat(k, L): return f"{T[L]['home']}{T[L]['cat']}/{CAT[k]['slug_'+L]}/"
 def url_biz(L): return f"{T[L]['home']}{T[L]['biz']}/"
-def gmaps(p): return "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", re.sub(r"\(.*?\)", "", p["a"]).strip() + ", " + p["t"] + ", " + p.get("st", "NJ"))
+def gmaps(p):
+    if is_priv(p): return "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", p["t"] + ", " + p.get("st", "NJ"))
+    return "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", re.sub(r"\(.*?\)", "", p["a"]).strip() + ", " + p["t"] + ", " + p.get("st", "NJ"))
 
 # ---------- szablon ----------
 def page(L, title, desc, path, body, alt_path, extra_head="", map_needed=False, json_ld=None):
@@ -467,7 +472,7 @@ for L in ("pl", "en"):
         if p["f"] and p["desc"]: rows.insert(0, (("O nas" if L=="pl" else "About"), e(p["desc"])))
         if p["f"] and p["hrs"]: rows.append((("Godziny / zajęcia" if L=="pl" else "Hours / classes"), e(p["hrs"])))
         if p["o"] and L == "pl" and not (p["f"] and p["hrs"]): rows.append((t["note"], e(p["o"])))
-        notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] in ("kid", "school") else []) + ([CAT_NOTE[p["k"]][0 if L=="pl" else 1]] if p["k"] in CAT_NOTE else [])
+        notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] in ("kid", "school") else []) + ([CAT_NOTE[p["k"]][0 if L=="pl" else 1]] if p["k"] in CAT_NOTE else []) + ([PRIV_NOTE[0 if L=="pl" else 1]] if is_priv(p) else [])
         title = f'{p["n"]}, {p["t"]} | Lingomap'
         desc = f'{p["s"][0 if L=="pl" else 1]}. {p["a"]}, {p["t"]}. ' + (t["ok"].capitalize() + "." if p["v"] else "")
         body = f"""<main class="place" data-pid="{p['id']}">
@@ -520,7 +525,7 @@ for L in ("pl", "en"):
         seo_title = (f"{CAT[k]['pl']} mówiący po polsku" if k in ("doc", "den", "law") else f"{CAT[k]['pl']} po polsku") if L == "pl" else \
                     (f"Polish-speaking {CAT[k]['en'].lower()}" if k in ("doc", "den", "law") else f"{CAT[k]['en']} in Polish")
         body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(CAT[k][L])}</nav>
-  <h1>{e(h1)}</h1>{('<p class="intro">'+e(intro_txt)+'</p>') if intro_txt else ''}<p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="catnote">'+e(CAT_NOTE[k][0 if L=='pl' else 1])+'</p>') if k in CAT_NOTE else ''}{sc_filters(k, L, sub)}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
+  <h1>{e(h1)}</h1>{('<p class="intro">'+e(intro_txt)+'</p>') if intro_txt else ''}<p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="catnote">'+e(CAT_NOTE[k][0 if L=='pl' else 1])+(('<br>'+e(PRIV_NOTE[0 if L=='pl' else 1])) if k=='senior' else '')+'</p>') if k in CAT_NOTE else ''}{sc_filters(k, L, sub)}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
   <div class="tgrid"><div>{groups}</div><div class="pmap"><div id="map" class="small-map multi" aria-label="{t['nav_map']}"></div></div></div></main>
 <script id="data" type="application/json">{mapdata(sub, L)}</script>
 <script id="ui" type="application/json">{ui_json(L)}</script>
