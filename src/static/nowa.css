@@ -202,3 +202,35 @@ body.nw{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 var(--sans)
  .sage h2{font-size:32px}
  .sbox{padding-left:18px}.sbox .pill{padding:12px 18px}
 }
+/* Święta po polsku */
+.xbanner{display:flex;align-items:center;gap:14px;margin:0 0 40px;padding:18px 26px;border-radius:999px;background:#FEFCF9;border:2px solid var(--terra);box-shadow:6px 6px 0 var(--terra-d);color:var(--txt);text-decoration:none;transition:transform .2s}
+.xbanner:hover{transform:translate(-2px,-2px)}
+.xbanner span{font-size:26px}.xbanner b{font-family:var(--serif);font-size:28px;font-weight:600;color:var(--head);white-space:nowrap}
+.xbanner em{font-style:normal;font-size:15px;color:var(--mute);flex:1}.xbanner i{font-style:normal;color:var(--terra);font-size:22px}
+.xhero h1{font-size:84px}.xhero h1 i{color:var(--terra)}.xhero .lead{max-width:680px;font-size:19px;margin:16px 0 0}
+.xjump{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}.xjump a{padding:10px 18px;border:1px solid var(--line);border-radius:999px;color:var(--head);text-decoration:none;font-size:15px;background:#fff}
+.xjump a:hover{border-color:var(--terra);color:var(--terra)}
+.xmas .h2{margin-bottom:14px}.xsec{padding-top:88px;padding-bottom:88px}
+.xmas .bdesc{color:var(--mute);margin:0 0 30px;max-width:680px}
+.xgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.xit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:6px}
+.xit .xn{text-decoration:none}.xit .xn b{font-size:18px;color:var(--txt)}.xit .xn:hover b{color:var(--terra)}
+.xit .xs{margin:0;font-size:15px;color:var(--txt)}.xit .xa{margin:0;font-size:14px;color:var(--mute)}
+.xit .xtel{margin-top:6px;color:var(--terra);font-weight:600;font-size:15px;text-decoration:none}
+@media (max-width:960px){.xgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.xhero h1{font-size:60px}}
+@media (max-width:600px){.xgrid{grid-template-columns:1fr}.xhero h1{font-size:48px}.xbanner{flex-wrap:wrap;border-radius:24px;gap:6px 12px}.xbanner em{flex-basis:100%;order:3}.xsec{padding-top:56px;padding-bottom:56px}}
+
+/* Wyślij znajomej */
+.snd{margin:14px 0 10px;padding:16px 18px;border:1px dashed rgba(122,61,39,.35);border-radius:18px;background:rgba(255,255,255,.6)}
+.snd .sndh{margin:0 0 10px;font-weight:600;font-size:15px;color:#4A3226}
+.snd .sndb{display:flex;flex-wrap:wrap;gap:8px}
+.snd .sndb a,.snd .sndb button{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid rgba(74,50,38,.2);background:#fff;color:#3A2E26;font:500 14px/1.2 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.snd .sndb a[hidden],.snd .sndb button[hidden]{display:none}
+.snd .sndb a:hover,.snd .sndb button:hover{border-color:#A9573A;color:#A9573A}
+.snd .sndb .wa::before{content:"";width:8px;height:8px;border-radius:50%;background:#25D366}
+.snd .sndb .sms::before{content:"";width:8px;height:8px;border-radius:50%;background:#3B82F6}
+.snd .sndb .msg::before{content:"";width:8px;height:8px;border-radius:50%;background:#A855F7}
+.snd.sm{margin:12px 0 0;padding:0;border:0;background:none}
+.snd.sm .sndh{display:inline;margin:0 8px 0 0;font-size:13px;font-weight:500;color:#7d7273}
+.snd.sm .sndb{display:inline-flex;gap:6px}
+.snd.sm .sndb a,.snd.sm .sndb button{padding:5px 11px;font-size:13px}

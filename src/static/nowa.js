@@ -69,7 +69,7 @@ if(pb&&pb.dataset.csv){
   if(!ps.length)return;
   var html=ps.slice(0,3).map(function(p){var im=img(p.zdjecie),v=safe(p.link);
    var acts=(p.telefon?'<a href="tel:'+esc(p.telefon.replace(/[^0-9+]/g,''))+'">Zadzwoń</a>':'')+(v?'<a href="'+esc(v)+'" target="_blank" rel="noopener">Zobacz ↗</a>':'');
-   return '<article class="post"><span class="pth">'+(im?'<img src="'+esc(im)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':svg(ICON.post,34))+'</span><div><span class="pm">'+esc(p.miasto)+(p.do?' · ważne do '+esc(p.do.slice(8,10)+'.'+p.do.slice(5,7)):'')+'</span><h3>'+esc(p.nazwa)+'</h3><p>'+esc(p.tresc)+'</p>'+(acts?'<div class="pa">'+acts+'</div>':'')+'</div></article>'}).join('');
+   return '<article class="post"><span class="pth">'+(im?'<img src="'+esc(im)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':svg(ICON.post,34))+'</span><div><span class="pm">'+esc(p.miasto)+(p.do?' · ważne do '+esc(p.do.slice(8,10)+'.'+p.do.slice(5,7)):'')+'</span><h3>'+esc(p.nazwa)+'</h3><p>'+esc(p.tresc)+'</p>'+(acts?'<div class="pa">'+acts+'</div>':'')+(window.lmSend?window.lmSend('/tablica/',p.nazwa,true,true):'')+'</div></article>'}).join('');
   pb.insertAdjacentHTML('afterbegin',html);
   var all=pb.querySelectorAll('.post');for(var i=4;i<all.length;i++)all[i].remove();
  }).catch(function(){});

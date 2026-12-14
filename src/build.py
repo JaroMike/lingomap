@@ -268,14 +268,23 @@ def json_ld_place(p, L):
     if p["v"]: j["knowsLanguage"] = ["pl", "en"]
     return j
 
-def share_block(L, url, title):
-    t = T[L]
-    return f"""<div class="share" data-url="{SITE}{url}" data-title="{e(title)}">
-  <button type="button" class="btn js-share">{t['share']}</button>
-  <a class="btn" href="https://wa.me/?text={e(title)}%20{SITE}{url}" target="_blank" rel="noopener">WhatsApp</a>
-  <a class="btn" href="https://www.facebook.com/sharer/sharer.php?u={SITE}{url}" target="_blank" rel="noopener">Facebook</a>
-  <button type="button" class="btn js-copy" data-done="{t['copied']}">{t['copy']}</button>
-</div>"""
+from urllib.parse import quote as _q
+SND = {"pl": {"h": "Znasz kogoś, komu się przyda? Wyślij 💌", "hs": "Wyślij znajomej:", "copy": "Kopiuj link", "done": "Skopiowano ✓", "more": "Więcej…"},
+       "en": {"h": "Know someone who'd find this useful? Send it 💌", "hs": "Send to a friend:", "copy": "Copy link", "done": "Copied ✓", "more": "More…"}}
+
+def send_html(L, url, text, small=False):
+    """Przyciski „Wyślij znajomej”: WhatsApp, SMS, Messenger (tylko telefon), kopiuj link, systemowe udostępnianie."""
+    s = SND[L]; full = url if url.startswith("http") else SITE + url
+    msg = _q(f"{text} 👉 {full}")
+    return (f'<div class="snd{" sm" if small else ""}" data-url="{e(full)}" data-t="{e(text)}"><p class="sndh">{s["hs"] if small else s["h"]}</p><div class="sndb">'
+            f'<a class="wa" href="https://wa.me/?text={msg}" target="_blank" rel="noopener">WhatsApp</a>'
+            f'<a class="sms" href="sms:?&amp;body={msg}">SMS</a>'
+            f'<a class="msg" href="fb-messenger://share/?link={_q(full, safe="")}" hidden>Messenger</a>'
+            f'<button type="button" class="js-copy" data-done="{s["done"]}">{s["copy"]}</button>'
+            f'<button type="button" class="js-share" hidden>{s["more"]}</button></div></div>')
+
+def share_block(L, url, title, sub=""):
+    return send_html(L, url, f"{title} – {sub}" if sub else title)
 
 import time as _t
 VER=str(int(_t.time()))
@@ -325,7 +334,7 @@ def post_card(x, L, cls="slide"):
     if x.get("vid"): acts += f'<a class="btn" href="{e(x["vid"])}" target="_blank" rel="noopener">{b["vid"]}</a>'
     if x.get("link"): acts += f'<a class="btn" href="{e(x["link"])}" target="_blank" rel="noopener">{b["more"]}</a>'
     until = f'<span class="until">{b["until"]} {x["until"][8:10]}.{x["until"][5:7]}</span>' if x.get("until") else ""
-    return f'<article class="{cls}">{media}<div class="pbody"><h3>{e(x["n"])}</h3><div class="meta">{e(x.get("t",""))} {until}</div><p>{lead_bold(e(txt))}</p><div class="acts">{acts}</div></div></article>'
+    return f'<article class="{cls}">{media}<div class="pbody"><h3>{e(x["n"])}</h3><div class="meta">{e(x.get("t",""))} {until}</div><p>{lead_bold(e(txt))}</p><div class="acts">{acts}</div>{send_html(L, BT[L]["path"], x["n"], True)}</div></article>'
 
 def invite_slides(L):
     b = BT[L]
@@ -443,7 +452,7 @@ for L in ("pl", "en"):
     <section class="pcard{' feat-on' if p['f'] else ''}">{('<p class="starline">★ '+('Wyróżnione' if L=='pl' else 'Featured')+'</p>') if p['f'] else ''}{('<div class="gallery">'+''.join(f'<a href="/zdjecia/{e(i)}" target="_blank" rel="noopener"><img src="/zdjecia/{e(i)}" alt="{e(p["n"])}" loading="lazy"></a>' for i in p['img'])+'</div>') if p['f'] and p['img'] else ''}<h1>{e(p['n'])}</h1><p class="sub">{e(p['s'][0 if L=='pl' else 1])}</p>
       <dl>{''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in rows)}</dl>
       <div class="acts big">{f'<a class="btn main" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{t["call"]}</a>' if p['p'] else ''}<a class="btn" href="{gmaps(p)}" target="_blank" rel="noopener">{t['gmaps']} ↗</a></div>
-      {share_block(L, u, p['n'])}
+      {share_block(L, u, p['n'], p['s'][0 if L=='pl' else 1])}
       <p class="small">{' '.join(notes)}</p><p class="small">{t['report']}</p>
       <div class="rate" data-rid="{p['id']}" data-l="{L}"><span class="rlab">{'Oceń' if L=='pl' else 'Rate'}:</span><span class="rstars">{''.join(f'<button type="button" data-v="{i}" aria-label="{i}">★</button>' for i in range(1,6))}</span><span class="ravg"></span></div>
     </section>
@@ -687,7 +696,7 @@ def n_home():
         until = f' · ważne do {x["until"][8:10]}.{x["until"][5:7]}' if x.get("until") else ""
         acts = (f'<a href="tel:{re.sub(r"[^0-9+]", "", x["tel"])}">Zadzwoń</a>' if x.get("tel") else "") + (f'<a href="{e(x["link"])}" target="_blank" rel="noopener">Więcej ↗</a>' if x.get("link") else "")
         pa = '<div class="pa">' + acts + '</div>' if acts else ""
-        posts += f'<article class="post"><span class="pth">{th}</span><div><span class="pm">{e(x.get("t",""))}{until}</span><h3>{e(x["n"])}</h3><p>{e(x.get("txt_pl",""))}</p>{pa}</div></article>'
+        posts += f'<article class="post"><span class="pth">{th}</span><div><span class="pm">{e(x.get("t",""))}{until}</span><h3>{e(x["n"])}</h3><p>{e(x.get("txt_pl",""))}</p>{pa}{send_html("pl", "/tablica/", x["n"], True)}</div></article>'
     left = max(0, 10 - sum(1 for p in places if p.get("f")))
     sage_p = ("Nie musisz mieć dużej firmy. Pierwsze 10 firm dostaje 3 miesiące Wyróżnienia za darmo. " + ("Zostało jeszcze 1 miejsce." if left == 1 else f"Zostały jeszcze {left} miejsca." if left in (2, 3, 4) else f"Zostało jeszcze {left} miejsc.")) if left else "Nie musisz mieć dużej firmy. Wystarczy, że robisz usługę po polsku: torty, szycie, zajęcia, DJ albo Mikołaj."
     body = f"""<main>
@@ -702,6 +711,7 @@ def n_home():
   <a class="archmap" href="/nowa/mapa/" aria-label="Otwórz mapę"><div id="mini" aria-hidden="true"></div><span class="ov"></span><span class="tag2">Otwórz mapę <span>→</span></span></a>
 </section>
 <section class="sand" id="wydarzenia"><div class="wrap">
+  <a class="xbanner" href="/swieta/"><span>🎄</span><b>Święta po polsku</b><em>Kolędowanie, koncerty, sklepy na Wigilię, msze po polsku</em><i>→</i></a>
   <div class="shead"><h2 class="h2">W ten weekend</h2>
     <div class="tabs" role="tablist"><button role="tab" type="button" data-k="today">Dziś</button><button role="tab" type="button" data-k="tom">Jutro</button><button role="tab" type="button" data-k="wknd">Weekend</button><button role="tab" type="button" data-k="soon">Wkrótce</button></div></div>
   <div id="evlist"></div>
@@ -769,6 +779,64 @@ def n_live(html_, path, title, desc):
 write("/", n_live(n_home(), "/", T["pl"]["title"], T["pl"]["tag"]))
 write("/mapa/", n_live(n_map(), "/mapa/", "Mapa polskich usług i zajęć | Lingomap", "Mapa polskojęzycznych usług, zajęć dla dzieci i wydarzeń w Twojej okolicy. Wyszukaj po nazwie, kategorii albo mieście."))
 sitemap.append("/mapa/")
+
+
+# --- ŚWIĘTA PO POLSKU (/swieta/) ---
+def n_swieta():
+    MN = ['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru']
+    DN = ['Poniedziałek','Wtorek','Środa','Czwartek','Piątek','Sobota','Niedziela']
+    KW = ("kolęd", "święt", "świąt", "holiday", "christmas", "santa", "kiermasz", "rubik", "candyland", "smile")
+    ev = sorted([p for p in places if p["d"] and "2026-12-01" <= p["d"] <= "2027-01-10" and (p["k"] == "nye" or any(w in (p["n"] + " " + p["s"][0]).lower() for w in KW))],
+                key=lambda p: (p["d"], p["tm"] or ""))
+    rows = ""
+    for p in ev:
+        y, m, d = map(int, p["d"].split("-"))
+        wd = DN[date(y, m, d).weekday()]
+        img = n_img_for_event(p)
+        th = f'<img src="{e(img)}" alt="" loading="lazy">' if img else n_svg({"nye": "M8 3h8l-1 7a3 3 0 0 1-6 0L8 3zM12 13v7M8 21h8", "music": "M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM21 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"}.get(n_ev_icon(p), NI["fest"]), 28)
+        en = " · po angielsku" if p.get("eng") else ""
+        rows += (f'<a class="ev" data-e="{p["end"] or p["d"]}" href="{url_place(p, "pl")}"><span class="dt"><b>{d}</b><small>{MN[m-1]}</small></span><span class="th">{th}</span>'
+                 f'<span class="nm"><b>{e(p["n"])}</b><span>{e(p["t"])}{en}</span></span><span class="wh">{wd}{" · " + e(p["tm"]) if p["tm"] else ""}</span><span class="arr" aria-hidden="true">→</span></a>')
+    def items(sel):
+        out = ""
+        for p in sel:
+            tel = f'<a class="xtel" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>' if p["p"] else ""
+            out += f'<article class="xit"><a class="xn" href="{url_place(p, "pl")}"><b>{e(p["n"])}</b></a><p class="xs">{e(p["s"][0])}</p><p class="xa">{e(p["a"])}, {e(p["t"])}</p>{tel}</article>'
+        return out
+    shops = sorted([p for p in places if p["k"] in ("shop", "cake") or (p["k"] == "food" and "pierog" in (p["n"] + p["s"][0]).lower())], key=lambda p: (p["t"], p["n"]))
+    churches = sorted([p for p in places if p["k"] == "church"], key=lambda p: (p["t"], p["n"]))
+    body = f"""<main class="xmas">
+<section class="wrap mhead xhero">
+  <p class="kick">Grudzień 2026 · Boże Narodzenie</p>
+  <h1>Święta <i>po polsku</i></h1>
+  <p class="lead">Kolędowanie, koncerty, polskie sklepy na Wigilię i msze po polsku w Twojej okolicy – wszystko w jednym miejscu.</p>
+  <p class="xjump"><a href="#koledy">Kolędy i koncerty</a><a href="#wigilia">Na wigilijny stół</a><a href="#msze">Msze po polsku</a></p>
+</section>
+<section class="sand" id="koledy"><div class="wrap">
+  <h2 class="h2">Kolędowanie, koncerty i Sylwester</h2>
+  <div id="xev">{rows}</div>
+  <p class="evnone" id="xnone" hidden>Wszystkie świąteczne wydarzenia już się odbyły – do zobaczenia za rok!</p>
+</div></section>
+<section class="wrap xsec" id="wigilia">
+  <h2 class="h2">Na wigilijny stół</h2>
+  <p class="bdesc">Polskie delikatesy, piekarnie i pierogi. Przed świętami warto zadzwonić wcześniej i zapytać o zamówienia.</p>
+  <div class="xgrid">{items(shops)}</div>
+</section>
+<section class="sand" id="msze"><div class="wrap xsec0">
+  <h2 class="h2">Msze po polsku</h2>
+  <p class="bdesc">Polskie parafie na mapie. Godziny Pasterki i mszy świątecznych sprawdź w swojej parafii.</p>
+  <div class="xgrid">{items(churches)}</div>
+</div></section>
+<section class="wrap xsec" style="padding-top:56px;padding-bottom:56px">{send_html("pl", "/swieta/", "Święta po polsku – kolędowanie, koncerty, sklepy na Wigilię i msze po polsku")}</section>
+<section class="sage"><div class="wrap"><div><h2>Znasz polskie wydarzenie świąteczne?</h2><p>Kolędowanie, opłatek, jasełka, kiermasz? Daj znać – dodamy je na mapę i na tę stronę.</p></div><a class="pill dark" href="{POST_FORM_URL}" target="_blank" rel="noopener">Dodaj wydarzenie →</a></div></section>
+</main>
+<script>(function(){{var t=new Date(),s=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2),n=0;document.querySelectorAll('#xev .ev').forEach(function(a){{if(a.dataset.e<s)a.remove();else n++}});if(!n)document.getElementById('xnone').hidden=false}})();</script>"""
+    return n_page("Święta po polsku", "Polskie kolędowanie, koncerty świąteczne, Sylwester, polskie delikatesy i piekarnie na Wigilię oraz msze po polsku w Twojej okolicy.", body)
+
+_sw_t = "Święta po polsku – kolędowanie, koncerty, sklepy na Wigilię | Lingomap"
+_sw_d = "Polskie kolędowanie, koncerty świąteczne, Sylwester, polskie delikatesy i piekarnie na Wigilię oraz msze po polsku w Twojej okolicy."
+write("/swieta/", n_live(n_swieta(), "/swieta/", _sw_t, _sw_d))
+sitemap.append("/swieta/")
 
 for L in ("pl", "en"):
     b = BT[L]; O = "en" if L == "pl" else "pl"

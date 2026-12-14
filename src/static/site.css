@@ -303,3 +303,18 @@ dd{margin:0}
 .rstars button.on{color:#c9a24a;text-shadow:0 1px 0 #8a6a1f}
 .rate.done .rstars button{cursor:default}
 .ravg{color:#5a5052;font-size:14px}
+
+/* Wyślij znajomej */
+.snd{margin:14px 0 10px;padding:16px 18px;border:1px dashed rgba(122,61,39,.35);border-radius:18px;background:rgba(255,255,255,.6)}
+.snd .sndh{margin:0 0 10px;font-weight:600;font-size:15px;color:#4A3226}
+.snd .sndb{display:flex;flex-wrap:wrap;gap:8px}
+.snd .sndb a,.snd .sndb button{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid rgba(74,50,38,.2);background:#fff;color:#3A2E26;font:500 14px/1.2 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.snd .sndb a[hidden],.snd .sndb button[hidden]{display:none}
+.snd .sndb a:hover,.snd .sndb button:hover{border-color:#A9573A;color:#A9573A}
+.snd .sndb .wa::before{content:"";width:8px;height:8px;border-radius:50%;background:#25D366}
+.snd .sndb .sms::before{content:"";width:8px;height:8px;border-radius:50%;background:#3B82F6}
+.snd .sndb .msg::before{content:"";width:8px;height:8px;border-radius:50%;background:#A855F7}
+.snd.sm{margin:12px 0 0;padding:0;border:0;background:none}
+.snd.sm .sndh{display:inline;margin:0 8px 0 0;font-size:13px;font-weight:500;color:#7d7273}
+.snd.sm .sndb{display:inline-flex;gap:6px}
+.snd.sm .sndb a,.snd.sm .sndb button{padding:5px 11px;font-size:13px}

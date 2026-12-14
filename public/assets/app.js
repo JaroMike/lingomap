@@ -2,10 +2,19 @@ function leadBold(t){var m=[' – ',' - ','. '];for(var k=0;k<m.length;k++){var 
 (()=>{
 'use strict';
 if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
-// udostępnianie
-document.querySelectorAll('.share').forEach(b=>{const url=b.dataset.url,title=b.dataset.title;
- const s=b.querySelector('.js-share');if(s){if(!navigator.share)s.hidden=true;else s.addEventListener('click',()=>navigator.share({title,url}).catch(()=>{}))}
- const c=b.querySelector('.js-copy');if(c)c.addEventListener('click',()=>{navigator.clipboard.writeText(url).then(()=>{const o=c.textContent;c.textContent=c.dataset.done;setTimeout(()=>c.textContent=o,2000)}).catch(()=>{})})});
+// „Wyślij znajomej”
+window.lmSend=function(url,text,small,pl){var full=/^http/.test(url)?url:location.origin+url,m=encodeURIComponent(text+' 👉 '+full),E=function(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+ return '<div class="snd'+(small?' sm':'')+'" data-url="'+E(full)+'" data-t="'+E(text)+'"><p class="sndh">'+(pl?(small?'Wyślij znajomej:':'Znasz kogoś, komu się przyda? Wyślij 💌'):(small?'Send to a friend:':'Know someone who\'d find this useful? Send it 💌'))+'</p><div class="sndb">'+
+ '<a class="wa" href="https://wa.me/?text='+m+'" target="_blank" rel="noopener">WhatsApp</a><a class="sms" href="sms:?&amp;body='+m+'">SMS</a>'+
+ '<a class="msg" href="fb-messenger://share/?link='+encodeURIComponent(full)+'"'+(window.lmTouch?'':' hidden')+'>Messenger</a>'+
+ '<button type="button" class="js-copy" data-done="'+(pl?'Skopiowano ✓':'Copied ✓')+'">'+(pl?'Kopiuj link':'Copy link')+'</button><button type="button" class="js-share"'+(navigator.share?'':' hidden')+'>'+(pl?'Więcej…':'More…')+'</button></div></div>'};
+window.lmTouch=(navigator.maxTouchPoints||0)>0&&matchMedia('(pointer:coarse)').matches;
+const sndInit=()=>document.querySelectorAll('.snd').forEach(b=>{if(window.lmTouch){const m=b.querySelector('.msg');if(m)m.hidden=false}if(navigator.share){const s=b.querySelector('.js-share');if(s)s.hidden=false}});
+sndInit();window.lmSndInit=sndInit;
+document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.closest('.snd .js-copy,.snd .js-share');if(!t)return;const b=t.closest('.snd'),url=b.dataset.url,title=b.dataset.t;
+ if(t.classList.contains('js-share')){navigator.share&&navigator.share({title,text:title,url}).catch(()=>{});return}
+ const done=()=>{const o=t.textContent;t.textContent=t.dataset.done;setTimeout(()=>t.textContent=o,2000)};
+ if(navigator.clipboard)navigator.clipboard.writeText(url).then(done).catch(()=>{});});
 const el=document.getElementById('map');if(!el||!window.L)return;
 const pinSvg=c=>`<svg class="pin" viewBox="0 0 28 36" aria-hidden="true"><path d="M14 35C6 24 2 18 2 13a12 12 0 1 1 24 0c0 5-4 11-12 22z" fill="${c}" stroke="#8c6a35" stroke-width="1.6"/><circle cx="14" cy="13" r="4.5" fill="#fff"/></svg>`;
 const icon=c=>L.divIcon({className:'',html:pinSvg(c),iconSize:[28,36],iconAnchor:[14,35],popupAnchor:[0,-30]});
@@ -111,7 +120,7 @@ var media=im?'<img src="'+esc(im)+'" alt="'+esc(p.nazwa)+'" loading="lazy" refer
 var acts='';if(p.telefon)acts+='<a class="btn" href="tel:'+esc(p.telefon.replace(/[^0-9+]/g,''))+'">'+(pl?'Zadzwoń':'Call')+'</a>';
 if(vid)acts+='<a class="btn" href="'+esc(vid)+'" target="_blank" rel="noopener">'+(pl?'Zobacz ↗':'View ↗')+'</a>';
 var until=p.do?'<span class="until">'+(pl?'ważne do ':'valid until ')+esc(p.do.slice(8,10)+'.'+p.do.slice(5,7))+'</span>':'';
-return '<article class="'+cls+'">'+media+'<div class="pbody"><h3>'+esc(p.nazwa)+'</h3><div class="meta">'+esc(p.miasto)+' '+until+'</div><p>'+esc(p.tresc)+'</p><div class="acts">'+acts+'</div></div></article>'}
+return '<article class="'+cls+'">'+media+'<div class="pbody"><h3>'+esc(p.nazwa)+'</h3><div class="meta">'+esc(p.miasto)+' '+until+'</div><p>'+esc(p.tresc)+'</p><div class="acts">'+acts+'</div>'+window.lmSend(L==='en'?'/en/board/':'/tablica/',p.nazwa,true,L!=='en')+'</div></article>'}
 document.querySelectorAll('[data-live]').forEach(function(box){var url=box.getAttribute('data-csv');if(!url)return;
 fetch(url,{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var rows=csv(t);if(rows.length<2)return;var h=rows[0];
 var today=new Date().toISOString().slice(0,10);var lim=new Date(Date.now()-30*864e5).toISOString().slice(0,10);
@@ -131,6 +140,7 @@ var box=a.closest('[data-id],[data-pid]');if(!box)return;var id=box.getAttribute
 var h=a.getAttribute('href')||'',act='';
 if(h.indexOf('tel:')===0)act='telefon';else if(/google\.[a-z.]+\/maps|maps\.google/.test(h))act='mapa';
 else if(/instagram\.com/.test(h))act='instagram';else if(/facebook\.com/.test(h))act='facebook';
+else if(/wa\.me|^sms:|fb-messenger/.test(h))act='wyslij';
 else if(/^https?:/.test(h)&&h.indexOf(location.host)<0)act='strona';
 if(act)send(CF,{'entry.535114890':id,'entry.106406192':act});},true);
 document.querySelectorAll('.nlform').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();var v=f.querySelector('input').value.trim();if(!v)return;
