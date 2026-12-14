@@ -25,6 +25,7 @@ INV = {
  "tutor": {"pl": "Uczysz po polsku: korepetycje z matematyki, angielskiego, polskiego, przygotowanie do egzaminów, lekcje muzyki? Dodaj się za darmo.", "en": "Do you tutor in Polish: math, English, Polish, test prep or music lessons? Add yourself for free."},
  "nat": {"pl": "Robisz naturalne kosmetyki, mydła, świece, zioła, miód, przetwory albo zdrowe przekąski? Dodaj się za darmo, nie musisz mieć sklepu.", "en": "Do you make natural cosmetics, soaps, candles, herbs, honey, preserves or healthy snacks? Add yourself for free, no shop needed."},
  "nye": {"pl": "Organizujesz polskiego Sylwestra: bal, zabawę z DJ-em albo kolację sylwestrową? Dodaj swoje wydarzenie za darmo.", "en": "Hosting a Polish New Year's Eve party, ball or dinner? Add your event for free."},
+ "psy": {"pl": "Jesteś psychologiem, psychoterapeutą albo terapeutą i prowadzisz terapię po polsku? Dodaj swój gabinet za darmo.", "en": "Are you a psychologist, psychotherapist or counselor offering therapy in Polish? Add your practice for free."},
  "senior": {"pl": "Prowadzisz agencję opieki domowej, dom opieki, assisted living, memory care albo dzienne centrum dla seniorów, gdzie personel mówi po polsku? Zgłoś swoją placówkę. Wpisujemy tylko firmy i placówki, nie pojedyncze opiekunki.", "en": "Run a home care agency, nursing home, assisted living, memory care or adult day care with Polish-speaking staff? Add your facility. We list companies and facilities only, not individual caregivers."},
  "flow": {"pl": "Prowadzisz kwiaciarnię albo robisz bukiety i dekoracje po polsku?", "en": "Run a florist or make arrangements in Polish?"},
 }
@@ -58,6 +59,7 @@ CAT = {
  "dom": {"pl": "Usługi z domu", "en": "Home-based services", "slug_pl": "uslugi-z-domu", "slug_en": "home-based-services", "c": "#f0a7a0", "schema": "LocalBusiness"},
  "school": {"pl": "Polskie szkoły", "en": "Polish schools", "slug_pl": "polskie-szkoly", "slug_en": "polish-schools", "c": "#9fc3e8", "schema": "EducationalOrganization"},
  "kid": {"pl": "Zajęcia dla dzieci", "en": "Kids activities", "slug_pl": "zajecia-dla-dzieci", "slug_en": "kids-activities", "c": "#e8cf7f", "schema": "EducationalOrganization"},
+ "psy": {"pl": "Psycholodzy i terapeuci", "en": "Psychologists & therapists", "slug_pl": "psycholog-terapeuta", "slug_en": "psychologists-therapists", "c": "#a3c4bc", "schema": "MedicalBusiness"},
  "senior": {"pl": "Opieka nad seniorami", "en": "Senior care", "slug_pl": "opieka-nad-seniorami", "slug_en": "senior-care", "c": "#b7a6c9", "schema": "LocalBusiness"},
 }
 # podkategorie (filtry) – pole "sc" w raw.json
@@ -120,6 +122,8 @@ SEO_INTRO = {
          "Home-based services in Polish near you: cakes, sewing, makeup, nails, tutoring and Santa visits."),
  "school": ("Polskie szkoły sobotnie i dokształcające w Twojej okolicy: język polski, historia i tradycje dla dzieci i młodzieży.",
             "Polish Saturday schools near you: Polish language, history and traditions for kids and teens."),
+ "psy": ("Psycholog i terapeuta po polsku w Twojej okolicy: psychoterapia, terapia dla dorosłych, dzieci, par i rodzin. O trudnych sprawach łatwiej rozmawiać w swoim języku.",
+         "Polish-speaking psychologists and therapists near you: psychotherapy for adults, children, couples and families. Hard things are easier to talk about in your own language."),
  "senior": ("Opieka nad seniorami po polsku. Agencje opieki domowej, domy opieki i placówki assisted living, w których personel mówi po polsku. Pomagamy rodzinom znaleźć opiekę dla rodziców i dziadków w ich języku.",
             "Senior care in Polish. Home care agencies, nursing homes and assisted living communities with Polish-speaking staff. Helping families find care for parents and grandparents in their own language."),
  "kid": ("Zajęcia dla dzieci po polsku w Twojej okolicy: taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.",
@@ -190,7 +194,7 @@ for d in raw:
     places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
                    "p": d.get("p", ""), "w": d.get("w", ""), "ig": d.get("ig", ""), "o": d.get("o", ""), "v": bool(d["v"]),
                    "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx,
-                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng")), "st": d.get("st", "NJ"), "sc": d.get("sc", [])})
+                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng")), "st": d.get("st", "NJ"), "sc": d.get("sc", []), "lic": d.get("lic", "")})
 places.sort(key=lambda p: not p["f"])  # wyróżnione na górze list
 towns = sorted({p["t"] for p in places})
 json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
@@ -459,6 +463,7 @@ for L in ("pl", "en"):
         if p.get("ig"): rows.append(("Instagram", f'<a href="{e(p["ig"])}" target="_blank" rel="noopener">@{e(p["ig"].rstrip("/").split("/")[-1])}</a>'))
         if p["w"]: rows.append((t["www"], f'<a href="{e(p["w"])}" target="_blank" rel="noopener">{e(re.sub(r"^https?://(www\\.)?", "", p["w"]).rstrip("/"))}</a>'))
         rows.append((t["langs"], f'<span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else t["chk"]}</span>'))
+        if p["lic"]: rows.append(("Licencja" if L == "pl" else "License", e(p["lic"])))
         if p["f"] and p["desc"]: rows.insert(0, (("O nas" if L=="pl" else "About"), e(p["desc"])))
         if p["f"] and p["hrs"]: rows.append((("Godziny / zajęcia" if L=="pl" else "Hours / classes"), e(p["hrs"])))
         if p["o"] and L == "pl" and not (p["f"] and p["hrs"]): rows.append((t["note"], e(p["o"])))

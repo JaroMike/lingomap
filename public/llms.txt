@@ -69,6 +69,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Seamstresses & alterations](https://lingomap.net/en/category/alterations/)
 - [Florists](https://lingomap.net/en/category/florists/)
 - [Preschools & daycare](https://lingomap.net/en/category/preschools/)
+- [Psychologists & therapists](https://lingomap.net/en/category/psychologists-therapists/)
 - [Senior care](https://lingomap.net/en/category/senior-care/)
 
 ## Places
