@@ -255,3 +255,21 @@ body.nw::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none
 .frow .fgo{font-size:13.5px}
 .featsec{padding-top:56px;padding-bottom:64px}
 @media (max-width:700px){.frow .fcard{flex-basis:78%}.frow .fcard{padding:16px}.frow .fcard b{font-size:20px}}
+
+/* Wyróżnione – efekt mieniący się i świecący (14.12) */
+@keyframes lmglow{0%,100%{box-shadow:0 6px 16px rgba(96,64,40,.08),0 0 0 0 rgba(169,87,58,0)}50%{box-shadow:0 8px 22px rgba(96,64,40,.12),0 0 18px 3px rgba(212,160,80,.55)}}
+@keyframes lmshine{0%,50%{transform:translateX(-130%)}80%,100%{transform:translateX(130%)}}
+.frow .fcard{border-width:2.5px;border-color:var(--terra);animation:lmglow 3s ease-in-out infinite;background:linear-gradient(135deg,#fff 0%,#FBF3E8 45%,#fff 70%,#FBF3E8 100%);background-size:250% 250%}
+.frow .fcard::after{display:block;content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.85) 48%,rgba(255,236,190,.6) 52%,transparent 70%);transform:translateX(-130%);animation:lmshine 4s ease-in-out infinite}
+.frow .fcard:nth-child(3n+2)::after{animation-delay:1.3s}.frow .fcard:nth-child(3n)::after{animation-delay:2.6s}
+.frow .fcard:nth-child(3n+2){animation-delay:1s}.frow .fcard:nth-child(3n){animation-delay:2s}
+.frow .fcard:hover{animation-play-state:paused;box-shadow:0 10px 26px rgba(96,64,40,.16),0 0 22px 4px rgba(212,160,80,.6)}
+.fcard{border-width:6px}
+.nw .card.feat-on{border-width:5px;position:relative;overflow:hidden;animation:lmglow2 3s ease-in-out infinite}
+.nw .card.feat-on::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.8) 48%,rgba(255,236,190,.55) 52%,transparent 70%);transform:translateX(-130%);animation:lmshine 4.5s ease-in-out infinite}
+@keyframes lmglow2{0%,100%{box-shadow:7px 7px 0 var(--terra-d),0 18px 40px rgba(122,61,39,.18)}50%{box-shadow:7px 7px 0 var(--terra-d),0 18px 40px rgba(122,61,39,.18),0 0 22px 4px rgba(212,160,80,.55)}}
+@media (prefers-reduced-motion:reduce){.frow .fcard,.nw .card.feat-on{animation:none}.frow .fcard::after,.nw .card.feat-on::after{animation:none;display:none}}
+.frow{padding:22px 24px 30px;margin:-18px -22px 0}
+@keyframes lmbg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.frow .fcard{animation:lmglow 3s ease-in-out infinite,lmbg 6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.frow .fcard{animation:none}}
