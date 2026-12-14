@@ -25,6 +25,7 @@ INV = {
  "tutor": {"pl": "Uczysz po polsku: korepetycje z matematyki, angielskiego, polskiego, przygotowanie do egzaminów, lekcje muzyki? Dodaj się za darmo.", "en": "Do you tutor in Polish: math, English, Polish, test prep or music lessons? Add yourself for free."},
  "nat": {"pl": "Robisz naturalne kosmetyki, mydła, świece, zioła, miód, przetwory albo zdrowe przekąski? Dodaj się za darmo, nie musisz mieć sklepu.", "en": "Do you make natural cosmetics, soaps, candles, herbs, honey, preserves or healthy snacks? Add yourself for free, no shop needed."},
  "nye": {"pl": "Organizujesz polskiego Sylwestra: bal, zabawę z DJ-em albo kolację sylwestrową? Dodaj swoje wydarzenie za darmo.", "en": "Hosting a Polish New Year's Eve party, ball or dinner? Add your event for free."},
+ "senior": {"pl": "Prowadzisz agencję opieki domowej, dom opieki, assisted living, memory care albo dzienne centrum dla seniorów, gdzie personel mówi po polsku? Zgłoś swoją placówkę. Wpisujemy tylko firmy i placówki, nie pojedyncze opiekunki.", "en": "Run a home care agency, nursing home, assisted living, memory care or adult day care with Polish-speaking staff? Add your facility. We list companies and facilities only, not individual caregivers."},
  "flow": {"pl": "Prowadzisz kwiaciarnię albo robisz bukiety i dekoracje po polsku?", "en": "Run a florist or make arrangements in Polish?"},
 }
 
@@ -57,7 +58,13 @@ CAT = {
  "dom": {"pl": "Usługi z domu", "en": "Home-based services", "slug_pl": "uslugi-z-domu", "slug_en": "home-based-services", "c": "#f0a7a0", "schema": "LocalBusiness"},
  "school": {"pl": "Polskie szkoły", "en": "Polish schools", "slug_pl": "polskie-szkoly", "slug_en": "polish-schools", "c": "#9fc3e8", "schema": "EducationalOrganization"},
  "kid": {"pl": "Zajęcia dla dzieci", "en": "Kids activities", "slug_pl": "zajecia-dla-dzieci", "slug_en": "kids-activities", "c": "#e8cf7f", "schema": "EducationalOrganization"},
+ "senior": {"pl": "Opieka nad seniorami", "en": "Senior care", "slug_pl": "opieka-nad-seniorami", "slug_en": "senior-care", "c": "#b7a6c9", "schema": "LocalBusiness"},
 }
+# podkategorie (filtry) – pole "sc" w raw.json
+SUBCAT = {"senior": [("home", "Opieka domowa", "Home care"), ("al", "Assisted living", "Assisted living"), ("nh", "Dom opieki", "Nursing home"),
+                     ("mem", "Opieka nad osobami z demencją", "Memory care"), ("day", "Dzienne centrum dla seniorów", "Adult day care")]}
+CAT_NOTE = {"senior": ("Lista ma charakter informacyjny i nie jest rekomendacją. Przed wyborem opieki sprawdź licencję i opinie.",
+                       "This list is for information only and is not a recommendation. Before choosing care, check the license and reviews.")}
 SEO_INTRO = {
  "doc": ("Szukasz lekarza, który mówi po polsku? Tu znajdziesz internistów, pediatrów i specjalistów w Twojej okolicy, z którymi porozmawiasz w swoim języku. Przy wpisach telefon, adres i dojazd w Mapie Google.",
          "Looking for a Polish-speaking doctor? Find internists, pediatricians and specialists near you who speak Polish. Each listing has a phone number, address and Google Maps directions."),
@@ -113,6 +120,8 @@ SEO_INTRO = {
          "Home-based services in Polish near you: cakes, sewing, makeup, nails, tutoring and Santa visits."),
  "school": ("Polskie szkoły sobotnie i dokształcające w Twojej okolicy: język polski, historia i tradycje dla dzieci i młodzieży.",
             "Polish Saturday schools near you: Polish language, history and traditions for kids and teens."),
+ "senior": ("Opieka nad seniorami po polsku. Agencje opieki domowej, domy opieki i placówki assisted living, w których personel mówi po polsku. Pomagamy rodzinom znaleźć opiekę dla rodziców i dziadków w ich języku.",
+            "Senior care in Polish. Home care agencies, nursing homes and assisted living communities with Polish-speaking staff. Helping families find care for parents and grandparents in their own language."),
  "kid": ("Zajęcia dla dzieci po polsku w Twojej okolicy: taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.",
          "Kids activities in Polish near you: dance, scouting, sports, workshops and family activities."),
 }
@@ -181,7 +190,7 @@ for d in raw:
     places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
                    "p": d.get("p", ""), "w": d.get("w", ""), "ig": d.get("ig", ""), "o": d.get("o", ""), "v": bool(d["v"]),
                    "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx,
-                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng"))})
+                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng")), "st": d.get("st", "NJ"), "sc": d.get("sc", [])})
 places.sort(key=lambda p: not p["f"])  # wyróżnione na górze list
 towns = sorted({p["t"] for p in places})
 json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
@@ -242,13 +251,23 @@ def page(L, title, desc, path, body, alt_path, extra_head="", map_needed=False, 
 </body>
 </html>"""
 
+def sc_filters(k, L, sub):
+    """Filtry podkategorii (np. rodzaj opieki) – przyciski nad listą, filtrowanie po data-sc."""
+    if k not in SUBCAT: return ""
+    btn = lambda key, lab: f'<button type="button" class="chip scf{" on" if not key else ""}" data-sc="{key}">{e(lab)}</button>'
+    bs = btn("", "Wszystko" if L == "pl" else "All") + "".join(btn(key, pl if L == "pl" else en) for key, pl, en in SUBCAT[k])
+    js = ("<script>document.querySelectorAll('.scf').forEach(b=>b.onclick=()=>{const v=b.dataset.sc;document.querySelectorAll('.scf').forEach(x=>x.classList.toggle('on',x===b));"
+          "document.querySelectorAll('.tgrid .card').forEach(c=>{c.style.display=!v||(c.dataset.sc||'').split(' ').includes(v)?'':'none'});"
+          "document.querySelectorAll('.tgrid .list').forEach(l=>{const h=l.previousElementSibling;const any=[...l.children].some(c=>c.style.display!=='none');l.style.display=any?'':'none';if(h&&h.tagName==='H2')h.style.display=any?'':'none'})})</script>")
+    return f'<div class="scfilters" role="group" aria-label="{"Rodzaj opieki" if L=="pl" else "Type of care"}">{bs}</div>{js}'
+
 def card(p, L, show_town=True):
     t = T[L]
     tags = f'<span class="tag" style="--c:{CAT[p["k"]]["c"]}">{e(CAT[p["k"]][L])}</span><span class="tag {"ok" if p["v"] else "chk"}">{t["ok"] if p["v"] else (("po angielsku" if L=="pl" else "in English") if p["eng"] else t["chk"])}</span>'
     phone = f'<a class="tel" href="tel:{re.sub(r"[^0-9+]", "", p["p"])}">{e(p["p"])}</a>' if p["p"] else ""
     if p["f"]: tags = f'<span class="tag star">★ {"Wyróżnione" if L=="pl" else "Featured"}</span>' + tags
     thumb = f'<img class="cthumb" src="/zdjecia/{e(p["img"][0])}" alt="{e(p["n"])}" loading="lazy">' if p["f"] and p["img"] else ""
-    return f"""<article class="card{' feat-on' if p['f'] else ''}" style="--c:{CAT[p['k']]['c']}" data-id="{p['id']}">{thumb}
+    return f"""<article class="card{' feat-on' if p['f'] else ''}" style="--c:{CAT[p['k']]['c']}" data-id="{p['id']}"{(' data-sc="'+' '.join(p['sc'])+'"') if p['sc'] else ''}>{thumb}
   <h3><a href="{url_place(p, L)}">{e(p['n'])}</a></h3>
   <div class="meta"><b>{e(p['s'][0 if L=='pl' else 1])}</b> · {e(p['a'])}{', ' + e(p['t']) if show_town else ''}</div>
   <div class="tags">{tags}</div>
@@ -443,7 +462,7 @@ for L in ("pl", "en"):
         if p["f"] and p["desc"]: rows.insert(0, (("O nas" if L=="pl" else "About"), e(p["desc"])))
         if p["f"] and p["hrs"]: rows.append((("Godziny / zajęcia" if L=="pl" else "Hours / classes"), e(p["hrs"])))
         if p["o"] and L == "pl" and not (p["f"] and p["hrs"]): rows.append((t["note"], e(p["o"])))
-        notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] in ("kid", "school") else [])
+        notes = [t["src"]] + ([t["src_chk"]] if not p["v"] else []) + ([t["approx"]] if p["approx"] else []) + ([t["kids_note"]] if p["k"] in ("kid", "school") else []) + ([CAT_NOTE[p["k"]][0 if L=="pl" else 1]] if p["k"] in CAT_NOTE else [])
         title = f'{p["n"]}, {p["t"]} | Lingomap'
         desc = f'{p["s"][0 if L=="pl" else 1]}. {p["a"]}, {p["t"]}. ' + (t["ok"].capitalize() + "." if p["v"] else "")
         body = f"""<main class="place" data-pid="{p['id']}">
@@ -496,7 +515,7 @@ for L in ("pl", "en"):
         seo_title = (f"{CAT[k]['pl']} mówiący po polsku" if k in ("doc", "den", "law") else f"{CAT[k]['pl']} po polsku") if L == "pl" else \
                     (f"Polish-speaking {CAT[k]['en'].lower()}" if k in ("doc", "den", "law") else f"{CAT[k]['en']} in Polish")
         body = f"""<main class="town"><nav class="crumbs"><a href="{t['home']}">Lingomap</a> › {e(CAT[k][L])}</nav>
-  <h1>{e(h1)}</h1>{('<p class="intro">'+e(intro_txt)+'</p>') if intro_txt else ''}<p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
+  <h1>{e(h1)}</h1>{('<p class="intro">'+e(intro_txt)+'</p>') if intro_txt else ''}<p class="sub">{e(desc)}</p>{('<p class="small">'+t['kids_note']+'</p>') if k in ('kid','school') else ''}{('<p class="catnote">'+e(CAT_NOTE[k][0 if L=='pl' else 1])+'</p>') if k in CAT_NOTE else ''}{sc_filters(k, L, sub)}{('<p class="cta" style="padding:14px 18px">'+INV[k][L]+' <a href="'+FORM_URL+'" target="_blank" rel="noopener">'+('Zgłoś się za darmo →' if L=='pl' else 'Add yourself for free →')+'</a></p>') if k in INV else ''}
   <div class="tgrid"><div>{groups}</div><div class="pmap"><div id="map" class="small-map multi" aria-label="{t['nav_map']}"></div></div></div></main>
 <script id="data" type="application/json">{mapdata(sub, L)}</script>
 <script id="ui" type="application/json">{ui_json(L)}</script>

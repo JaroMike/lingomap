@@ -2039,5 +2039,122 @@
   "end": "2027-01-08",
   "tm": "20:00",
   "added": "2026-12-13"
+ },
+ {
+  "k": "senior",
+  "n": "Chestnut Hill Residence",
+  "s": [
+   "Assisted living i dom opieki",
+   "Assisted living & nursing home"
+  ],
+  "sc": [
+   "al",
+   "nh"
+  ],
+  "a": "338 Chestnut St",
+  "t": "Passaic",
+  "p": "(973) 777-7800",
+  "o": "według A Place for Mom personel mówi po polsku i hiszpańsku – do potwierdzenia telefonicznie",
+  "v": false,
+  "y": 40.86502,
+  "x": -74.13537,
+  "added": "2026-12-14"
+ },
+ {
+  "k": "senior",
+  "n": "Gratitude Home-care of New Jersey",
+  "s": [
+   "Opieka domowa",
+   "Home care"
+  ],
+  "sc": [
+   "home"
+  ],
+  "a": "Biuro w Paramus",
+  "t": "Paramus",
+  "p": "(551) 284-3777",
+  "o": "opieka domowa w hrabstwie Bergen · opiekunki mówiące po polsku i rosyjsku – do potwierdzenia",
+  "q": true,
+  "v": false,
+  "y": 40.94529,
+  "x": -74.07359,
+  "added": "2026-12-14"
+ },
+ {
+  "k": "senior",
+  "n": "Home Instead – Millburn",
+  "s": [
+   "Opieka domowa",
+   "Home care"
+  ],
+  "sc": [
+   "home"
+  ],
+  "a": "Biuro w Millburn",
+  "t": "Millburn",
+  "p": "(973) 379-4910",
+  "o": "obsługuje m.in. Clifton · opiekunki mówiące po polsku i angielsku – do potwierdzenia",
+  "q": true,
+  "v": false,
+  "y": 40.72444,
+  "x": -74.30691,
+  "added": "2026-12-14"
+ },
+ {
+  "k": "senior",
+  "n": "American Polish Care",
+  "s": [
+   "Opieka domowa",
+   "Home care"
+  ],
+  "sc": [
+   "home"
+  ],
+  "a": "310 Lanci Rd",
+  "t": "Maple Shade",
+  "p": "(856) 488-0055",
+  "o": "Region: południe stanu · obsługa po polsku, rosyjsku i angielsku – do potwierdzenia",
+  "v": false,
+  "y": 39.96608,
+  "x": -75.01472,
+  "added": "2026-12-14"
+ },
+ {
+  "k": "senior",
+  "n": "Polish Homecare Service",
+  "s": [
+   "Opieka domowa",
+   "Home care"
+  ],
+  "sc": [
+   "home"
+  ],
+  "a": "12 Jefferson Ave",
+  "t": "New Brunswick",
+  "o": "Region: środek stanu · polski personel – do potwierdzenia",
+  "v": false,
+  "y": 40.50119,
+  "x": -74.46199,
+  "added": "2026-12-14"
+ },
+ {
+  "k": "senior",
+  "n": "Polish Home Service",
+  "s": [
+   "Opieka domowa i towarzystwo dla seniorów",
+   "Home care & companionship for seniors"
+  ],
+  "sc": [
+   "home"
+  ],
+  "a": "176 Java St, Suite 10",
+  "t": "Brooklyn",
+  "st": "NY",
+  "p": "(718) 389-6117",
+  "o": "Greenpoint · języki wg Care.com: polski i angielski – do potwierdzenia",
+  "v": false,
+  "y": 40.73153,
+  "x": -73.95352,
+  "added": "2026-12-14"
  }
 ]
