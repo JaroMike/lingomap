@@ -27,6 +27,7 @@ INV = {
  "nye": {"pl": "Organizujesz polskiego Sylwestra: bal, zabawę z DJ-em albo kolację sylwestrową? Dodaj swoje wydarzenie za darmo.", "en": "Hosting a Polish New Year's Eve party, ball or dinner? Add your event for free."},
  "psy": {"pl": "Jesteś psychologiem, psychoterapeutą albo terapeutą i prowadzisz terapię po polsku? Dodaj swój gabinet za darmo.", "en": "Are you a psychologist, psychotherapist or counselor offering therapy in Polish? Add your practice for free."},
  "senior": {"pl": "Prowadzisz agencję opieki domowej, dom opieki, assisted living, memory care albo dzienne centrum dla seniorów, gdzie personel mówi po polsku? Albo jesteś opiekunką i pracujesz prywatnie? Zgłoś się, przy opiekunkach prywatnych pokazujemy tylko miasto i telefon.", "en": "Run a home care agency, nursing home, assisted living, memory care or adult day care with Polish-speaking staff? Or are you a private caregiver? Add yourself; for private caregivers we only show the town and phone."},
+ "re": {"pl": "Jesteś agentem nieruchomości (realtorem) i obsługujesz klientów po polsku? Pomagasz kupić, sprzedać albo wynająć dom czy mieszkanie? Dodaj się za darmo.", "en": "Are you a real estate agent (realtor) serving clients in Polish? Helping people buy, sell or rent a home? Add yourself for free."},
  "flow": {"pl": "Prowadzisz kwiaciarnię albo robisz bukiety i dekoracje po polsku?", "en": "Run a florist or make arrangements in Polish?"},
 }
 
@@ -61,6 +62,7 @@ CAT = {
  "kid": {"pl": "Zajęcia dla dzieci", "en": "Kids activities", "slug_pl": "zajecia-dla-dzieci", "slug_en": "kids-activities", "c": "#e8cf7f", "schema": "EducationalOrganization"},
  "psy": {"pl": "Psycholodzy i terapeuci", "en": "Psychologists & therapists", "slug_pl": "psycholog-terapeuta", "slug_en": "psychologists-therapists", "c": "#a3c4bc", "schema": "MedicalBusiness"},
  "senior": {"pl": "Opieka nad seniorami", "en": "Senior care", "slug_pl": "opieka-nad-seniorami", "slug_en": "senior-care", "c": "#b7a6c9", "schema": "LocalBusiness"},
+ "re": {"pl": "Agenci nieruchomości", "en": "Real estate agents", "slug_pl": "agenci-nieruchomosci", "slug_en": "real-estate-agents", "c": "#c9a77c", "schema": "RealEstateAgent"},
 }
 # podkategorie (filtry) – pole "sc" w raw.json
 SUBCAT = {"senior": [("home", "Opieka domowa", "Home care"), ("al", "Assisted living", "Assisted living"), ("nh", "Dom opieki", "Nursing home"),
@@ -132,6 +134,8 @@ SEO_INTRO = {
          "Polish-speaking psychologists and therapists near you: psychotherapy for adults, children, couples and families. Hard things are easier to talk about in your own language."),
  "senior": ("Opieka nad seniorami po polsku. Agencje opieki domowej, domy opieki i placówki assisted living, w których personel mówi po polsku. Pomagamy rodzinom znaleźć opiekę dla rodziców i dziadków w ich języku.",
             "Senior care in Polish. Home care agencies, nursing homes and assisted living communities with Polish-speaking staff. Helping families find care for parents and grandparents in their own language."),
+ "re": ("Agenci nieruchomości mówiący po polsku w Twojej okolicy. Kupno, sprzedaż i wynajem domu lub mieszkania – porozmawiasz o tym w swoim języku.",
+        "Polish-speaking real estate agents near you. Buying, selling or renting a home, discussed in Polish."),
  "kid": ("Zajęcia dla dzieci po polsku w Twojej okolicy: taniec, harcerstwo, sport, warsztaty i zajęcia dla całych rodzin.",
          "Kids activities in Polish near you: dance, scouting, sports, workshops and family activities."),
 }
@@ -524,7 +528,7 @@ for L in ("pl", "en"):
         groups = "".join(f'<h2>{e(x)}</h2><div class="list">{"".join(card(p, L, False) for p in sub if p["t"]==x and not p["f"])}</div>' for x in towns if any(p["t"]==x and not p["f"] for p in sub))
         fsub = [p for p in sub if p["f"]]
         if fsub: groups = f'<h2>{"Wyróżnione" if L=="pl" else "Featured"}</h2><div class="list">{"".join(card(p, L) for p in fsub)}</div>' + groups
-        desc = f"{t['places'](len(sub))}: " + ", ".join(sorted({p['t'] for p in sub})) + "."
+        desc = (f"{t['places'](len(sub))}: " + ", ".join(sorted({p['t'] for p in sub})) + ".") if sub else ("Na razie nie ma tu jeszcze wpisów – bądź pierwszy!" if L == "pl" else "No listings yet – be the first!")
         intro_txt = SEO_INTRO.get(k, ("", ""))[0 if L == "pl" else 1]
         meta_desc = (intro_txt + " " + desc).strip() if intro_txt else desc
         seo_title = (f"{CAT[k]['pl']} mówiący po polsku" if k in ("doc", "den", "law") else f"{CAT[k]['pl']} po polsku") if L == "pl" else \
