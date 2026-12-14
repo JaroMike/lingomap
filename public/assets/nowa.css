@@ -241,3 +241,17 @@ body.nw::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none
  background:linear-gradient(rgba(254,252,249,.72),rgba(254,252,249,.72)),url(https://images.unsplash.com/photo-1760822400631-60ace12d6e87?w=2000&q=70&auto=format) center/cover no-repeat,#FEFCF9}
 @media (max-width:700px){body.nw::before{background:linear-gradient(rgba(254,252,249,.74),rgba(254,252,249,.74)),url(https://images.unsplash.com/photo-1760822400631-60ace12d6e87?w=900&q=65&auto=format) center/cover no-repeat,#FEFCF9}}
 .sand{background:rgba(243,235,223,.70)}
+/* Polecamy – lżejsze, mniejsze karty w jednej linii (Magda 14.12: poprzednie za duże i za ciężkie) */
+.frow{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 14px;scrollbar-width:thin}
+.frow .fcard{flex:0 0 260px;scroll-snap-align:start;gap:8px;background:#fff;border:1.5px solid var(--terra);border-radius:18px;padding:18px 18px 16px;box-shadow:0 6px 16px rgba(96,64,40,.08)}
+.frow .fcard::after{display:none}
+.frow .fcard:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(96,64,40,.12)}
+.frow .fcard b{font-size:21px;line-height:1.15}
+.frow .fstar{font-size:10px;padding:4px 10px;letter-spacing:.1em}
+.frow .fk{font-size:10.5px}
+.frow .fs{font-size:13.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.frow .fa{font-size:12.5px}
+.frow .ftel{font-size:13px;padding:6px 12px;min-height:36px}
+.frow .fgo{font-size:13.5px}
+.featsec{padding-top:56px;padding-bottom:64px}
+@media (max-width:700px){.frow .fcard{flex-basis:78%}.frow .fcard{padding:16px}.frow .fcard b{font-size:20px}}

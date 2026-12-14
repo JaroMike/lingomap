@@ -758,7 +758,7 @@ def n_home():
 </section>
 <section class="wrap featsec">
   <div class="shead" style="margin-bottom:36px"><div><p class="kick" style="margin-bottom:10px">Wyróżnione</p><h2 class="h2">Polecamy</h2></div><a class="more" href="/nowa/mapa/">Wszystkie miejsca →</a></div>
-  <div class="g3" id="featgrid"></div>
+  <div class="frow" id="featgrid" aria-label="Wyróżnione firmy"></div>
 </section>
 <section class="sand"><div class="wrap row2">
   <div><h2 class="h2">Tablica</h2><p class="bdesc">Promocje, wolne terminy i nowości od polskich usług z okolicy.</p><a class="pill" href="{POST_FORM_URL}" target="_blank" rel="noopener">Dodaj swój post</a>
