@@ -1,5 +1,9 @@
 /assets/*
-  Cache-Control: public, max-age=300
+  Cache-Control: public, max-age=2592000
+/zdjecia/*
+  Cache-Control: public, max-age=604800
+/posts/*
+  Cache-Control: public, max-age=604800
 /social/*
   Access-Control-Allow-Origin: *
 /sw.js

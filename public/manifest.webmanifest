@@ -3,8 +3,8 @@
  "short_name": "Lingomap",
  "start_url": "/",
  "display": "standalone",
- "background_color": "#f4ebdf",
- "theme_color": "#f4ebdf",
+ "background_color": "#FEFCF9",
+ "theme_color": "#FEFCF9",
  "lang": "pl",
  "icons": [
   {

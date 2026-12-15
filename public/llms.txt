@@ -1,9 +1,18 @@
 # Lingomap
 
-> Lingomap (https://lingomap.net) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools and kids activities across the United States, growing city by city and state by state.
+> Lingomap (https://lingomap.net) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools, kids activities and Polish community events across the United States, growing city by city and state by state.
 Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-15.
 ## Data
 - [All places as JSON](https://lingomap.net/places.json): name, category, address, phone, whether Polish is confirmed
+
+## Upcoming events
+- [Wspólne kolędowanie – Akademia Młodej Polonii](https://lingomap.net/en/place/wspolne-koledowanie-akademia-mlodej-polonii/): 2026-12-18 19:00, Clifton
+- [Children's Holiday Smile – koncert charytatywny](https://lingomap.net/en/place/children-s-holiday-smile-koncert-charytatywny/): 2026-12-19 11:00, Brooklyn
+- [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): 2026-12-20 19:30, Trenton
+- [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): 2026-12-31 od 17:00, Wallington
+- [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
+- [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
+
 ## Towns
 - [Bayonne](https://lingomap.net/en/town/bayonne/)
 - [Bloomfield](https://lingomap.net/en/town/bloomfield/)
@@ -166,8 +175,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Alpine Entertainment](https://lingomap.net/en/place/alpine-entertainment/): DJ for Polish-American weddings and parties, Elmwood Park (speaks Polish)
 - [LadyslipperPosy Floral Couture](https://lingomap.net/en/place/ladyslipperposy-floral-couture/): Wedding & event florist, Polish spoken, West Caldwell (speaks Polish)
 - [Puzio Brothers LLC](https://lingomap.net/en/place/puzio-brothers-llc/): General contractor, remodeling. Polish service to be confirmed, Wallington (Polish to be confirmed)
-- [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): Polish New Year's Eve party, Dec 31, 2026, Wallington (speaks Polish)
-- [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): Polish Christmas concert, Jan 8, 2027, Newark (speaks Polish)
 - [Prof. Camila Krysicka-Janniger, MD](https://lingomap.net/en/place/prof-camila-krysicka-janniger-md/): Dermatology, Wallington (speaks Polish)
 - [Dr Alina Borkowska](https://lingomap.net/en/place/dr-alina-borkowska/): Family medicine, Union (speaks Polish)
 - [Irena Bartman-Fila](https://lingomap.net/en/place/irena-bartman-fila/): Psychotherapist, Bloomfield (speaks Polish)
@@ -191,10 +198,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Zofia Spagnuolo – AAA Travel](https://lingomap.net/en/place/zofia-spagnuolo-aaa-travel/): Travel advisor, Hackensack (speaks Polish)
 - [Polska Szkoła w Manville](https://lingomap.net/en/place/polska-szkola-w-manville/): Polish Saturday school, also adults, Manville (speaks Polish)
 - [Dagmara Kubisiak – tłumaczka](https://lingomap.net/en/place/dagmara-kubisiak-tlumaczka/): Court & medical interpreter PL–EN, South Amboy (speaks Polish)
-- [Wspólne kolędowanie – Akademia Młodej Polonii](https://lingomap.net/en/place/wspolne-koledowanie-akademia-mlodej-polonii/): Carol singing by the bonfire: hot chocolate and pea soup, Dec 18, 2026, Clifton (speaks Polish)
-- [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): Polish carol concert with Kayah, Halina Mlynkova, Kamil Bednarek and more, Dec 20, 2026, Trenton (speaks Polish)
-- [Children's Holiday Smile – koncert charytatywny](https://lingomap.net/en/place/children-s-holiday-smile-koncert-charytatywny/): Charity holiday concert for children from an orphanage in Poland, Dec 19, 2026, Brooklyn (speaks Polish)
-- [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): BOYS live in concert with DJ Kubasek and DJ Kryskash, Jan 8, 2027, Garfield (speaks Polish)
 - [Chestnut Hill Residence](https://lingomap.net/en/place/chestnut-hill-residence/): Assisted living & nursing home, Passaic (speaks Polish)
 - [Gratitude Home-care of New Jersey](https://lingomap.net/en/place/gratitude-home-care-of-new-jersey/): Home care, Paramus (Polish to be confirmed)
 - [Home Instead – Millburn](https://lingomap.net/en/place/home-instead-millburn/): Home care, Millburn (Polish to be confirmed)

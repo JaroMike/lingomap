@@ -1,3 +1,4 @@
+window.lmLoad=function(srcs){return srcs.reduce(function(p,s){return p.then(function(){return new Promise(function(ok,no){if(document.querySelector('script[data-src="'+s+'"]'))return ok();var x=document.createElement('script');x.src=s;x.dataset.src=s;x.onload=ok;x.onerror=no;document.head.appendChild(x)})})},Promise.resolve())};
 function leadBold(t){var m=[' – ',' - ','. '];for(var k=0;k<m.length;k++){var i=t.indexOf(m[k]);if(i>0&&i<=70)return '<b>'+t.slice(0,i)+'</b>'+t.slice(i)}return t}
 (()=>{
 'use strict';
@@ -15,7 +16,11 @@ document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.clos
  if(t.classList.contains('js-share')){navigator.share&&navigator.share({title,text:title,url}).catch(()=>{});return}
  const done=()=>{const o=t.textContent;t.textContent=t.dataset.done;setTimeout(()=>t.textContent=o,2000)};
  if(navigator.clipboard)navigator.clipboard.writeText(url).then(done).catch(()=>{});});
-const el=document.getElementById('map');if(!el||!window.L)return;
+const el=document.getElementById('map');if(!el)return;
+const css=h=>{if(document.querySelector('link[href="'+h+'"]'))return;const l=document.createElement('link');l.rel='stylesheet';l.href=h;document.head.appendChild(l)};
+const go=()=>{css('/assets/leaflet.css');css('/assets/maplibre-gl.css');window.lmLoad(['/assets/leaflet.js','/assets/maplibre-gl.js','/assets/leaflet-maplibre-gl.js']).then(mapInit).catch(()=>{})};
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){io.disconnect();go()}},{rootMargin:'300px'});io.observe(el)}else go();
+function mapInit(){
 const pinSvg=c=>`<svg class="pin" viewBox="0 0 28 36" aria-hidden="true"><path d="M14 35C6 24 2 18 2 13a12 12 0 1 1 24 0c0 5-4 11-12 22z" fill="${c}" stroke="#8c6a35" stroke-width="1.6"/><circle cx="14" cy="13" r="4.5" fill="#fff"/></svg>`;
 const icon=c=>L.divIcon({className:'',html:pinSvg(c),iconSize:[28,36],iconAnchor:[14,35],popupAnchor:[0,-30]});
 const dot=c=>L.divIcon({className:'',html:pinSvg(c).replace('class="pin"','class="pin sm"'),iconSize:[15,19],iconAnchor:[7.5,18],popupAnchor:[0,-16]});
@@ -97,6 +102,7 @@ document.getElementById('only').addEventListener('change',e=>{only=e.target.chec
 q.addEventListener('input',()=>{txt=q.value.trim().toLowerCase();apply()});
 document.getElementById('list').addEventListener('mouseover',e=>{const c=e.target.closest('.card');if(c&&mk[c.dataset.id]&&window.innerWidth>=960&&(!grp.getVisibleParent||grp.getVisibleParent(mk[c.dataset.id])===mk[c.dataset.id]))mk[c.dataset.id].openPopup()});
 apply();
+}
 })();
 
 /* karuzela tablicy (v6) */

@@ -1,0 +1,28 @@
+# Codzienna przebudowa strony: „W ten weekend”, minione wydarzenia i wyróżnienia aktualizują się same,
+# nawet gdy nikt nic nie wgrywa. Push na main = Cloudflare wgrywa stronę.
+name: Daily rebuild
+on:
+  schedule:
+    - cron: "7 9 * * *"   # ok. 4:07 rano czasu NJ
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/New_York
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        run: |
+          cd src && python3 build.py && rm -rf ../public && mv dist ../public
+      - name: Commit and push
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name="lingomap-bot" -c user.email="actions@users.noreply.github.com" commit -m "Codzienna przebudowa strony"
+          git push
