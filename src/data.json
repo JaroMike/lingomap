@@ -348,6 +348,43 @@
   ]
  },
  {
+  "id": "terapia-rozwoju-dziecka-i-autyzmu-dir-floortime",
+  "k": "psy",
+  "n": "Terapia rozwoju dziecka i autyzmu (DIR Floortime)",
+  "s": [
+   "Terapia rozwojowa dla dzieci w spektrum autyzmu (2–8 lat), w domu dziecka",
+   "Developmental therapy for children on the autism spectrum (ages 2–8), at home"
+  ],
+  "a": "Dojazd do klienta (Bergen County)",
+  "t": "Lyndhurst",
+  "p": "(347) 509-6534",
+  "w": "https://www.dirdirectory.com/united-states/lyndhurst/dirfloortime-practitioner/anna-obrycki",
+  "ig": "",
+  "o": "obsługa po polsku i angielsku · sesje w domu dziecka, Bergen County · zgłoszenie od właściciela",
+  "v": true,
+  "lat": 40.8123,
+  "lng": -74.1247,
+  "approx": true,
+  "f": true,
+  "fd": "2027-03-14",
+  "desc": "Indywidualna terapia rozwojowa metodą DIR Floortime dla dzieci w spektrum autyzmu oraz z wyzwaniami rozwojowymi i komunikacyjnymi (wiek 2–8 lat). Sesje oparte na zabawie, relacji i regulacji emocjonalnej (po polsku i po angielsku), prowadzone bezpośrednio w domu dziecka (dojazd do klienta na terenie Bergen County).",
+  "hrs": "",
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-15",
+  "eng": false,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
+ },
+ {
   "id": "dr-michal-dusza",
   "k": "doc",
   "n": "Dr Michał Dusza",
@@ -4463,6 +4500,80 @@
   "sc": [
    "home"
   ],
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
+ },
+ {
+  "id": "anna-obrycki-agentka-nieruchomosci-united-real-estate",
+  "k": "re",
+  "n": "Anna Obrycki – agentka nieruchomości (United Real Estate)",
+  "s": [
+   "Kupno, sprzedaż i wynajem domów i mieszkań",
+   "Buying, selling and renting homes"
+  ],
+  "a": "18-19 River Rd, Ste B",
+  "t": "Fair Lawn",
+  "p": "(917) 558-2850",
+  "w": "",
+  "ig": "",
+  "o": "obsługa po polsku i angielsku · biuro: (888) 501-6953 · North Jersey, m.in. Lyndhurst, Fair Lawn, Rutherford, Clifton · zgłoszenie od właściciela",
+  "v": true,
+  "lat": 40.9377,
+  "lng": -74.1367,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-15",
+  "eng": false,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl",
+   "en"
+  ]
+ },
+ {
+  "id": "mauro-psychology-dr-sabina-mauro-psyd",
+  "k": "psy",
+  "n": "Mauro Psychology – dr Sabina Mauro, PsyD",
+  "s": [
+   "Psycholog dla dorosłych: PTSD, trauma, lęki, depresja; także online",
+   "Psychologist for adults: PTSD, trauma, anxiety, depression; also online"
+  ],
+  "a": "301 Oxford Valley Rd, Suite 1803",
+  "t": "Yardley",
+  "p": "(215) 867-6006",
+  "w": "https://www.mauropsychology.com",
+  "ig": "",
+  "o": "obsługa po polsku i angielsku · tylko dorośli · wizyty po wcześniejszym umówieniu, także online · ewaluacje psychologiczne do spraw imigracyjnych · zgłoszenie od właściciela",
+  "v": true,
+  "lat": 40.2077,
+  "lng": -74.8674,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-15",
+  "eng": false,
+  "st": "PA",
+  "sc": [],
   "lic": "",
   "lang": [
    "pl",

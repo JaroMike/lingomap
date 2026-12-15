@@ -15,6 +15,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [East Brunswick](https://lingomap.net/en/town/east-brunswick/)
 - [Elizabeth](https://lingomap.net/en/town/elizabeth/)
 - [Elmwood Park](https://lingomap.net/en/town/elmwood-park/)
+- [Fair Lawn](https://lingomap.net/en/town/fair-lawn/)
 - [Garfield](https://lingomap.net/en/town/garfield/)
 - [Hackensack](https://lingomap.net/en/town/hackensack/)
 - [Harrison](https://lingomap.net/en/town/harrison/)
@@ -42,6 +43,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
 - [West Caldwell](https://lingomap.net/en/town/west-caldwell/)
+- [Yardley](https://lingomap.net/en/town/yardley/)
 - [Z dojazdem](https://lingomap.net/en/town/z-dojazdem/)
 
 ## Categories
@@ -71,6 +73,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Preschools & daycare](https://lingomap.net/en/category/preschools/)
 - [Psychologists & therapists](https://lingomap.net/en/category/psychologists-therapists/)
 - [Senior care](https://lingomap.net/en/category/senior-care/)
+- [Real estate agents](https://lingomap.net/en/category/real-estate-agents/)
 
 ## Places
 - [Evolution European Beauty Salon](https://lingomap.net/en/place/evolution-european-beauty-salon/): Hair & beauty salon, Garfield (speaks Polish)
@@ -82,6 +85,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Anna's Custom Designs](https://lingomap.net/en/place/anna-s-custom-designs/): Window treatments & alterations, Clifton (speaks Polish)
 - [TheraPhysical – Garfield](https://lingomap.net/en/place/theraphysical-garfield/): Physical & occupational therapy for kids and adults, Garfield (speaks Polish)
 - [Dr Nicole Czajka – ortodontka (Mountainside Family Dental)](https://lingomap.net/en/place/dr-nicole-czajka-ortodontka-mountainside-family-dental/): Orthodontics for kids and adults: braces, expanders, clear aligners, Mountainside (speaks Polish)
+- [Terapia rozwoju dziecka i autyzmu (DIR Floortime)](https://lingomap.net/en/place/terapia-rozwoju-dziecka-i-autyzmu-dir-floortime/): Developmental therapy for children on the autism spectrum (ages 2–8), at home, Lyndhurst (speaks Polish)
 - [Dr Michał Dusza](https://lingomap.net/en/place/dr-michal-dusza/): Family medicine, Clifton (speaks Polish)
 - [Urszula Poweska](https://lingomap.net/en/place/urszula-poweska/): Clifton Wallington Medical Group, Clifton (speaks Polish)
 - [Dr Ewa Czyzewski](https://lingomap.net/en/place/dr-ewa-czyzewski/): Internal medicine, Clifton (speaks Polish)
@@ -197,3 +201,5 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [American Polish Care](https://lingomap.net/en/place/american-polish-care/): Home care, Maple Shade (speaks Polish)
 - [Polish Homecare Service](https://lingomap.net/en/place/polish-homecare-service/): Home care, New Brunswick (Polish to be confirmed)
 - [Polish Home Service](https://lingomap.net/en/place/polish-home-service/): Home care & companionship for seniors, Brooklyn (speaks Polish)
+- [Anna Obrycki – agentka nieruchomości (United Real Estate)](https://lingomap.net/en/place/anna-obrycki-agentka-nieruchomosci-united-real-estate/): Buying, selling and renting homes, Fair Lawn (speaks Polish)
+- [Mauro Psychology – dr Sabina Mauro, PsyD](https://lingomap.net/en/place/mauro-psychology-dr-sabina-mauro-psyd/): Psychologist for adults: PTSD, trauma, anxiety, depression; also online, Yardley (speaks Polish)

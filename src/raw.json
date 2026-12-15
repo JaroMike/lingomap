@@ -2517,5 +2517,72 @@
    "pl",
    "en"
   ]
+ },
+ {
+  "k": "psy",
+  "n": "Terapia rozwoju dziecka i autyzmu (DIR Floortime)",
+  "s": [
+   "Terapia rozwojowa dla dzieci w spektrum autyzmu (2–8 lat), w domu dziecka",
+   "Developmental therapy for children on the autism spectrum (ages 2–8), at home"
+  ],
+  "a": "Dojazd do klienta (Bergen County)",
+  "t": "Lyndhurst",
+  "p": "(347) 509-6534",
+  "w": "https://www.dirdirectory.com/united-states/lyndhurst/dirfloortime-practitioner/anna-obrycki",
+  "v": true,
+  "q": true,
+  "y": 40.8123,
+  "x": -74.1247,
+  "f": "2027-03-14",
+  "o": "obsługa po polsku i angielsku · sesje w domu dziecka, Bergen County · zgłoszenie od właściciela",
+  "hrs": "",
+  "desc": "Indywidualna terapia rozwojowa metodą DIR Floortime dla dzieci w spektrum autyzmu oraz z wyzwaniami rozwojowymi i komunikacyjnymi (wiek 2–8 lat). Sesje oparte na zabawie, relacji i regulacji emocjonalnej (po polsku i po angielsku), prowadzone bezpośrednio w domu dziecka (dojazd do klienta na terenie Bergen County).",
+  "added": "2026-12-15",
+  "lang": [
+   "pl",
+   "en"
+  ]
+ },
+ {
+  "k": "re",
+  "n": "Anna Obrycki – agentka nieruchomości (United Real Estate)",
+  "s": [
+   "Kupno, sprzedaż i wynajem domów i mieszkań",
+   "Buying, selling and renting homes"
+  ],
+  "a": "18-19 River Rd, Ste B",
+  "t": "Fair Lawn",
+  "p": "(917) 558-2850",
+  "v": true,
+  "y": 40.9377,
+  "x": -74.1367,
+  "o": "obsługa po polsku i angielsku · biuro: (888) 501-6953 · North Jersey, m.in. Lyndhurst, Fair Lawn, Rutherford, Clifton · zgłoszenie od właściciela",
+  "added": "2026-12-15",
+  "lang": [
+   "pl",
+   "en"
+  ]
+ },
+ {
+  "k": "psy",
+  "n": "Mauro Psychology – dr Sabina Mauro, PsyD",
+  "s": [
+   "Psycholog dla dorosłych: PTSD, trauma, lęki, depresja; także online",
+   "Psychologist for adults: PTSD, trauma, anxiety, depression; also online"
+  ],
+  "a": "301 Oxford Valley Rd, Suite 1803",
+  "t": "Yardley",
+  "st": "PA",
+  "p": "(215) 867-6006",
+  "w": "https://www.mauropsychology.com",
+  "v": true,
+  "y": 40.2077,
+  "x": -74.8674,
+  "o": "obsługa po polsku i angielsku · tylko dorośli · wizyty po wcześniejszym umówieniu, także online · ewaluacje psychologiczne do spraw imigracyjnych · zgłoszenie od właściciela",
+  "added": "2026-12-15",
+  "lang": [
+   "pl",
+   "en"
+  ]
  }
 ]

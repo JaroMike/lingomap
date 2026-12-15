@@ -121,6 +121,19 @@
    "url_en": "https://lingomap.net/en/place/dr-nicole-czajka-ortodontka-mountainside-family-dental/"
   },
   {
+   "name": "Terapia rozwoju dziecka i autyzmu (DIR Floortime)",
+   "category": "Psychologists & therapists",
+   "address": "Dojazd do klienta (Bergen County)",
+   "town": "Lyndhurst",
+   "state": "NJ",
+   "phone": "(347) 509-6534",
+   "website": "https://www.dirdirectory.com/united-states/lyndhurst/dirfloortime-practitioner/anna-obrycki",
+   "polish_confirmed": true,
+   "pin_approximate": true,
+   "url_pl": "https://lingomap.net/miejsce/terapia-rozwoju-dziecka-i-autyzmu-dir-floortime/",
+   "url_en": "https://lingomap.net/en/place/terapia-rozwoju-dziecka-i-autyzmu-dir-floortime/"
+  },
+  {
    "name": "Dr Michał Dusza",
    "category": "Doctors",
    "address": "1033 Clifton Ave",
@@ -1614,6 +1627,32 @@
    "pin_approximate": true,
    "url_pl": "https://lingomap.net/miejsce/polish-home-service/",
    "url_en": "https://lingomap.net/en/place/polish-home-service/"
+  },
+  {
+   "name": "Anna Obrycki – agentka nieruchomości (United Real Estate)",
+   "category": "Real estate agents",
+   "address": "18-19 River Rd, Ste B",
+   "town": "Fair Lawn",
+   "state": "NJ",
+   "phone": "(917) 558-2850",
+   "website": null,
+   "polish_confirmed": true,
+   "pin_approximate": false,
+   "url_pl": "https://lingomap.net/miejsce/anna-obrycki-agentka-nieruchomosci-united-real-estate/",
+   "url_en": "https://lingomap.net/en/place/anna-obrycki-agentka-nieruchomosci-united-real-estate/"
+  },
+  {
+   "name": "Mauro Psychology – dr Sabina Mauro, PsyD",
+   "category": "Psychologists & therapists",
+   "address": "301 Oxford Valley Rd, Suite 1803",
+   "town": "Yardley",
+   "state": "PA",
+   "phone": "(215) 867-6006",
+   "website": "https://www.mauropsychology.com",
+   "polish_confirmed": true,
+   "pin_approximate": false,
+   "url_pl": "https://lingomap.net/miejsce/mauro-psychology-dr-sabina-mauro-psyd/",
+   "url_en": "https://lingomap.net/en/place/mauro-psychology-dr-sabina-mauro-psyd/"
   }
  ]
 }
