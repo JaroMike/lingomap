@@ -17,6 +17,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
 - [Bal charytatywny – Akademia Młodej Polonii](https://lingomap.net/en/place/bal-charytatywny-akademia-mlodej-polonii/): 2027-01-30, Moonachie
+- [Bal Walentynkowy „Winter Wonderland” – Polska Szkoła im. św. Faustyny](https://lingomap.net/en/place/bal-walentynkowy-winter-wonderland-polska-szkola-im-sw-faustyny/): 2027-01-30 19:30, Howard Beach
 
 ## Towns
 - [Bayonne](https://lingomap.net/en/town/bayonne/)
@@ -33,6 +34,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Garfield](https://lingomap.net/en/town/garfield/)
 - [Hackensack](https://lingomap.net/en/town/hackensack/)
 - [Harrison](https://lingomap.net/en/town/harrison/)
+- [Howard Beach](https://lingomap.net/en/town/howard-beach/)
 - [Keyport](https://lingomap.net/en/town/keyport/)
 - [Linden](https://lingomap.net/en/town/linden/)
 - [Lyndhurst](https://lingomap.net/en/town/lyndhurst/)
