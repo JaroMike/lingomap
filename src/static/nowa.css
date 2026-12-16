@@ -51,7 +51,7 @@ body.nw{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 var(--sans)
 .sbox{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:8px 8px 8px 24px;box-shadow:0 2px 4px rgba(96,64,40,.05),0 18px 40px rgba(96,64,40,.10);max-width:520px}
 .sbox input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:16px;background:transparent;color:var(--txt)}
 .stats{margin:18px 0 0;font-size:14px;color:var(--mute)}
-.archmap{display:block;position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.6;background:var(--beige);box-shadow:0 30px 60px rgba(96,64,40,.14)}
+.archmap{display:block;position:relative;border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:4/4.6;background:var(--beige);box-shadow:0 30px 60px rgba(96,64,40,.14)}
 .archmap #mini{position:absolute;inset:0}
 .archmap .ov{position:absolute;inset:0;z-index:2}
 .archmap .tag2{position:absolute;left:24px;bottom:24px;z-index:3;display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:999px;padding:12px 18px;font-size:14px;font-weight:600;color:var(--head);box-shadow:0 10px 24px rgba(96,64,40,.14)}

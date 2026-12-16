@@ -227,15 +227,16 @@ def where(p):
 
 def slugify_path(s): return s
 
-# ---------- wspólne: kategorie widoczne (decyzja 3B: < 3 wpisy = poza stroną główną i poza Google) ----------
+# ---------- wspólne: Magda 16.12 – wszystkie kategorie z wpisami wracają na stronę główną i do Google; miasta z < 3 wpisami nadal noindex ----------
 CNT = {k: sum(1 for p in places if p["k"] == k) for k in CAT}
 MIN_INDEX = 3
+CAT_MIN = 1
 TCNT = {x: sum(1 for p in places if p["t"] == x) for x in towns}
 
 # ---------- nawigacja ----------
 NAV = {
- "pl": [("Wydarzenia", "/#wydarzenia"), ("Kategorie", "/#kategorie"), ("Mapa", "/mapa/"), ("Miasta", "/miasta/"), ("Tablica", "/tablica/"), ("Dla firm", "/dla-firm/")],
- "en": [("Events", "/en/#events"), ("Categories", "/en/#categories"), ("Map", "/en/map/"), ("Towns", "/en/towns/"), ("Board", "/en/board/"), ("For businesses", "/en/for-business/")],
+ "pl": [("Wydarzenia", "/#wydarzenia"), ("Kategorie", "/#kategorie"), ("Mapa", "/mapa/"), ("Miasta", "/miasta/"), ("Dla firm", "/dla-firm/")],
+ "en": [("Events", "/en/#events"), ("Categories", "/en/#categories"), ("Map", "/en/map/"), ("Towns", "/en/towns/"), ("For businesses", "/en/for-business/")],
 }
 ABOUT = {"pl": "/o-nas/", "en": "/en/about/"}
 MAPU = {"pl": "/mapa/", "en": "/en/map/"}
@@ -511,7 +512,7 @@ def n_home(L):
           for p in places if p["d"] or p["wk"]]
     feat = [{"n": p["n"], "k": CAT[p["k"]][L], "t": p["t"], "u": url_place(p, L), "s": p["s"][0 if L == "pl" else 1], "a": where(p), "p": p["p"], "v": p["v"]} for p in places if p["f"]]
     mini = [[p["lng"], p["lat"], bool(p["f"])] for p in places]
-    vis = [k for k in CAT if CNT[k] >= MIN_INDEX]
+    vis = [k for k in CAT if CNT[k] >= CAT_MIN]
     cats = "".join(f'<a href="{url_cat(k, L)}"><span class="cc">{n_svg(NI[k])}</span><span>{e(CAT[k][L])}</span></a>' for k in NCATS)
     allc = "".join(f'<a href="{url_cat(k, L)}">{e(CAT[k][L])}<small>{CNT[k]}</small></a>' for k in vis)
     posts = ""
@@ -725,7 +726,7 @@ for L in ("pl", "en"):
   <div class="tgrid"><div>{groups}</div><div class="pmap">{'<div id="map" class="small-map multi" aria-label="'+t['nav_map']+'"></div>' if sub else ''}</div></div></main>
 <script id="data" type="application/json">{mapdata(sub, L)}</script>
 <script id="ui" type="application/json">{ui_json(L)}</script>"""
-        thin = len(sub) < MIN_INDEX
+        thin = len(sub) < CAT_MIN
         write(u, page(L, f"{seo_title} | Lingomap", meta_desc, u, body, url_cat(k, O), noindex=thin,
                       json_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": seo_title, "itemListElement": [{"@type": "ListItem", "position": i+1, "url": SITE + url_place(p, L), "name": p["n"]} for i, p in enumerate(sub)]}, cld]))
         if not thin: sm(u)
@@ -764,12 +765,12 @@ for L in ("pl", "en"):
     write(u, page(L, ("Dla firm – dodaj firmę za darmo" if L=="pl" else "For businesses – get listed for free") + " | Lingomap", ("Dodaj swoją firmę na Lingomap za darmo. Pierwsze 10 firm dostaje 3 miesiące Wyróżnienia gratis." if L=="pl" else "List your business on Lingomap for free. The first 10 businesses get 3 months of Featured listing."), u, body, url_biz(O)))
     sm(u)
 
-    # O nas / Kontakt / Prywatność (decyzja 8B: anonimowo)
+    # O nas / Kontakt / Prywatność (decyzja 8A, 16.12: podpisane „Magda”)
     u = ABOUT[L]
     if L == "pl":
         body = f"""<main class="wrap about">
 <h1>O nas</h1>
-<p class="lead">Lingomap prowadzi mama z okolicy. Chcemy, żeby polskie usługi, zajęcia dla dzieci i wydarzenia były w jednym miejscu i łatwo było je znaleźć – po polsku.</p>
+<p class="lead">Lingomap prowadzi Magda, mama z okolicy. Chcemy, żeby polskie usługi, zajęcia dla dzieci i wydarzenia były w jednym miejscu i łatwo było je znaleźć – po polsku.</p>
 <h2>Jak dodajemy miejsca</h2>
 <ul><li>Miejsce trafia na mapę, gdy w publicznym źródle jest informacja o obsłudze po polsku albo gdy zgłosi je sam właściciel.</li>
 <li>„Mówi po polsku” pokazujemy tylko wtedy, gdy jest to potwierdzone. Inne wpisy mają oznaczenie „do potwierdzenia”.</li>
@@ -789,7 +790,7 @@ for L in ("pl", "en"):
     else:
         body = f"""<main class="wrap about">
 <h1>About us</h1>
-<p class="lead">Lingomap is run by a local mom. We want Polish-speaking services, kids activities and events to be in one place and easy to find.</p>
+<p class="lead">Lingomap is run by Magda, a local mom. We want Polish-speaking services, kids activities and events to be in one place and easy to find.</p>
 <h2>How we add places</h2>
 <ul><li>A place is added when a public source shows it serves clients in Polish, or when the owner submits it.</li>
 <li>“Speaks Polish” is shown only when it is confirmed. Other listings are marked “to be confirmed”.</li>
