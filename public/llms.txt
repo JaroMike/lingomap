@@ -16,6 +16,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): 2026-12-31 od 17:00, Wallington
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
+- [Bal charytatywny – Akademia Młodej Polonii](https://lingomap.net/en/place/bal-charytatywny-akademia-mlodej-polonii/): 2027-01-30, Moonachie
 
 ## Towns
 - [Bayonne](https://lingomap.net/en/town/bayonne/)
@@ -39,6 +40,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Manalapan](https://lingomap.net/en/town/manalapan/)
 - [Manville](https://lingomap.net/en/town/manville/)
 - [Maple Shade](https://lingomap.net/en/town/maple-shade/)
+- [Moonachie](https://lingomap.net/en/town/moonachie/)
 - [Mountainside](https://lingomap.net/en/town/mountainside/)
 - [New Brunswick](https://lingomap.net/en/town/new-brunswick/)
 - [Newark](https://lingomap.net/en/town/newark/)
