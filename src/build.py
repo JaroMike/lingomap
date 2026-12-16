@@ -453,7 +453,9 @@ MT = {"pl": {"h": "Market", "path": "/market/", "sub": "Rzeczy robione przez Pol
              "inv2t": "Jak to działa?", "inv2": "1. Wypełniasz krótki formularz. 2. Sprawdzamy ogłoszenie. 3. Produkt jest na stronie przez 30 dni, potem możesz dodać go znowu.",
              "food": "Sprzedajesz jedzenie robione w domu? Sprawdź przepisy swojego stanu (cottage food).",
              "page_d": "Market Lingomap: torty, rękodzieło, dekoracje i inne rzeczy robione przez Polki z Twojej okolicy. Kupuj prosto od sprzedającej.",
-             "ban": "Polki z okolicy sprzedają swoje wyroby: torty, rękodzieło, dekoracje"},
+             "ban": "Polki z okolicy sprzedają swoje wyroby: torty, rękodzieło, dekoracje",
+             "hk": "Nowość · Market", "hh": "Robisz coś sama? Sprzedawaj tutaj.", "hsee": "Zobacz Market →",
+             "hd": "Torty, rękodzieło, świece, ubranka, dekoracje. Dodaj zdjęcie, cenę i kontakt, a Twój produkt zobaczą Polki z okolicy. Dodanie jest darmowe i zajmuje 2 minuty. Kupujące piszą prosto do Ciebie."},
       "en": {"h": "Market", "path": "/en/market/", "sub": "Things made by local Polish women: cakes, handmade goods, decor, kids clothing. You buy straight from the maker.",
              "add": "Add your product for free →", "all": "All", "call": "Call", "msg": "Message ↗", "who": "About the seller →", "new": "New in the Market", "whole": "See the whole Market →",
              "note": "Lingomap only connects buyers and sellers. Payment and pickup are arranged directly with the seller.",
@@ -461,7 +463,9 @@ MT = {"pl": {"h": "Market", "path": "/market/", "sub": "Rzeczy robione przez Pol
              "inv2t": "How does it work?", "inv2": "1. Fill in a short form. 2. We review the listing. 3. Your product stays on the site for 30 days, then you can add it again.",
              "food": "Selling home-made food? Check your state's cottage food rules.",
              "page_d": "Lingomap Market: cakes, handmade goods, decor and more made by Polish women near you. Buy straight from the seller.",
-             "ban": "Local Polish women sell what they make: cakes, handmade goods, decor"}}
+             "ban": "Local Polish women sell what they make: cakes, handmade goods, decor",
+             "hk": "New · Market", "hh": "Make something yourself? Sell it here.", "hsee": "See the Market →",
+             "hd": "Cakes, handmade goods, candles, kids clothing, decor. Add a photo, a price and your contact, and local Polish women will see your product. Listing is free and takes 2 minutes. Buyers message you directly."}}
 MICON = "M6 8h12l-1 12H7L6 8zM9 8V6a3 3 0 0 1 6 0v2"
 SELLERS = {L: {p["n"].strip().lower(): url_place(p, L) for p in places if not p["d"]} for L in ("pl", "en")}
 
@@ -634,8 +638,11 @@ def n_home(L):
   <h2 class="h2">{h['sq']}</h2>
   <div class="cats">{cats}</div>
   <details class="allcats"><summary>{h['allcat']} ({len(vis)}) →</summary><div class="chipsn">{allc}</div></details>
-  <a class="xbanner mban" href="{MT[L]['path']}"><span>{n_svg(MICON, 26)}</span><b>Market</b><em>{MT[L]['ban']}</em><i>→</i></a>
 </section>
+<section class="wrap mhome"><div class="mhbox">
+  <div><p class="kick">{MT[L]['hk']}</p><h2 class="h2">{MT[L]['hh']}</h2><p class="d">{MT[L]['hd']}</p></div>
+  <div class="mha"><a class="pill" href="{MARKET_FORM_URL}" target="_blank" rel="noopener">{MT[L]['add']}</a><a class="more" href="{MT[L]['path']}">{MT[L]['hsee']}</a></div>
+</div></section>
 <section class="wrap featsec">
   <div class="shead" style="margin-bottom:36px"><div><p class="kick" style="margin-bottom:10px">{h['fkick']}</p><h2 class="h2">{h['fh']}</h2></div><a class="more" href="{MAPU[L]}">{h['allp']}</a></div>
   <div class="frow" id="featgrid" aria-label="{h['fh']}"></div>
