@@ -235,8 +235,8 @@ TCNT = {x: sum(1 for p in places if p["t"] == x) for x in towns}
 
 # ---------- nawigacja ----------
 NAV = {
- "pl": [("Wydarzenia", "/#wydarzenia"), ("Kategorie", "/#kategorie"), ("Mapa", "/mapa/"), ("Miasta", "/miasta/"), ("Dla firm", "/dla-firm/"), ("Kontakt", "/o-nas/#kontakt")],
- "en": [("Events", "/en/#events"), ("Categories", "/en/#categories"), ("Map", "/en/map/"), ("Towns", "/en/towns/"), ("For businesses", "/en/for-business/"), ("Contact", "/en/about/#contact")],
+ "pl": [("Wydarzenia", "/#wydarzenia"), ("Kategorie", "/#kategorie"), ("Mapa", "/mapa/"), ("Market", "/market/"), ("Miasta", "/miasta/"), ("Dla firm", "/dla-firm/"), ("Kontakt", "/o-nas/#kontakt")],
+ "en": [("Events", "/en/#events"), ("Categories", "/en/#categories"), ("Map", "/en/map/"), ("Market", "/en/market/"), ("Towns", "/en/towns/"), ("For businesses", "/en/for-business/"), ("Contact", "/en/about/#contact")],
 }
 ABOUT = {"pl": "/o-nas/", "en": "/en/about/"}
 MAPU = {"pl": "/mapa/", "en": "/en/map/"}
@@ -439,6 +439,64 @@ def invite_cards(L):
     return (f'<article class="pcard invite"><div class="pbody"><h3>{b["inv1t"]}</h3><p>{b["inv1"]}</p><div class="acts"><a class="pill" href="{POST_FORM_URL}" target="_blank" rel="noopener">{b["add"]}</a></div></div></article>'
             f'<article class="pcard invite"><div class="pbody"><h3>{b["inv2t"]}</h3><p>{b["inv2"]}</p><div class="acts"><a class="pill" href="{FORM_URL}" target="_blank" rel="noopener">{"Dodaj się za darmo →" if L=="pl" else "Add yourself for free →"}</a></div></div></article>')
 
+# ---------- market: produkty od sprzedających z domu (16.12.2026) ----------
+MARKET_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQFAyhdY0FO-HStR-kEjGIfRo1m1aVx1GtYAeBOxXkakBVFn1dKfB8I6NnmU3Sw0uJh2TKbFLUoSL8a/pub?gid=1708696396&single=true&output=csv"       # opublikowana zakładka „Publiczne” arkusza „Lingomap – Market” (CSV)
+MARKET_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeljVYEQg_RUVnCNfE0TMDbtLTVqSZrGizClV3J3dIiL6VAQA/viewform"  # formularz „Dodaj produkt”
+MARKET = [x for x in (json.load(open("market.json")) if os.path.exists("market.json") else []) if x.get("until", "9999") >= TODAY]
+MARKET.sort(key=lambda x: x.get("added", ""), reverse=True)
+MCAT = [("food", "Torty i wypieki", "Cakes & baking"), ("craft", "Rękodzieło", "Handmade"), ("kids", "Dla dzieci", "For kids"),
+        ("wear", "Ubrania i dodatki", "Clothing & accessories"), ("beauty", "Kosmetyki", "Beauty"), ("decor", "Dekoracje i dom", "Decor & home"), ("other", "Inne", "Other")]
+MT = {"pl": {"h": "Market", "path": "/market/", "sub": "Rzeczy robione przez Polki z okolicy: torty, rękodzieło, dekoracje, ubranka. Kupujesz prosto od osoby, która to zrobiła.",
+             "add": "Dodaj swój produkt za darmo →", "all": "Wszystko", "call": "Zadzwoń", "msg": "Napisz ↗", "who": "O sprzedającej →", "new": "Nowe w Markecie", "whole": "Cały Market →",
+             "note": "Lingomap tylko łączy kupujących ze sprzedającymi. Płatność i odbiór ustalasz bezpośrednio ze sprzedającą.",
+             "inv1t": "Tu może być Twój produkt", "inv1": "Pieczesz, szyjesz, robisz świece, biżuterię albo dekoracje? Dodaj zdjęcie, cenę i kontakt. Za darmo.",
+             "inv2t": "Jak to działa?", "inv2": "1. Wypełniasz krótki formularz. 2. Sprawdzamy ogłoszenie. 3. Produkt jest na stronie przez 30 dni, potem możesz dodać go znowu.",
+             "food": "Sprzedajesz jedzenie robione w domu? Sprawdź przepisy swojego stanu (cottage food).",
+             "page_d": "Market Lingomap: torty, rękodzieło, dekoracje i inne rzeczy robione przez Polki z Twojej okolicy. Kupuj prosto od sprzedającej.",
+             "ban": "Polki z okolicy sprzedają swoje wyroby: torty, rękodzieło, dekoracje"},
+      "en": {"h": "Market", "path": "/en/market/", "sub": "Things made by local Polish women: cakes, handmade goods, decor, kids clothing. You buy straight from the maker.",
+             "add": "Add your product for free →", "all": "All", "call": "Call", "msg": "Message ↗", "who": "About the seller →", "new": "New in the Market", "whole": "See the whole Market →",
+             "note": "Lingomap only connects buyers and sellers. Payment and pickup are arranged directly with the seller.",
+             "inv1t": "Your product could be here", "inv1": "Do you bake, sew, make candles, jewelry or decor? Add a photo, a price and your contact. Free.",
+             "inv2t": "How does it work?", "inv2": "1. Fill in a short form. 2. We review the listing. 3. Your product stays on the site for 30 days, then you can add it again.",
+             "food": "Selling home-made food? Check your state's cottage food rules.",
+             "page_d": "Lingomap Market: cakes, handmade goods, decor and more made by Polish women near you. Buy straight from the seller.",
+             "ban": "Local Polish women sell what they make: cakes, handmade goods, decor"}}
+MICON = "M6 8h12l-1 12H7L6 8zM9 8V6a3 3 0 0 1 6 0v2"
+SELLERS = {L: {p["n"].strip().lower(): url_place(p, L) for p in places if not p["d"]} for L in ("pl", "en")}
+
+def market_card(x, L):
+    m = MT[L]; kl = {k: (a if L == "pl" else b) for k, a, b in MCAT}
+    k = x.get("k") if x.get("k") in kl else "other"
+    img = x.get("img") or []
+    pic = f'<img src="/market-img/{e(img[0])}" alt="{e(x["n"])}" loading="lazy">' if img else n_svg(MICON, 46)
+    price = f'<b class="price">{e(x["price"])}</b>' if x.get("price") else ""
+    acts = ""
+    if x.get("tel"): acts += f'<a class="btn" href="tel:{re.sub(r"[^0-9+]", "", x["tel"])}">{m["call"]}</a>'
+    if x.get("link"): acts += f'<a class="btn" href="{e(x["link"])}" target="_blank" rel="noopener">{m["msg"]}</a>'
+    su = SELLERS[L].get(x.get("seller", "").strip().lower())
+    if su: acts += f'<a class="btn ghost" href="{su}">{m["who"]}</a>'
+    who = " · ".join(v for v in (x.get("seller", ""), x.get("t", "")) if v)
+    txt = x.get("txt_" + L) or x.get("txt_pl", "")
+    return (f'<article class="mcard" data-k="{k}"><span class="mimg">{pic}{price}</span><div class="mbody"><span class="mk">{e(kl[k])}</span><h3>{e(x["n"])}</h3>'
+            f'<p class="ms">{e(who)}</p><p>{e(txt)}</p><div class="acts">{acts}</div></div></article>')
+
+def market_attrs(L, mx=0):
+    cats = json.dumps([[k, a if L == "pl" else b, a, b] for k, a, b in MCAT], ensure_ascii=False)
+    return (f'data-market data-csv="{MARKET_CSV}" data-l="{L}" data-cats="{e(cats)}" data-sellers="{e(json.dumps(SELLERS[L], ensure_ascii=False))}"'
+            + (f' data-max="{mx}"' if mx else ""))
+
+def market_invites(L):
+    m = MT[L]
+    return (f'<article class="mcard invite"><div class="mbody"><h3>{m["inv1t"]}</h3><p>{m["inv1"]}</p><div class="acts"><a class="pill" href="{MARKET_FORM_URL}" target="_blank" rel="noopener">{m["add"]}</a></div></div></article>'
+            f'<article class="mcard invite"><div class="mbody"><h3>{m["inv2t"]}</h3><p>{m["inv2"]}</p><p class="small">{m["food"]}</p></div></article>')
+
+def market_new(L):
+    """Pasek „Nowe w Markecie” na Tablicy – ukryty, dopóki nie ma produktów."""
+    m = MT[L]; items = "".join(market_card(x, L) for x in MARKET[:3])
+    return (f'<section class="mnew" data-mwrap{"" if items else " hidden"}><div class="shead"><h2 class="h2">{m["new"]}</h2><a class="more" href="{m["path"]}">{m["whole"]}</a></div>'
+            f'<div class="mgrid" {market_attrs(L, 3)}>{items}</div></section>')
+
 sitemap = []  # (url, lastmod)
 def sm(u, lm=None): sitemap.append((u, lm or TODAY))
 
@@ -576,6 +634,7 @@ def n_home(L):
   <h2 class="h2">{h['sq']}</h2>
   <div class="cats">{cats}</div>
   <details class="allcats"><summary>{h['allcat']} ({len(vis)}) →</summary><div class="chipsn">{allc}</div></details>
+  <a class="xbanner mban" href="{MT[L]['path']}"><span>{n_svg(MICON, 26)}</span><b>Market</b><em>{MT[L]['ban']}</em><i>→</i></a>
 </section>
 <section class="wrap featsec">
   <div class="shead" style="margin-bottom:36px"><div><p class="kick" style="margin-bottom:10px">{h['fkick']}</p><h2 class="h2">{h['fh']}</h2></div><a class="more" href="{MAPU[L]}">{h['allp']}</a></div>
@@ -838,9 +897,21 @@ for L in ("pl", "en"):
     items = "".join(post_card(x, L) for x in POSTS)
     cr, cld = crumbs(L, [(b["h"], None)])
     body = f"""<main class="wrap lst">{cr}<h1>{b['h']}</h1><p class="sub">{b['sub']}</p><p><a class="pill" href="{POST_FORM_URL}" target="_blank" rel="noopener">{b['add']}</a></p>
-<div class="pgridb" data-live="pcard" data-csv="{POSTS_CSV}" data-l="{L}">{items}{invite_cards(L)}</div></main>"""
+<div class="pgridb" data-live="pcard" data-csv="{POSTS_CSV}" data-l="{L}">{items}{invite_cards(L)}</div>
+{market_new(L)}</main>"""
     write(b["path"], page(L, f'{b["h"]} | Lingomap', b["page_d"], b["path"], body, BT[O]["path"], json_ld=[cld]))
     sm(b["path"])
+
+    # market
+    m = MT[L]
+    cr, cld = crumbs(L, [(m["h"], None)])
+    chips = f'<button type="button" class="on" data-k="">{m["all"]}</button>' + "".join(f'<button type="button" data-k="{k}" hidden>{e(a if L == "pl" else b)}</button>' for k, a, b in MCAT)
+    body = f"""<main class="wrap lst">{cr}<h1>{m['h']}</h1><p class="sub">{m['sub']}</p><p><a class="pill" href="{MARKET_FORM_URL}" target="_blank" rel="noopener">{m['add']}</a></p>
+<div class="chips mchips" id="mchips">{chips}</div>
+<div class="mgrid" id="mgrid" {market_attrs(L)}>{"".join(market_card(x, L) for x in MARKET)}{market_invites(L)}</div>
+<p class="small mnote">{m['note']}</p></main>"""
+    write(m["path"], page(L, f'{m["h"]} – {"polskie wyroby z domu" if L == "pl" else "Polish home-made goods"} | Lingomap', m["page_d"], m["path"], body, MT[O]["path"], json_ld=[cld]))
+    sm(m["path"])
 
 # 404
 write("/404.html", page("pl", "Nie znaleziono | Lingomap", "Nie ma takiej strony.", "/404.html",
@@ -998,6 +1069,7 @@ sm("/swieta/")
 if os.path.isdir("place_img"): shutil.copytree("place_img", os.path.join(OUT, "zdjecia"), dirs_exist_ok=True)
 if os.path.isdir("social_img"): shutil.copytree("social_img", os.path.join(OUT, "social"), dirs_exist_ok=True)
 if os.path.isdir("posts_img"): shutil.copytree("posts_img", os.path.join(OUT, "posts"), dirs_exist_ok=True)
+if os.path.isdir("market_img"): shutil.copytree("market_img", os.path.join(OUT, "market-img"), dirs_exist_ok=True)
 
 open(f"{OUT}/_redirects", "w").write("/nowa/ / 301\n/nowa/mapa/ /mapa/ 301\n")
 open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
