@@ -6,8 +6,10 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [All places as JSON](https://lingomap.net/places.json): name, category, address, phone, whether Polish is confirmed
 
 ## Upcoming events
+- [Jasełka w Centrum Seniora „Krakus”](https://lingomap.net/en/place/jaselka-w-centrum-seniora-krakus/): 2026-12-17 11:00, Brooklyn
 - [Wspólne kolędowanie – Akademia Młodej Polonii](https://lingomap.net/en/place/wspolne-koledowanie-akademia-mlodej-polonii/): 2026-12-18 19:00, Clifton
 - [Children's Holiday Smile – koncert charytatywny](https://lingomap.net/en/place/children-s-holiday-smile-koncert-charytatywny/): 2026-12-19 11:00, Brooklyn
+- [Jasełka szkolne – Akademia Młodej Polonii](https://lingomap.net/en/place/jaselka-szkolne-akademia-mlodej-polonii/): 2026-12-19 12:30, Clifton
 - [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): 2026-12-20 19:30, Trenton
 - [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): 2026-12-31 od 17:00, Wallington
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark

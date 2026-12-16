@@ -4579,5 +4579,77 @@
    "pl",
    "en"
   ]
+ },
+ {
+  "id": "jaselka-szkolne-akademia-mlodej-polonii",
+  "k": "fest",
+  "n": "Jasełka szkolne – Akademia Młodej Polonii",
+  "s": [
+   "Jasełka w wykonaniu młodszych uczniów, 19 grudnia 2026",
+   "School Nativity play by the younger students, Dec 19, 2026"
+  ],
+  "a": "49 Speer Ave (sala pod kościołem St. John Kanty)",
+  "t": "Clifton",
+  "p": "(201) 575-9630",
+  "w": "https://www.facebook.com/youngpoloniaacademy",
+  "ig": "",
+  "o": "sobota 19.12.2026 · 12:30 · sala pod kościołem St. John Kanty · jasełka młodszych uczniów Akademii Młodej Polonii · całymi rodzinami",
+  "v": true,
+  "lat": 40.8648,
+  "lng": -74.1418,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [],
+  "d": "2026-12-19",
+  "end": "2026-12-19",
+  "tm": "12:30",
+  "wk": [],
+  "added": "2026-12-16",
+  "eng": false,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
+ },
+ {
+  "id": "jaselka-w-centrum-seniora-krakus",
+  "k": "fest",
+  "n": "Jasełka w Centrum Seniora „Krakus”",
+  "s": [
+   "Jasełka z Chórem „Krakus”, 17 grudnia 2026",
+   "Nativity play with the Krakus Choir, Dec 17, 2026"
+  ],
+  "a": "176 Java St (Polish Slavic Center)",
+  "t": "Brooklyn",
+  "p": "",
+  "w": "",
+  "ig": "",
+  "o": "czwartek 17.12.2026 · 11:00 · Polish Slavic Center · Chór „Krakus”, akompaniament Ola Watras, przygotowanie chóru i reżyseria Kasia Drucker",
+  "v": true,
+  "lat": 40.7312,
+  "lng": -73.9548,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [],
+  "d": "2026-12-17",
+  "end": "2026-12-17",
+  "tm": "11:00",
+  "wk": [],
+  "added": "2026-12-16",
+  "eng": false,
+  "st": "NY",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  }
 ]

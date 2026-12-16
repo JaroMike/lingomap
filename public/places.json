@@ -1780,6 +1780,34 @@
    "date": null,
    "url_pl": "https://lingomap.net/miejsce/mauro-psychology-dr-sabina-mauro-psyd/",
    "url_en": "https://lingomap.net/en/place/mauro-psychology-dr-sabina-mauro-psyd/"
+  },
+  {
+   "name": "Jasełka szkolne – Akademia Młodej Polonii",
+   "category": "Festivals & events",
+   "address": "49 Speer Ave (sala pod kościołem St. John Kanty)",
+   "town": "Clifton",
+   "state": "NJ",
+   "phone": "(201) 575-9630",
+   "website": "https://www.facebook.com/youngpoloniaacademy",
+   "polish_confirmed": true,
+   "pin_approximate": false,
+   "date": "2026-12-19",
+   "url_pl": "https://lingomap.net/miejsce/jaselka-szkolne-akademia-mlodej-polonii/",
+   "url_en": "https://lingomap.net/en/place/jaselka-szkolne-akademia-mlodej-polonii/"
+  },
+  {
+   "name": "Jasełka w Centrum Seniora „Krakus”",
+   "category": "Festivals & events",
+   "address": "176 Java St (Polish Slavic Center)",
+   "town": "Brooklyn",
+   "state": "NY",
+   "phone": null,
+   "website": null,
+   "polish_confirmed": true,
+   "pin_approximate": false,
+   "date": "2026-12-17",
+   "url_pl": "https://lingomap.net/miejsce/jaselka-w-centrum-seniora-krakus/",
+   "url_en": "https://lingomap.net/en/place/jaselka-w-centrum-seniora-krakus/"
   }
  ]
 }
