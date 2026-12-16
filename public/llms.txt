@@ -11,6 +11,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Children's Holiday Smile – koncert charytatywny](https://lingomap.net/en/place/children-s-holiday-smile-koncert-charytatywny/): 2026-12-19 11:00, Brooklyn
 - [Jasełka szkolne – Akademia Młodej Polonii](https://lingomap.net/en/place/jaselka-szkolne-akademia-mlodej-polonii/): 2026-12-19 12:30, Clifton
 - [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): 2026-12-20 19:30, Trenton
+- [Margo S. – świąteczny koncert jazzowy, Teaneck](https://lingomap.net/en/place/margo-s-swiateczny-koncert-jazzowy-teaneck/): 2026-12-20 16:00, Teaneck
 - [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): 2026-12-31 od 17:00, Wallington
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
@@ -50,6 +51,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [South Amboy](https://lingomap.net/en/town/south-amboy/)
 - [South River](https://lingomap.net/en/town/south-river/)
 - [Staten Island](https://lingomap.net/en/town/staten-island/)
+- [Teaneck](https://lingomap.net/en/town/teaneck/)
 - [Trenton](https://lingomap.net/en/town/trenton/)
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
