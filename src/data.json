@@ -4621,5 +4621,43 @@
   "lang": [
    "pl"
   ]
+ },
+ {
+  "id": "christmas-play-and-children-s-gift-giveaway-newark",
+  "k": "fest",
+  "n": "Christmas Play and Children's Gift Giveaway – Newark",
+  "s": [
+   "Jasełka na żywo i prezenty dla dzieci (po angielsku)",
+   "Live Christmas play and children's gift giveaway"
+  ],
+  "a": "S. 9th Street & 13th Ave (Most Blessed Sacrament Friary)",
+  "t": "Newark",
+  "p": "",
+  "w": "",
+  "ig": "",
+  "o": "niedziela 20.12.2026 · 14:30 · wejście bramą w murze od 9th Street · jasełka na żywo, żywe zwierzęta, pizza, ciastka i pączki, gorąca czekolada, prezenty dla dzieci · wydarzenie po angielsku",
+  "v": false,
+  "lat": 40.74269,
+  "lng": -74.19906,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [
+   "christmas-play-newark.jpg"
+  ],
+  "d": "2026-12-20",
+  "end": "2026-12-20",
+  "tm": "14:30",
+  "wk": [],
+  "added": "2026-12-16",
+  "eng": true,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "en"
+  ]
  }
 ]

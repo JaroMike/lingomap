@@ -2618,5 +2618,30 @@
   "img": [
    "margo-s-jazz-teaneck.jpg"
   ]
+ },
+ {
+  "k": "fest",
+  "n": "Christmas Play and Children's Gift Giveaway – Newark",
+  "s": [
+   "Jasełka na żywo i prezenty dla dzieci (po angielsku)",
+   "Live Christmas play and children's gift giveaway"
+  ],
+  "a": "S. 9th Street & 13th Ave (Most Blessed Sacrament Friary)",
+  "t": "Newark",
+  "o": "niedziela 20.12.2026 · 14:30 · wejście bramą w murze od 9th Street · jasełka na żywo, żywe zwierzęta, pizza, ciastka i pączki, gorąca czekolada, prezenty dla dzieci · wydarzenie po angielsku",
+  "v": false,
+  "eng": true,
+  "y": 40.74269,
+  "x": -74.19906,
+  "end": "2026-12-20",
+  "d": "2026-12-20",
+  "tm": "14:30",
+  "added": "2026-12-16",
+  "lang": [
+   "en"
+  ],
+  "img": [
+   "christmas-play-newark.jpg"
+  ]
  }
 ]
