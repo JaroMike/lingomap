@@ -474,8 +474,25 @@ def n_ev_icon(p):
 MN = {"pl": ['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'], "en": ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']}
 DN = {"pl": ['Poniedziałek','Wtorek','Środa','Czwartek','Piątek','Sobota','Niedziela'], "en": ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']}
 
-def ev_rows_html(L, n=6):
-    """Najbliższe wydarzenia w HTML (widoczne dla Google i AI bez JavaScriptu); JS i tak podmienia listę."""
+WKD = ("poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota", "niedziela", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+
+def post_is_dup(x):
+    """Post z tablicy, który jest tym samym wydarzeniem co wpis na mapie – pokazujemy go raz (jako wydarzenie)."""
+    n = x["n"][:18].lower()
+    return any(p["d"] and (n in p["n"].lower() or p["n"][:18].lower() in x["n"].lower()) for p in places)
+
+def board_notes(L):
+    """Posty z tablicy bez daty wydarzenia (ogłoszenia, promocje) – na końcu listy na stronie głównej (Magda, 16.12)."""
+    out = []
+    for x in POSTS:
+        if post_is_dup(x): continue
+        txt = x.get("txt_" + L) or x.get("txt_pl", "")
+        out.append({"n": x["n"], "t": x.get("t", ""), "x": txt, "u": x.get("link") or BT[L]["path"], "img": ("/posts/" + x["img"][0]) if x.get("img") else "",
+                    "until": x.get("until", ""), "ev": txt.lower().startswith(WKD)})
+    return out
+
+def ev_rows_html(L, n=10):
+    """Wydarzenia + tablica w jednej liście wg dat (Magda, 16.12). HTML dla Google/AI bez JS; JS dokłada posty z arkusza na żywo."""
     ev = sorted([p for p in places if p["d"] and (p["end"] or p["d"]) >= TODAY], key=lambda p: (max(p["d"], TODAY), p["tm"] or ""))[:n]
     out = ""
     for p in ev:
@@ -484,13 +501,19 @@ def ev_rows_html(L, n=6):
         th = f'<img src="{e(img)}" alt="" loading="lazy">' if img else n_svg(NI.get(n_ev_icon(p), NI["fest"]), 28)
         out += (f'<a class="ev" href="{url_place(p, L)}"><span class="dt"><b>{d}</b><small>{MN[L][m-1]}</small></span><span class="th">{th}</span>'
                 f'<span class="nm"><b>{e(p["n"])}</b><span>{e(p["t"])}</span></span><span class="wh">{DN[L][date(y, m, d).weekday()]}{" · " + e(p["tm"]) if p["tm"] else ""}</span><span class="arr" aria-hidden="true">→</span></a>')
+    for x in board_notes(L):
+        th = f'<img src="{e(x["img"])}" alt="" loading="lazy">' if x["img"] else n_svg("M4 5h16v11H8l-4 4V5zM8 9h8M8 12h5", 28)
+        until = (f'{"ważne do" if L=="pl" else "valid until"} {x["until"][8:10]}.{x["until"][5:7]}') if x["until"] else ""
+        ext = ' target="_blank" rel="noopener"' if x["u"].startswith("http") else ""
+        out += (f'<a class="ev note" href="{e(x["u"])}"{ext}><span class="dt"><small class="tb">{BT[L]["h"]}</small></span><span class="th">{th}</span>'
+                f'<span class="nm"><b>{e(x["n"])}</b><span>{e(x["t"])}</span><span class="nx">{e(x["x"])}</span></span><span class="wh">{until}</span><span class="arr" aria-hidden="true">→</span></a>')
     return out
 
 HT = {
  "pl": {"kick": "Polskie usługi · zajęcia · wydarzenia", "h1": "Tworzymy tę stronę <i>wspólnie.</i>",
         "lead": "Polecane przez Was polskie usługi, zajęcia dla dzieci i wydarzenia w Twojej okolicy. Dodaj swoje miejsce i polecaj innym.",
         "sq": "Czego szukasz?", "ph": "np. dentysta, tort, szkoła", "sbtn": "Szukaj", "stats": "{n} miejsc · {c} kategorii · nowe co tydzień", "open": "Otwórz mapę",
-        "wk": "W ten weekend", "tabs": ("Dziś", "Jutro", "Weekend", "Wkrótce"), "allev": "Wszystkie wydarzenia →", "evid": "wydarzenia", "catid": "kategorie",
+        "wk": "Wydarzenia i tablica", "tabs": ("Dziś", "Jutro", "Weekend", "Wkrótce"), "allev": "Wszystkie wydarzenia →", "evid": "wydarzenia", "catid": "kategorie",
         "allcat": "Wszystkie kategorie", "fkick": "Polskie firmy", "fh": "Wyróżnione", "allp": "Wszystkie miejsca →",
         "bdesc": "Promocje, wolne terminy i nowości od polskich usług z okolicy.", "addpost": "Dodaj swój post", "allposts": "Wszystkie posty →",
         "nlh": "Co w ten weekend?", "nld": "Raz w tygodniu krótki mail z polskimi wydarzeniami i zajęciami w okolicy.", "em": "Twój e-mail", "sub": "Zapisz się", "ok": "Dziękujemy! Do zobaczenia w skrzynce 💛",
@@ -498,7 +521,7 @@ HT = {
  "en": {"kick": "Polish services · classes · events", "h1": "We build this site <i>together.</i>",
         "lead": "Polish services, kids activities and events near you, recommended by you. Add your place and recommend others.",
         "sq": "What are you looking for?", "ph": "e.g. dentist, cake, school", "sbtn": "Search", "stats": "{n} places · {c} categories · new every week", "open": "Open the map",
-        "wk": "This weekend", "tabs": ("Today", "Tomorrow", "Weekend", "Coming up"), "allev": "All events →", "evid": "events", "catid": "categories",
+        "wk": "Events & board", "tabs": ("Today", "Tomorrow", "Weekend", "Coming up"), "allev": "All events →", "evid": "events", "catid": "categories",
         "allcat": "All categories", "fkick": "Polish businesses", "fh": "Featured", "allp": "All places →",
         "bdesc": "Deals, open slots and news from local Polish services.", "addpost": "Add your post", "allposts": "All posts →",
         "nlh": "What’s on this weekend?", "nld": "One short weekly email with Polish events and classes nearby.", "em": "Your email", "sub": "Sign up", "ok": "Thank you! See you in your inbox 💛",
@@ -545,9 +568,9 @@ def n_home(L):
 <section class="sand" id="{h['evid']}"><div class="wrap">
   {banner}
   <div class="shead"><h2 class="h2">{h['wk']}</h2>
-    <div class="tabs" role="tablist">{tabs}</div></div>
-  <div id="evlist">{ev_rows_html(L)}</div>
-  <p style="margin:28px 0 0"><a class="more" href="{url_cat('fest', L)}">{h['allev']}</a></p>
+    <a class="pill" href="{POST_FORM_URL}" target="_blank" rel="noopener">{h['addpost']}</a></div>
+  <div id="evlist" data-csv="{POSTS_CSV}" data-board="{BT[L]['path']}">{ev_rows_html(L)}</div>
+  <p class="evmore"><a class="more" href="{url_cat('fest', L)}">{h['allev']}</a><a class="more" href="{BT[L]['path']}">{h['allposts']}</a></p>
 </div></section>
 <section class="wrap catsec" id="{h['catid']}">
   <h2 class="h2">{h['sq']}</h2>
@@ -558,11 +581,6 @@ def n_home(L):
   <div class="shead" style="margin-bottom:36px"><div><p class="kick" style="margin-bottom:10px">{h['fkick']}</p><h2 class="h2">{h['fh']}</h2></div><a class="more" href="{MAPU[L]}">{h['allp']}</a></div>
   <div class="frow" id="featgrid" aria-label="{h['fh']}"></div>
 </section>
-<section class="sand"><div class="wrap row2">
-  <div><h2 class="h2">{BT[L]['h']}</h2><p class="bdesc">{h['bdesc']}</p><a class="pill" href="{POST_FORM_URL}" target="_blank" rel="noopener">{h['addpost']}</a>
-    <p style="margin:22px 0 0"><a class="more" href="{BT[L]['path']}">{h['allposts']}</a></p></div>
-  <div id="postlist" data-csv="{POSTS_CSV}">{posts}</div>
-</div></section>
 <section class="wrap nlsec">
   {n_svg("M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1", 34)}
   <h2 class="h2" style="margin:16px 0 12px">{h['nlh']}</h2>
@@ -572,6 +590,7 @@ def n_home(L):
 <section class="sage"><div class="wrap"><div><h2>{h['sageh']}</h2><p>{sage_p}</p></div><a class="pill dark" href="{FORM_URL}" target="_blank" rel="noopener">{h['sagebtn']}</a></div></section>
 </main>
 <script id="evdata" type="application/json">{json.dumps(ev, ensure_ascii=False).replace("<", "\\u003c")}</script>
+<script id="notedata" type="application/json">{json.dumps(board_notes(L), ensure_ascii=False).replace("<", "\\u003c")}</script>
 <script id="featdata" type="application/json">{json.dumps(feat, ensure_ascii=False).replace("<", "\\u003c")}</script>
 <script id="minidata" type="application/json">{json.dumps(mini)}</script>"""
     return body

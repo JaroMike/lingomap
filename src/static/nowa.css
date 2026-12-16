@@ -77,6 +77,9 @@ body.nw{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 var(--sans)
 .ev .wh{font-size:14px;color:var(--mute)}
 .ev .arr{color:var(--terra);font-size:20px;transition:transform .2s}
 .ev:hover .arr{transform:translateX(4px)}
+.evmore{display:flex;gap:28px;flex-wrap:wrap;margin:28px 0 0}
+.ev .dt small.tb{margin:0;font-size:11px;padding:5px 9px;border:1px solid var(--line);border-radius:99px;color:var(--terra)}
+.ev .nm .nx{display:block;margin-top:4px;font-size:14px;color:var(--txt);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .evnone{padding:22px 0;border-top:1px solid var(--line);color:var(--mute)}
 
 /* kategorie */
@@ -192,6 +195,7 @@ body.nw{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 var(--sans)
  .ev{grid-template-columns:56px 56px minmax(0,1fr);gap:14px}
  .ev .wh,.ev .arr{display:none}
  .ev .dt b{font-size:34px}.ev .dt small{display:block;margin:2px 0 0}
+ .ev .dt small.tb{padding:3px 4px;font-size:9px;letter-spacing:.04em;text-align:center}
  .ev .nm .m2{display:block}
  .th{width:56px;height:56px}
  .sand{padding:64px 0}.catsec{padding-top:72px}.featsec{padding-top:56px;padding-bottom:72px}.nlsec{padding-top:80px;padding-bottom:80px}
