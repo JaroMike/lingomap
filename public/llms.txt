@@ -14,6 +14,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Margo S. – świąteczny koncert jazzowy, Teaneck](https://lingomap.net/en/place/margo-s-swiateczny-koncert-jazzowy-teaneck/): 2026-12-20 16:00, Teaneck
 - [Christmas Play and Children's Gift Giveaway – Newark](https://lingomap.net/en/place/christmas-play-and-children-s-gift-giveaway-newark/): 2026-12-20 14:30, Newark
 - [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): 2026-12-31 od 17:00, Wallington
+- [Sylwester 2026/2027 – MLR Sala Przyjęć (Port Jervis)](https://lingomap.net/en/place/sylwester-2026-2027-mlr-sala-przyjec-port-jervis/): 2026-12-31 19:00, Port Jervis
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
 - [Bal charytatywny – Akademia Młodej Polonii](https://lingomap.net/en/place/bal-charytatywny-akademia-mlodej-polonii/): 2027-01-30, Moonachie
@@ -48,6 +49,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Newark](https://lingomap.net/en/town/newark/)
 - [Passaic](https://lingomap.net/en/town/passaic/)
 - [Perth Amboy](https://lingomap.net/en/town/perth-amboy/)
+- [Port Jervis](https://lingomap.net/en/town/port-jervis/)
 - [Rahway](https://lingomap.net/en/town/rahway/)
 - [Rutherford](https://lingomap.net/en/town/rutherford/)
 - [Saddle Brook](https://lingomap.net/en/town/saddle-brook/)
