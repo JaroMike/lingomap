@@ -235,8 +235,8 @@ TCNT = {x: sum(1 for p in places if p["t"] == x) for x in towns}
 
 # ---------- nawigacja ----------
 NAV = {
- "pl": [("Wydarzenia", "/#wydarzenia"), ("Kategorie", "/#kategorie"), ("Mapa", "/mapa/"), ("Miasta", "/miasta/"), ("Dla firm", "/dla-firm/")],
- "en": [("Events", "/en/#events"), ("Categories", "/en/#categories"), ("Map", "/en/map/"), ("Towns", "/en/towns/"), ("For businesses", "/en/for-business/")],
+ "pl": [("Wydarzenia", "/#wydarzenia"), ("Kategorie", "/#kategorie"), ("Mapa", "/mapa/"), ("Miasta", "/miasta/"), ("Dla firm", "/dla-firm/"), ("Kontakt", "/o-nas/#kontakt")],
+ "en": [("Events", "/en/#events"), ("Categories", "/en/#categories"), ("Map", "/en/map/"), ("Towns", "/en/towns/"), ("For businesses", "/en/for-business/"), ("Contact", "/en/about/#contact")],
 }
 ABOUT = {"pl": "/o-nas/", "en": "/en/about/"}
 MAPU = {"pl": "/mapa/", "en": "/en/map/"}
@@ -263,7 +263,7 @@ def page(L, title, desc, path, body, alt_path, json_ld=None, noindex=False, nl=T
         if alt_ok: seo += (f'<link rel="alternate" hreflang="pl" href="{SITE}{pl_u}"><link rel="alternate" hreflang="en" href="{SITE}{en_u}">'
                            f'<link rel="alternate" hreflang="x-default" href="{SITE}{pl_u}">')
     nav = "".join(f'<a href="{u}">{e(n)}</a>' for n, u in NAV[L])
-    drop = nav + f'<a href="{ABOUT[L]}">{"O nas / Kontakt" if L=="pl" else "About / Contact"}</a><a href="{alt_path}" hreflang="{O}" lang="{O}">{"English" if L=="pl" else "Polski"}</a>'
+    drop = nav + f'<a href="{ABOUT[L]}">{"O nas" if L=="pl" else "About"}</a><a href="{alt_path}" hreflang="{O}" lang="{O}">{"English" if L=="pl" else "Polski"}</a>'
     add = "Dodaj firmę" if L == "pl" else "Add business"
     foot_links = (f'<a href="https://www.instagram.com/lingomap.us/" target="_blank" rel="me noopener">Instagram</a><a href="https://www.facebook.com/lingomap.us" target="_blank" rel="me noopener">Facebook</a>'
                   f'<a href="{url_biz(L)}">{t["nav_biz"]}</a><a href="{ABOUT[L]}">{"O nas / Kontakt" if L=="pl" else "About / Contact"}</a><a href="{alt_path}" hreflang="{O}" lang="{O}">{"English" if L=="pl" else "Polski"}</a>')
@@ -795,7 +795,9 @@ for L in ("pl", "en"):
 <li>„Mówi po polsku” pokazujemy tylko wtedy, gdy jest to potwierdzone. Inne wpisy mają oznaczenie „do potwierdzenia”.</li>
 <li>Wyróżnione wpisy są zawsze wyraźnie oznaczone.</li>
 <li>Opisy firm to ich własne słowa – nie zmieniamy ich.</li></ul>
-<h2>Kontakt</h2>
+<h2 id="kontakt">Kontakt</h2>
+<p>Masz pytanie, pomysł albo chcesz coś poprawić? Napisz do nas – odpowiadamy po polsku i po angielsku.</p>
+<p class="cbtns"><a class="pill" href="mailto:lingomap.us@gmail.com?subject=Lingomap%20%E2%80%93%20wiadomo%C5%9B%C4%87%20ze%20strony">Napisz e-mail</a> <a class="pill ghost" href="https://m.me/lingomap.us" target="_blank" rel="noopener">Messenger</a> <a class="pill ghost" href="https://ig.me/m/lingomap.us" target="_blank" rel="noopener">Instagram</a></p>
 <p>E-mail: <a href="mailto:lingomap.us@gmail.com">lingomap.us@gmail.com</a><br>Instagram: <a href="https://www.instagram.com/lingomap.us/" target="_blank" rel="noopener">@lingomap.us</a> · Facebook: <a href="https://www.facebook.com/lingomap.us" target="_blank" rel="noopener">Lingomap</a></p>
 <p>Coś się nie zgadza albo chcesz dodać swoją firmę? <a href="{FORM_URL}" target="_blank" rel="noopener">Wypełnij krótki formularz →</a></p>
 <h2 id="prywatnosc">Prywatność</h2>
@@ -815,7 +817,9 @@ for L in ("pl", "en"):
 <li>“Speaks Polish” is shown only when it is confirmed. Other listings are marked “to be confirmed”.</li>
 <li>Featured listings are always clearly marked.</li>
 <li>Business descriptions are the businesses’ own words – we don’t change them.</li></ul>
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
+<p>Have a question, an idea, or something to correct? Write to us – we reply in Polish and English.</p>
+<p class="cbtns"><a class="pill" href="mailto:lingomap.us@gmail.com?subject=Lingomap%20%E2%80%93%20message%20from%20the%20site">Send an email</a> <a class="pill ghost" href="https://m.me/lingomap.us" target="_blank" rel="noopener">Messenger</a> <a class="pill ghost" href="https://ig.me/m/lingomap.us" target="_blank" rel="noopener">Instagram</a></p>
 <p>Email: <a href="mailto:lingomap.us@gmail.com">lingomap.us@gmail.com</a><br>Instagram: <a href="https://www.instagram.com/lingomap.us/" target="_blank" rel="noopener">@lingomap.us</a> · Facebook: <a href="https://www.facebook.com/lingomap.us" target="_blank" rel="noopener">Lingomap</a></p>
 <p>Something wrong, or want to add your business? <a href="{FORM_URL}" target="_blank" rel="noopener">Fill in a short form →</a></p>
 <h2 id="privacy">Privacy</h2>
