@@ -4209,6 +4209,78 @@
   ]
  },
  {
+  "id": "theraphysical-lyndhurst",
+  "k": "pt",
+  "n": "TheraPhysical – Lyndhurst",
+  "s": [
+   "Fizjoterapia",
+   "Physical therapy"
+  ],
+  "a": "623 Ridge Rd",
+  "t": "Lyndhurst",
+  "p": "(201) 340-4656",
+  "w": "https://www.theraphysical.com",
+  "ig": "",
+  "o": "lokalizacja podana przez firmę · także Garfield i Wallington",
+  "v": false,
+  "lat": 40.8021,
+  "lng": -74.1234,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-16",
+  "eng": false,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
+ },
+ {
+  "id": "theraphysical-woodland-park",
+  "k": "pt",
+  "n": "TheraPhysical – Woodland Park",
+  "s": [
+   "Fizjoterapia",
+   "Physical therapy"
+  ],
+  "a": "1030 McBride Ave",
+  "t": "Woodland Park",
+  "p": "(973) 339-9913",
+  "w": "https://www.theraphysical.com",
+  "ig": "",
+  "o": "lokalizacja podana przez firmę · także Garfield i Wallington",
+  "v": false,
+  "lat": 40.8937,
+  "lng": -74.2071,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [],
+  "added": "2026-12-16",
+  "eng": false,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
+ },
+ {
   "id": "children-s-holiday-smile-koncert-charytatywny",
   "k": "fest",
   "n": "Children's Holiday Smile – koncert charytatywny",
@@ -4658,6 +4730,44 @@
   "lic": "",
   "lang": [
    "en"
+  ]
+ },
+ {
+  "id": "christmas-market-f-chopin-polish-school-allamuchy",
+  "k": "fest",
+  "n": "Christmas Market – F. Chopin Polish School, Allamuchy",
+  "s": [
+   "Kiermasz świąteczny polskiej szkoły: pierogi, ciasta i chleb, wędliny, miód, bursztyn, ozdoby",
+   "Polish school Christmas market: pierogi, cakes and bread, smoked meats, honey, amber, ornaments"
+  ],
+  "a": "Mountain Villa School, 1686 County Rd 517",
+  "t": "Allamuchy",
+  "p": "",
+  "w": "",
+  "ig": "",
+  "o": "sobota 19.12.2026 · 9:00–13:00 · kiermasz świąteczny F. Chopin Polish School · stoiska z plakatu: pierogi, ciasta i chleb, wędliny Jack's Smokehouse, miód, biżuteria i bursztyn, ozdoby i witraże, obrusy i świece z wosku, bluzy",
+  "v": true,
+  "lat": 40.9144,
+  "lng": -74.8133,
+  "approx": false,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [
+   "christmas-market-chopin-allamuchy.jpg"
+  ],
+  "d": "2026-12-19",
+  "end": "2026-12-19",
+  "tm": "9:00–13:00",
+  "wk": [],
+  "added": "2026-12-16",
+  "eng": false,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl"
   ]
  },
  {

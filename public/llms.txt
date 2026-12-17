@@ -10,6 +10,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Wspólne kolędowanie – Akademia Młodej Polonii](https://lingomap.net/en/place/wspolne-koledowanie-akademia-mlodej-polonii/): 2026-12-18 19:00, Clifton
 - [Children's Holiday Smile – koncert charytatywny](https://lingomap.net/en/place/children-s-holiday-smile-koncert-charytatywny/): 2026-12-19 11:00, Brooklyn
 - [Jasełka szkolne – Akademia Młodej Polonii](https://lingomap.net/en/place/jaselka-szkolne-akademia-mlodej-polonii/): 2026-12-19 12:30, Clifton
+- [Christmas Market – F. Chopin Polish School, Allamuchy](https://lingomap.net/en/place/christmas-market-f-chopin-polish-school-allamuchy/): 2026-12-19 9:00–13:00, Allamuchy
 - [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): 2026-12-20 19:30, Trenton
 - [Margo S. – świąteczny koncert jazzowy, Teaneck](https://lingomap.net/en/place/margo-s-swiateczny-koncert-jazzowy-teaneck/): 2026-12-20 16:00, Teaneck
 - [Christmas Play and Children's Gift Giveaway – Newark](https://lingomap.net/en/place/christmas-play-and-children-s-gift-giveaway-newark/): 2026-12-20 14:30, Newark
@@ -21,6 +22,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Bal Walentynkowy „Winter Wonderland” – Polska Szkoła im. św. Faustyny](https://lingomap.net/en/place/bal-walentynkowy-winter-wonderland-polska-szkola-im-sw-faustyny/): 2027-01-30 19:30, Howard Beach
 
 ## Towns
+- [Allamuchy](https://lingomap.net/en/town/allamuchy/)
 - [Bayonne](https://lingomap.net/en/town/bayonne/)
 - [Bloomfield](https://lingomap.net/en/town/bloomfield/)
 - [Brooklyn](https://lingomap.net/en/town/brooklyn/)
@@ -61,6 +63,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
 - [West Caldwell](https://lingomap.net/en/town/west-caldwell/)
+- [Woodland Park](https://lingomap.net/en/town/woodland-park/)
 - [Yardley](https://lingomap.net/en/town/yardley/)
 - [Z dojazdem](https://lingomap.net/en/town/z-dojazdem/)
 
@@ -207,6 +210,8 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Zofia Spagnuolo – AAA Travel](https://lingomap.net/en/place/zofia-spagnuolo-aaa-travel/): Travel advisor, Hackensack (speaks Polish)
 - [Polska Szkoła w Manville](https://lingomap.net/en/place/polska-szkola-w-manville/): Polish Saturday school, also adults, Manville (speaks Polish)
 - [Dagmara Kubisiak – tłumaczka](https://lingomap.net/en/place/dagmara-kubisiak-tlumaczka/): Court & medical interpreter PL–EN, South Amboy (speaks Polish)
+- [TheraPhysical – Lyndhurst](https://lingomap.net/en/place/theraphysical-lyndhurst/): Physical therapy, Lyndhurst (Polish to be confirmed)
+- [TheraPhysical – Woodland Park](https://lingomap.net/en/place/theraphysical-woodland-park/): Physical therapy, Woodland Park (Polish to be confirmed)
 - [Chestnut Hill Residence](https://lingomap.net/en/place/chestnut-hill-residence/): Assisted living & nursing home, Passaic (speaks Polish)
 - [American Polish Care](https://lingomap.net/en/place/american-polish-care/): Home care, Maple Shade (speaks Polish)
 - [Polish Homecare Service](https://lingomap.net/en/place/polish-homecare-service/): Home care, New Brunswick (Polish to be confirmed)

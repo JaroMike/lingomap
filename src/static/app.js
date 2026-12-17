@@ -149,6 +149,10 @@ else if(/instagram\.com/.test(h))act='instagram';else if(/facebook\.com/.test(h)
 else if(/wa\.me|^sms:|fb-messenger/.test(h))act='wyslij';
 else if(/^https?:/.test(h)&&h.indexOf(location.host)<0)act='strona';
 if(act)send(CF,{'entry.535114890':id,'entry.106406192':act});},true);
+var KF='https://docs.google.com/forms/d/e/1FAIpQLSeKnaOwNO7aGLM1ptBGNPbl5Kgwt2hcWnAJOjvet9ZzyT6aBg/formResponse';
+document.querySelectorAll('.cform').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();var q=function(n){return f.querySelector('[name='+n+']').value.trim()};
+if(q('hp')){f.innerHTML='<p class="nlok">'+f.getAttribute('data-ok')+'</p>';return}if(!q('m')||!q('e'))return;
+send(KF,{'entry.758321976':q('n'),'entry.335746922':q('e'),'entry.250023461':q('m'),'entry.1989436681':location.pathname});f.innerHTML='<p class="nlok">'+f.getAttribute('data-ok')+'</p>';});});
 document.querySelectorAll('.nlform').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();var v=f.querySelector('input').value.trim();if(!v)return;
 send(NF,{'entry.1259993646':v});f.innerHTML='<p class="nlok">'+f.getAttribute('data-ok')+'</p>';});});
 })();

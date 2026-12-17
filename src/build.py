@@ -864,12 +864,15 @@ for L in ("pl", "en"):
 <h2 id="kontakt">Kontakt</h2>
 <p>Masz pytanie, pomysł albo chcesz coś poprawić? Napisz do nas – odpowiadamy po polsku i po angielsku.</p>
 <p class="cbtns"><a class="pill" href="mailto:lingomap.us@gmail.com?subject=Lingomap%20%E2%80%93%20wiadomo%C5%9B%C4%87%20ze%20strony">Napisz e-mail</a> <a class="pill ghost" href="https://m.me/lingomap.us" target="_blank" rel="noopener">Messenger</a> <a class="pill ghost" href="https://ig.me/m/lingomap.us" target="_blank" rel="noopener">Instagram</a></p>
+<p class="cfh">Albo napisz tutaj:</p>
+<form class="cform" data-ok="Dziękujemy! Wiadomość wysłana – odpiszemy najszybciej, jak się da 💛"><label class="sr" for="cfn">Imię</label><input id="cfn" name="n" type="text" autocomplete="name" placeholder="Imię" maxlength="80"><label class="sr" for="cfe">E-mail (żebyśmy mogli odpisać)</label><input id="cfe" name="e" type="email" autocomplete="email" required placeholder="E-mail (żebyśmy mogli odpisać)" maxlength="120"><label class="sr" for="cfm">Twoja wiadomość</label><textarea id="cfm" name="m" required rows="5" placeholder="Twoja wiadomość" maxlength="3000"></textarea><input name="hp" type="text" tabindex="-1" autocomplete="off" class="cfhp" aria-hidden="true"><button class="pill" type="submit">Wyślij wiadomość</button></form>
 <p>E-mail: <a href="mailto:lingomap.us@gmail.com">lingomap.us@gmail.com</a><br>Instagram: <a href="https://www.instagram.com/lingomap.us/" target="_blank" rel="noopener">@lingomap.us</a> · Facebook: <a href="https://www.facebook.com/lingomap.us" target="_blank" rel="noopener">Lingomap</a></p>
 <p>Coś się nie zgadza albo chcesz dodać swoją firmę? <a href="{FORM_URL}" target="_blank" rel="noopener">Wypełnij krótki formularz →</a></p>
 <h2 id="prywatnosc">Prywatność</h2>
 <ul><li>Strona nie wymaga logowania i nie wyświetla reklam.</li>
 <li>Newsletter: jeśli się zapiszesz, Twój e-mail zapisujemy tylko po to, żeby wysyłać cotygodniowy mail. Wypisać się możesz w każdej chwili – wystarczy odpisać na maila.</li>
 <li>Liczymy anonimowo kliknięcia w przyciski przy wpisach (np. „Zadzwoń”, „Mapa Google”), żeby wiedzieć, co jest przydatne. Nie zapisujemy przy tym danych osobowych.</li>
+<li>Formularz kontaktowy: imię, e-mail i wiadomość trafiają tylko do nas i służą wyłącznie do odpowiedzi.</li>
 <li>Twoja ocena gwiazdkowa jest zapamiętywana tylko w Twojej przeglądarce.</li>
 <li>Mapa korzysta z OpenFreeMap i OpenStreetMap.</li></ul>
 </main>"""
@@ -886,12 +889,15 @@ for L in ("pl", "en"):
 <h2 id="contact">Contact</h2>
 <p>Have a question, an idea, or something to correct? Write to us – we reply in Polish and English.</p>
 <p class="cbtns"><a class="pill" href="mailto:lingomap.us@gmail.com?subject=Lingomap%20%E2%80%93%20message%20from%20the%20site">Send an email</a> <a class="pill ghost" href="https://m.me/lingomap.us" target="_blank" rel="noopener">Messenger</a> <a class="pill ghost" href="https://ig.me/m/lingomap.us" target="_blank" rel="noopener">Instagram</a></p>
+<p class="cfh">Or write here:</p>
+<form class="cform" data-ok="Thank you! Message sent – we’ll reply as soon as we can 💛"><label class="sr" for="cfn">Name</label><input id="cfn" name="n" type="text" autocomplete="name" placeholder="Name" maxlength="80"><label class="sr" for="cfe">Email (so we can reply)</label><input id="cfe" name="e" type="email" autocomplete="email" required placeholder="Email (so we can reply)" maxlength="120"><label class="sr" for="cfm">Your message</label><textarea id="cfm" name="m" required rows="5" placeholder="Your message" maxlength="3000"></textarea><input name="hp" type="text" tabindex="-1" autocomplete="off" class="cfhp" aria-hidden="true"><button class="pill" type="submit">Send message</button></form>
 <p>Email: <a href="mailto:lingomap.us@gmail.com">lingomap.us@gmail.com</a><br>Instagram: <a href="https://www.instagram.com/lingomap.us/" target="_blank" rel="noopener">@lingomap.us</a> · Facebook: <a href="https://www.facebook.com/lingomap.us" target="_blank" rel="noopener">Lingomap</a></p>
 <p>Something wrong, or want to add your business? <a href="{FORM_URL}" target="_blank" rel="noopener">Fill in a short form →</a></p>
 <h2 id="privacy">Privacy</h2>
 <ul><li>No login and no ads.</li>
 <li>Newsletter: if you sign up, we keep your email only to send the weekly email. Unsubscribe anytime by replying to it.</li>
 <li>We anonymously count clicks on listing buttons (like “Call” or “Google Maps”) to see what is useful. No personal data is stored.</li>
+<li>Contact form: your name, email and message go only to us and are used only to reply.</li>
 <li>Your star rating is remembered only in your own browser.</li>
 <li>The map uses OpenFreeMap and OpenStreetMap.</li></ul>
 </main>"""

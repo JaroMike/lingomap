@@ -2318,6 +2318,46 @@
   ]
  },
  {
+  "k": "pt",
+  "s": [
+   "Fizjoterapia",
+   "Physical therapy"
+  ],
+  "w": "https://www.theraphysical.com",
+  "v": false,
+  "o": "lokalizacja podana przez firmę · także Garfield i Wallington",
+  "added": "2026-12-16",
+  "lang": [
+   "pl"
+  ],
+  "n": "TheraPhysical – Lyndhurst",
+  "a": "623 Ridge Rd",
+  "t": "Lyndhurst",
+  "p": "(201) 340-4656",
+  "y": 40.8021,
+  "x": -74.1234
+ },
+ {
+  "k": "pt",
+  "s": [
+   "Fizjoterapia",
+   "Physical therapy"
+  ],
+  "w": "https://www.theraphysical.com",
+  "v": false,
+  "o": "lokalizacja podana przez firmę · także Garfield i Wallington",
+  "added": "2026-12-16",
+  "lang": [
+   "pl"
+  ],
+  "n": "TheraPhysical – Woodland Park",
+  "a": "1030 McBride Ave",
+  "t": "Woodland Park",
+  "p": "(973) 339-9913",
+  "y": 40.8937,
+  "x": -74.2071
+ },
+ {
   "k": "den",
   "n": "Dr Nicole Czajka – ortodontka (Mountainside Family Dental)",
   "s": [
@@ -2642,6 +2682,30 @@
   ],
   "img": [
    "christmas-play-newark.jpg"
+  ]
+ },
+ {
+  "k": "fest",
+  "n": "Christmas Market – F. Chopin Polish School, Allamuchy",
+  "s": [
+   "Kiermasz świąteczny polskiej szkoły: pierogi, ciasta i chleb, wędliny, miód, bursztyn, ozdoby",
+   "Polish school Christmas market: pierogi, cakes and bread, smoked meats, honey, amber, ornaments"
+  ],
+  "a": "Mountain Villa School, 1686 County Rd 517",
+  "t": "Allamuchy",
+  "o": "sobota 19.12.2026 · 9:00–13:00 · kiermasz świąteczny F. Chopin Polish School · stoiska z plakatu: pierogi, ciasta i chleb, wędliny Jack's Smokehouse, miód, biżuteria i bursztyn, ozdoby i witraże, obrusy i świece z wosku, bluzy",
+  "v": true,
+  "y": 40.9144,
+  "x": -74.8133,
+  "d": "2026-12-19",
+  "end": "2026-12-19",
+  "tm": "9:00–13:00",
+  "added": "2026-12-16",
+  "lang": [
+   "pl"
+  ],
+  "img": [
+   "christmas-market-chopin-allamuchy.jpg"
   ]
  },
  {
