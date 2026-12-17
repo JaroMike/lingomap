@@ -18,6 +18,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Sylwester 2026/2027 – MLR Sala Przyjęć (Port Jervis)](https://lingomap.net/en/place/sylwester-2026-2027-mlr-sala-przyjec-port-jervis/): 2026-12-31 19:00, Port Jervis
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
+- [Noworoczne Kolędowanie w Polish Plates – West Milford](https://lingomap.net/en/place/noworoczne-koledowanie-w-polish-plates-west-milford/): 2027-01-16 14:00 i 18:30, West Milford
 - [Bal charytatywny – Akademia Młodej Polonii](https://lingomap.net/en/place/bal-charytatywny-akademia-mlodej-polonii/): 2027-01-30, Moonachie
 - [Bal Walentynkowy „Winter Wonderland” – Polska Szkoła im. św. Faustyny](https://lingomap.net/en/place/bal-walentynkowy-winter-wonderland-polska-szkola-im-sw-faustyny/): 2027-01-30 19:30, Howard Beach
 
@@ -63,6 +64,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
 - [West Caldwell](https://lingomap.net/en/town/west-caldwell/)
+- [West Milford](https://lingomap.net/en/town/west-milford/)
 - [Woodland Park](https://lingomap.net/en/town/woodland-park/)
 - [Yardley](https://lingomap.net/en/town/yardley/)
 - [Z dojazdem](https://lingomap.net/en/town/z-dojazdem/)
