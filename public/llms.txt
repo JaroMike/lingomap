@@ -45,10 +45,8 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Mahwah](https://lingomap.net/en/town/mahwah/)
 - [Manalapan](https://lingomap.net/en/town/manalapan/)
 - [Manville](https://lingomap.net/en/town/manville/)
-- [Maple Shade](https://lingomap.net/en/town/maple-shade/)
 - [Moonachie](https://lingomap.net/en/town/moonachie/)
 - [Mountainside](https://lingomap.net/en/town/mountainside/)
-- [New Brunswick](https://lingomap.net/en/town/new-brunswick/)
 - [Newark](https://lingomap.net/en/town/newark/)
 - [Passaic](https://lingomap.net/en/town/passaic/)
 - [Perth Amboy](https://lingomap.net/en/town/perth-amboy/)
@@ -95,7 +93,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Florists](https://lingomap.net/en/category/florists/)
 - [Preschools & daycare](https://lingomap.net/en/category/preschools/)
 - [Psychologists & therapists](https://lingomap.net/en/category/psychologists-therapists/)
-- [Senior care](https://lingomap.net/en/category/senior-care/)
 - [Real estate agents](https://lingomap.net/en/category/real-estate-agents/)
 
 ## Places
@@ -214,8 +211,5 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Dagmara Kubisiak – tłumaczka](https://lingomap.net/en/place/dagmara-kubisiak-tlumaczka/): Court & medical interpreter PL–EN, South Amboy (speaks Polish)
 - [TheraPhysical – Lyndhurst](https://lingomap.net/en/place/theraphysical-lyndhurst/): Physical therapy, Lyndhurst (speaks Polish)
 - [TheraPhysical – Woodland Park](https://lingomap.net/en/place/theraphysical-woodland-park/): Physical therapy, Woodland Park (speaks Polish)
-- [American Polish Care](https://lingomap.net/en/place/american-polish-care/): Home care, Maple Shade (speaks Polish)
-- [Polish Homecare Service](https://lingomap.net/en/place/polish-homecare-service/): Home care, New Brunswick (Polish to be confirmed)
-- [Polish Home Service](https://lingomap.net/en/place/polish-home-service/): Home care & companionship for seniors, Brooklyn (speaks Polish)
 - [Anna Obrycki – agentka nieruchomości (United Real Estate)](https://lingomap.net/en/place/anna-obrycki-agentka-nieruchomosci-united-real-estate/): Buying, selling and renting homes, Fair Lawn (speaks Polish)
 - [Mauro Psychology – dr Sabina Mauro, PsyD](https://lingomap.net/en/place/mauro-psychology-dr-sabina-mauro-psyd/): Psychologist for adults: PTSD, trauma, anxiety, depression; also online, Yardley (speaks Polish)
