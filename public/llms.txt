@@ -214,7 +214,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Dagmara Kubisiak – tłumaczka](https://lingomap.net/en/place/dagmara-kubisiak-tlumaczka/): Court & medical interpreter PL–EN, South Amboy (speaks Polish)
 - [TheraPhysical – Lyndhurst](https://lingomap.net/en/place/theraphysical-lyndhurst/): Physical therapy, Lyndhurst (speaks Polish)
 - [TheraPhysical – Woodland Park](https://lingomap.net/en/place/theraphysical-woodland-park/): Physical therapy, Woodland Park (speaks Polish)
-- [Chestnut Hill Residence](https://lingomap.net/en/place/chestnut-hill-residence/): Assisted living & nursing home, Passaic (speaks Polish)
 - [American Polish Care](https://lingomap.net/en/place/american-polish-care/): Home care, Maple Shade (speaks Polish)
 - [Polish Homecare Service](https://lingomap.net/en/place/polish-homecare-service/): Home care, New Brunswick (Polish to be confirmed)
 - [Polish Home Service](https://lingomap.net/en/place/polish-home-service/): Home care & companionship for seniors, Brooklyn (speaks Polish)

@@ -4393,47 +4393,6 @@
   ]
  },
  {
-  "id": "chestnut-hill-residence",
-  "k": "senior",
-  "n": "Chestnut Hill Residence",
-  "s": [
-   "Assisted living i dom opieki",
-   "Assisted living & nursing home"
-  ],
-  "a": "338 Chestnut St",
-  "t": "Passaic",
-  "p": "(973) 777-7800",
-  "w": "",
-  "ig": "",
-  "o": "personel mówi po polsku i hiszpańsku (wg A Place for Mom) · także memory care",
-  "v": true,
-  "lat": 40.86502,
-  "lng": -74.13537,
-  "approx": false,
-  "f": false,
-  "fd": "",
-  "desc": "",
-  "hrs": "",
-  "img": [],
-  "d": "",
-  "end": "",
-  "tm": "",
-  "wk": [],
-  "added": "2026-12-14",
-  "eng": false,
-  "st": "NJ",
-  "sc": [
-   "al",
-   "nh",
-   "mem"
-  ],
-  "lic": "16A001 (NJ)",
-  "lang": [
-   "pl",
-   "es"
-  ]
- },
- {
   "id": "american-polish-care",
   "k": "senior",
   "n": "American Polish Care",
