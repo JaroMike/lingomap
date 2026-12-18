@@ -4919,5 +4919,41 @@
   "lang": [
    "pl"
   ]
+ },
+ {
+  "id": "holiday-fair-three-saints-cultural-center-garfield",
+  "k": "fest",
+  "n": "Holiday Fair – Three Saints Cultural Center, Garfield",
+  "s": [
+   "Świąteczny kiermasz: herbaciarnia, domowe ciasta i ciasteczka, zupa, ozdoby, loteria; wstęp wolny",
+   "Holiday fair: tea room, homemade cookies and cakes, soup, Christmas corner, raffles; free admission"
+  ],
+  "a": "464 Outwater Lane",
+  "t": "Garfield",
+  "p": "",
+  "w": "",
+  "ig": "",
+  "o": "sobota 19.12.2026 · 12:00–17:00 · wstęp wolny · herbaciarnia (Russian Tea-room), domowe ciasta i ciasteczka, ciepłe napoje, zupa na miejscu i na wynos, kącik świąteczny, rękodzieło, loteria · pinezka orientacyjna",
+  "v": false,
+  "lat": 40.8768,
+  "lng": -74.1012,
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [
+   "holiday-fair-three-saints-garfield.jpg"
+  ],
+  "d": "2026-12-19",
+  "end": "2026-12-19",
+  "tm": "12:00–17:00",
+  "wk": [],
+  "added": "2026-12-18",
+  "eng": true,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": []
  }
 ]
