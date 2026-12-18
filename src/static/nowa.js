@@ -13,7 +13,7 @@ var ICON={
  pin:'M12 21s-7-6.5-7-12a7 7 0 1 1 14 0c0 5.5-7 12-7 12zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',
  post:'M4 5h16v11H8l-4 4V5zM8 9h8M8 12h5'
 };
-function svg(d,s){return '<svg width="'+(s||28)+'" height="'+(s||28)+'" viewBox="0 0 24 24" fill="none" stroke="#A9573A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"></path></svg>'}
+function svg(d,s){return '<svg width="'+(s||28)+'" height="'+(s||28)+'" viewBox="0 0 24 24" fill="none" stroke="#C5152F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"></path></svg>'}
 
 /* ---- Wydarzenia i tablica: jedna lista wg dat, ogłoszenia bez daty na końcu (Magda, 16.12) ---- */
 var box=document.getElementById('evlist'),EV=J('evdata'),NT=J('notedata')||[];
@@ -111,7 +111,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){retur
 function csv(t){var r=[],row=[],f='',q=false;for(var i=0;i<t.length;i++){var c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else{if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'){row.push(f);r.push(row);row=[];f=''}else if(c!='\r')f+=c}}if(f||row.length){row.push(f);r.push(row)}return r}
 function drive(u){var m=String(u||'').match(/[?&]id=([\w-]+)|\/d\/([\w-]+)/);return m?'https://drive.google.com/thumbnail?id='+(m[1]||m[2])+'&sz=w1000':''}
 function safe(u){u=String(u||'').trim();if(/^https?:\/\//i.test(u))return u;if(/^(www\.|instagram\.com|facebook\.com|m\.me)/i.test(u))return 'https://'+u;if(/^@[\w.]+$/.test(u))return 'https://www.instagram.com/'+u.slice(1)+'/';return ''}
-var BAG='<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#A9573A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8zM9 8V6a3 3 0 0 1 6 0v2"></path></svg>';
+var BAG='<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#C5152F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8zM9 8V6a3 3 0 0 1 6 0v2"></path></svg>';
 function chips(){var bar=document.getElementById('mchips'),grid=document.getElementById('mgrid');if(!bar||!grid)return;
  var have={};grid.querySelectorAll('.mcard[data-k]').forEach(function(c){have[c.getAttribute('data-k')]=1});
  var n=0;bar.querySelectorAll('button[data-k]').forEach(function(b){var k=b.getAttribute('data-k');if(k){b.hidden=!have[k];if(have[k])n++}});

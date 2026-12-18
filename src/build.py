@@ -516,7 +516,7 @@ NI = {"school": "M3 9l9-5 9 5-9 5-9-5zM7 11v5c3 2 7 2 10 0v-5",
 NCATS = ["school", "kid", "dom", "fest", "doc", "sal", "shop", "tax"]  # „kid” i „dom” zostają mimo małej liczby wpisów (decyzja 1A)
 
 def n_svg(d, s=30):
-    return f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="#A9573A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{d}"></path></svg>'
+    return f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="#C5152F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{d}"></path></svg>'
 
 def n_img_for_event(p):
     if p["img"]: return "/zdjecia/" + p["img"][0]
@@ -753,7 +753,7 @@ for L in ("pl", "en"):
       {share_block(L, u, p['n'], p['s'][0 if L=='pl' else 1])}
       <p class="small">{' '.join(notes)}</p><p class="small">{t['report']}</p>
     </section>
-    <aside class="pside"><div id="map" class="small-map" data-lat="{p['lat']}" data-lng="{p['lng']}" data-c="#A9573A" aria-label="{t['nav_map']}"></div>{nearh}</aside>
+    <aside class="pside"><div id="map" class="small-map" data-lat="{p['lat']}" data-lng="{p['lng']}" data-c="#C5152F" aria-label="{t['nav_map']}"></div>{nearh}</aside>
   </div>
   <p class="back"><a class="more" href="{url_town(p['t'], L)}">{t['see_town']} {e(p['t'])} →</a></p>
 </main>"""
