@@ -753,7 +753,7 @@ for L in ("pl", "en"):
       {share_block(L, u, p['n'], p['s'][0 if L=='pl' else 1])}
       <p class="small">{' '.join(notes)}</p><p class="small">{t['report']}</p>
     </section>
-    <aside class="pside"><div id="map" class="small-map" data-lat="{p['lat']}" data-lng="{p['lng']}" data-c="#C5152F" aria-label="{t['nav_map']}"></div>{nearh}</aside>
+    <aside class="pside"><div id="map" class="small-map" data-lat="{p['lat']}" data-lng="{p['lng']}" data-c="#A9573A" aria-label="{t['nav_map']}"></div>{nearh}</aside>
   </div>
   <p class="back"><a class="more" href="{url_town(p['t'], L)}">{t['see_town']} {e(p['t'])} →</a></p>
 </main>"""
