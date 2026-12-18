@@ -441,3 +441,6 @@ html,body.nw{overflow-x:clip}
 .cform input:focus,.cform textarea:focus{border-color:var(--terra)}
 .cform .pill{align-self:flex-start}
 .cform .cfhp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+/* Delikatna flaga – polski akcent (Magda 18.12: mała flaga przy logo i przy „mówi po polsku”) */
+.brandw::after{content:"";display:inline-block;width:.56em;height:.38em;margin-left:.3em;border-radius:2px;background:linear-gradient(#fff 50%,#D4213D 50%);box-shadow:0 0 0 1px rgba(74,50,38,.22);vertical-align:.08em}
+.fok::before,.nw .tag.ok::before{content:"";display:inline-block;width:1em;height:.66em;margin-right:.38em;border-radius:1.5px;background:linear-gradient(#fff 50%,#D4213D 50%);box-shadow:0 0 0 1px rgba(74,50,38,.22);vertical-align:-.02em}
