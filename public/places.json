@@ -1,6 +1,6 @@
 {
  "name": "Lingomap",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "license": "Business contact data from public sources; please link back to lingomap.net",
  "places": [
   {
@@ -1808,20 +1808,6 @@
    "date": "2026-12-19",
    "url_pl": "https://lingomap.net/miejsce/jaselka-szkolne-akademia-mlodej-polonii/",
    "url_en": "https://lingomap.net/en/place/jaselka-szkolne-akademia-mlodej-polonii/"
-  },
-  {
-   "name": "Jasełka w Centrum Seniora „Krakus”",
-   "category": "Festivals & events",
-   "address": "176 Java St (Polish Slavic Center)",
-   "town": "Brooklyn",
-   "state": "NY",
-   "phone": null,
-   "website": null,
-   "polish_confirmed": true,
-   "pin_approximate": false,
-   "date": "2026-12-17",
-   "url_pl": "https://lingomap.net/miejsce/jaselka-w-centrum-seniora-krakus/",
-   "url_en": "https://lingomap.net/en/place/jaselka-w-centrum-seniora-krakus/"
   },
   {
    "name": "Margo S. – świąteczny koncert jazzowy, Teaneck",
