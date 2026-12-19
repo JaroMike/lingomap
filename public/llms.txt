@@ -1,12 +1,11 @@
 # Lingomap
 
 > Lingomap (https://lingomap.net) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools, kids activities and Polish community events across the United States, growing city by city and state by state.
-Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-18.
+Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-19.
 ## Data
 - [All places as JSON](https://lingomap.net/places.json): name, category, address, phone, whether Polish is confirmed
 
 ## Upcoming events
-- [Wspólne kolędowanie – Akademia Młodej Polonii](https://lingomap.net/en/place/wspolne-koledowanie-akademia-mlodej-polonii/): 2026-12-18 19:00, Clifton
 - [Children's Holiday Smile – koncert charytatywny](https://lingomap.net/en/place/children-s-holiday-smile-koncert-charytatywny/): 2026-12-19 11:00, Brooklyn
 - [Jasełka szkolne – Akademia Młodej Polonii](https://lingomap.net/en/place/jaselka-szkolne-akademia-mlodej-polonii/): 2026-12-19 12:30, Clifton
 - [Christmas Market – F. Chopin Polish School, Allamuchy](https://lingomap.net/en/place/christmas-market-f-chopin-polish-school-allamuchy/): 2026-12-19 9:00–13:00, Allamuchy
