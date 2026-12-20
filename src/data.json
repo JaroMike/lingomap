@@ -4283,44 +4283,6 @@
   ]
  },
  {
-  "id": "children-s-holiday-smile-koncert-charytatywny",
-  "k": "fest",
-  "n": "Children's Holiday Smile – koncert charytatywny",
-  "s": [
-   "Świąteczny koncert dla dzieci z domu dziecka w Polsce, 19 grudnia 2026",
-   "Charity holiday concert for children from an orphanage in Poland, Dec 19, 2026"
-  ],
-  "a": "PSFCU, 140 Greenpoint Ave",
-  "t": "Brooklyn",
-  "p": "",
-  "w": "https://poland.us/en/concert-childrens-holiday-smile-at-psfcu-in-greenpoint/",
-  "ig": "",
-  "o": "sobota 19.12.2026 · 11:00 · występują: Kris (gitara, śpiew), Daga (śpiew), Krzysztof (organy) · datki dla dzieci z domu dziecka w Polsce",
-  "v": true,
-  "lat": 40.73,
-  "lng": -73.9555,
-  "approx": false,
-  "f": false,
-  "fd": "",
-  "desc": "",
-  "hrs": "",
-  "img": [
-   "childrens-holiday-smile-1.jpg"
-  ],
-  "d": "2026-12-19",
-  "end": "2026-12-19",
-  "tm": "11:00",
-  "wk": [],
-  "added": "2026-12-13",
-  "eng": false,
-  "st": "NY",
-  "sc": [],
-  "lic": "",
-  "lang": [
-   "pl"
-  ]
- },
- {
   "id": "boys-koncert-w-wisla-club-garfield",
   "k": "fest",
   "n": "BOYS – koncert w Wisła Club, Garfield",
@@ -4431,42 +4393,6 @@
   ]
  },
  {
-  "id": "jaselka-szkolne-akademia-mlodej-polonii",
-  "k": "fest",
-  "n": "Jasełka szkolne – Akademia Młodej Polonii",
-  "s": [
-   "Jasełka w wykonaniu młodszych uczniów, 19 grudnia 2026",
-   "School Nativity play by the younger students, Dec 19, 2026"
-  ],
-  "a": "49 Speer Ave (sala pod kościołem St. John Kanty)",
-  "t": "Clifton",
-  "p": "(201) 575-9630",
-  "w": "https://www.facebook.com/youngpoloniaacademy",
-  "ig": "",
-  "o": "sobota 19.12.2026 · 12:30 · sala pod kościołem St. John Kanty · jasełka młodszych uczniów Akademii Młodej Polonii · całymi rodzinami",
-  "v": true,
-  "lat": 40.8648,
-  "lng": -74.1418,
-  "approx": false,
-  "f": false,
-  "fd": "",
-  "desc": "",
-  "hrs": "",
-  "img": [],
-  "d": "2026-12-19",
-  "end": "2026-12-19",
-  "tm": "12:30",
-  "wk": [],
-  "added": "2026-12-16",
-  "eng": false,
-  "st": "NJ",
-  "sc": [],
-  "lic": "",
-  "lang": [
-   "pl"
-  ]
- },
- {
   "id": "margo-s-swiateczny-koncert-jazzowy-teaneck",
   "k": "fest",
   "n": "Margo S. – świąteczny koncert jazzowy, Teaneck",
@@ -4540,44 +4466,6 @@
   "lic": "",
   "lang": [
    "en"
-  ]
- },
- {
-  "id": "christmas-market-f-chopin-polish-school-allamuchy",
-  "k": "fest",
-  "n": "Christmas Market – F. Chopin Polish School, Allamuchy",
-  "s": [
-   "Kiermasz świąteczny polskiej szkoły: pierogi, ciasta i chleb, wędliny, miód, bursztyn, ozdoby",
-   "Polish school Christmas market: pierogi, cakes and bread, smoked meats, honey, amber, ornaments"
-  ],
-  "a": "Mountain Villa School, 1686 County Rd 517",
-  "t": "Allamuchy",
-  "p": "",
-  "w": "",
-  "ig": "",
-  "o": "sobota 19.12.2026 · 9:00–13:00 · kiermasz świąteczny F. Chopin Polish School · stoiska z plakatu: pierogi, ciasta i chleb, wędliny Jack's Smokehouse, miód, biżuteria i bursztyn, ozdoby i witraże, obrusy i świece z wosku, bluzy",
-  "v": true,
-  "lat": 40.9144,
-  "lng": -74.8133,
-  "approx": false,
-  "f": false,
-  "fd": "",
-  "desc": "",
-  "hrs": "",
-  "img": [
-   "christmas-market-chopin-allamuchy.jpg"
-  ],
-  "d": "2026-12-19",
-  "end": "2026-12-19",
-  "tm": "9:00–13:00",
-  "wk": [],
-  "added": "2026-12-16",
-  "eng": false,
-  "st": "NJ",
-  "sc": [],
-  "lic": "",
-  "lang": [
-   "pl"
   ]
  },
  {
@@ -4691,41 +4579,5 @@
   "lang": [
    "pl"
   ]
- },
- {
-  "id": "holiday-fair-three-saints-cultural-center-garfield",
-  "k": "fest",
-  "n": "Holiday Fair – Three Saints Cultural Center, Garfield",
-  "s": [
-   "Świąteczny kiermasz: herbaciarnia, domowe ciasta i ciasteczka, zupa, ozdoby, loteria; wstęp wolny",
-   "Holiday fair: tea room, homemade cookies and cakes, soup, Christmas corner, raffles; free admission"
-  ],
-  "a": "464 Outwater Lane",
-  "t": "Garfield",
-  "p": "",
-  "w": "",
-  "ig": "",
-  "o": "sobota 19.12.2026 · 12:00–17:00 · wstęp wolny · herbaciarnia (Russian Tea-room), domowe ciasta i ciasteczka, ciepłe napoje, zupa na miejscu i na wynos, kącik świąteczny, rękodzieło, loteria · pinezka orientacyjna",
-  "v": false,
-  "lat": 40.8768,
-  "lng": -74.1012,
-  "approx": true,
-  "f": false,
-  "fd": "",
-  "desc": "",
-  "hrs": "",
-  "img": [
-   "holiday-fair-three-saints-garfield.jpg"
-  ],
-  "d": "2026-12-19",
-  "end": "2026-12-19",
-  "tm": "12:00–17:00",
-  "wk": [],
-  "added": "2026-12-18",
-  "eng": true,
-  "st": "NJ",
-  "sc": [],
-  "lic": "",
-  "lang": []
  }
 ]
