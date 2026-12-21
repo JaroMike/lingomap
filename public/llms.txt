@@ -1,14 +1,11 @@
 # Lingomap
 
 > Lingomap (https://lingomap.net) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools, kids activities and Polish community events across the United States, growing city by city and state by state.
-Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-20.
+Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-21.
 ## Data
 - [All places as JSON](https://lingomap.net/places.json): name, category, address, phone, whether Polish is confirmed
 
 ## Upcoming events
-- [Wielkie Kolędowanie – Trenton](https://lingomap.net/en/place/wielkie-koledowanie-trenton/): 2026-12-20 19:30, Trenton
-- [Margo S. – świąteczny koncert jazzowy, Teaneck](https://lingomap.net/en/place/margo-s-swiateczny-koncert-jazzowy-teaneck/): 2026-12-20 16:00, Teaneck
-- [Christmas Play and Children's Gift Giveaway – Newark](https://lingomap.net/en/place/christmas-play-and-children-s-gift-giveaway-newark/): 2026-12-20 14:30, Newark
 - [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): 2026-12-31 od 17:00, Wallington
 - [Sylwester 2026/2027 – MLR Sala Przyjęć (Port Jervis)](https://lingomap.net/en/place/sylwester-2026-2027-mlr-sala-przyjec-port-jervis/): 2026-12-31 19:00, Port Jervis
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
@@ -51,7 +48,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [South Amboy](https://lingomap.net/en/town/south-amboy/)
 - [South River](https://lingomap.net/en/town/south-river/)
 - [Staten Island](https://lingomap.net/en/town/staten-island/)
-- [Teaneck](https://lingomap.net/en/town/teaneck/)
 - [Trenton](https://lingomap.net/en/town/trenton/)
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)

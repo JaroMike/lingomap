@@ -1,6 +1,6 @@
 {
  "name": "Lingomap",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "license": "Business contact data from public sources; please link back to lingomap.net",
  "places": [
   {
@@ -1628,20 +1628,6 @@
    "url_en": "https://lingomap.net/en/place/noworoczne-koledowanie-w-polish-plates-west-milford/"
   },
   {
-   "name": "Wielkie Kolędowanie – Trenton",
-   "category": "Festivals & events",
-   "address": "St. Hedwig Church, 872 Brunswick Ave",
-   "town": "Trenton",
-   "state": "NJ",
-   "phone": null,
-   "website": "https://koncertowapolonia.com/wydarzenie/trenton-wielkie-koledowanie/",
-   "polish_confirmed": true,
-   "pin_approximate": true,
-   "date": "2026-12-20",
-   "url_pl": "https://lingomap.net/miejsce/wielkie-koledowanie-trenton/",
-   "url_en": "https://lingomap.net/en/place/wielkie-koledowanie-trenton/"
-  },
-  {
    "name": "TheraPhysical – Lyndhurst",
    "category": "Physical therapy",
    "address": "623 Ridge Rd",
@@ -1710,34 +1696,6 @@
    "date": null,
    "url_pl": "https://lingomap.net/miejsce/mauro-psychology-dr-sabina-mauro-psyd/",
    "url_en": "https://lingomap.net/en/place/mauro-psychology-dr-sabina-mauro-psyd/"
-  },
-  {
-   "name": "Margo S. – świąteczny koncert jazzowy, Teaneck",
-   "category": "Festivals & events",
-   "address": "Brush Culture Jazz Club and Restaurant, 482 Cedar Ln",
-   "town": "Teaneck",
-   "state": "NJ",
-   "phone": null,
-   "website": "https://www.brvshcul7ur3.com",
-   "polish_confirmed": true,
-   "pin_approximate": false,
-   "date": "2026-12-20",
-   "url_pl": "https://lingomap.net/miejsce/margo-s-swiateczny-koncert-jazzowy-teaneck/",
-   "url_en": "https://lingomap.net/en/place/margo-s-swiateczny-koncert-jazzowy-teaneck/"
-  },
-  {
-   "name": "Christmas Play and Children's Gift Giveaway – Newark",
-   "category": "Festivals & events",
-   "address": "S. 9th Street & 13th Ave (Most Blessed Sacrament Friary)",
-   "town": "Newark",
-   "state": "NJ",
-   "phone": null,
-   "website": null,
-   "polish_confirmed": false,
-   "pin_approximate": false,
-   "date": "2026-12-20",
-   "url_pl": "https://lingomap.net/miejsce/christmas-play-and-children-s-gift-giveaway-newark/",
-   "url_en": "https://lingomap.net/en/place/christmas-play-and-children-s-gift-giveaway-newark/"
   },
   {
    "name": "Bal charytatywny – Akademia Młodej Polonii",
