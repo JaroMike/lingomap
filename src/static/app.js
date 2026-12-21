@@ -79,7 +79,7 @@ const grp=L.layerGroup();
 grp.addTo(map);
 const mk={};D.forEach(d=>{mk[d.id]=L.marker([d.lat,d.lng],{icon:d.f?icon(PK==='j'?'#A9573A':'#d4a640'):dot(U.cats[d.k].c),title:d.n,zIndexOffset:d.f?1000:0}).bindPopup(`<b>${esc(d.n)}</b><br>${esc(d.s)}<br>${esc(d.a)}, ${esc(d.t)}<br><a href="${d.u}">${U.L==='pl'?'Szczegóły':'Details'} →</a>`);grp.addLayer(mk[d.id]);
  mk[d.id].on('click',()=>{const c=document.querySelector(`.card[data-id="${d.id}"]`);if(c){if(c.hidden&&small()){lim=99999;apply(true)}document.querySelectorAll('.card.on').forEach(x=>x.classList.remove('on'));c.classList.add('on');if(window.innerWidth>=960)c.scrollIntoView({behavior:'smooth',block:'center'})}})});
-const fit=ids=>{const ll=ids.map(i=>mk[i].getLatLng());if(ll.length)map.fitBounds(L.latLngBounds(ll),{padding:[30,30],maxZoom:15})};
+const fit=ids=>{let ll=ids.map(i=>mk[i].getLatLng());const nr=ll.filter(p=>p.lat>38&&p.lng>-80);if(nr.length)ll=nr;if(ll.length)map.fitBounds(L.latLngBounds(ll),{padding:[30,30],maxZoom:15})};
 // wybór startowy: okolice Clifton/Wallington, jeśli to strona główna
 if(el.classList.contains('multi'))fit(D.map(d=>d.id));
 else fit(D.filter(d=>d.lat>40.83&&d.lat<40.92&&d.lng>-74.2).map(d=>d.id));

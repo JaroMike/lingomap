@@ -29,6 +29,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Elmwood Park](https://lingomap.net/en/town/elmwood-park/)
 - [Fair Lawn](https://lingomap.net/en/town/fair-lawn/)
 - [Garfield](https://lingomap.net/en/town/garfield/)
+- [Gretna](https://lingomap.net/en/town/gretna/)
 - [Hackensack](https://lingomap.net/en/town/hackensack/)
 - [Harrison](https://lingomap.net/en/town/harrison/)
 - [Howard Beach](https://lingomap.net/en/town/howard-beach/)
@@ -206,3 +207,4 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [TheraPhysical – Woodland Park](https://lingomap.net/en/place/theraphysical-woodland-park/): Physical therapy, Woodland Park (speaks Polish)
 - [Anna Obrycki – agentka nieruchomości (United Real Estate)](https://lingomap.net/en/place/anna-obrycki-agentka-nieruchomosci-united-real-estate/): Buying, selling and renting homes, Fair Lawn (speaks Polish)
 - [Mauro Psychology – dr Sabina Mauro, PsyD](https://lingomap.net/en/place/mauro-psychology-dr-sabina-mauro-psyd/): Psychologist for adults: PTSD, trauma, anxiety, depression; also online, Yardley (speaks Polish)
+- [Steel & Associates – kancelaria imigracyjna (#SteelNiePęka)](https://lingomap.net/en/place/steel-associates-kancelaria-imigracyjna-steelniepeka/): Immigration law: visas, deportation, ICE detention, federal court; clients across the US, Gretna (speaks Polish)
