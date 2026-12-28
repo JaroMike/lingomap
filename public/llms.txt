@@ -9,6 +9,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): 2026-12-31 od 17:00, Wallington
 - [Sylwester 2026/2027 – MLR Sala Przyjęć (Port Jervis)](https://lingomap.net/en/place/sylwester-2026-2027-mlr-sala-przyjec-port-jervis/): 2026-12-31 19:00, Port Jervis
 - [Wielki Bal Sylwestrowy 2026/2027 z zespołem Blue Sky – Brooklyn](https://lingomap.net/en/place/wielki-bal-sylwestrowy-2026-2027-z-zespolem-blue-sky-brooklyn/): 2026-12-31 20:00, Brooklyn
+- [Sylwester w kasynie Mohegan Sun – wyjazd z Luxe Ride Travels](https://lingomap.net/en/place/sylwester-w-kasynie-mohegan-sun-wyjazd-z-luxe-ride-travels/): 2026-12-31 wyjazd 19:00, Uncasville
 - [Orszak Trzech Króli – Most Sacred Heart of Jesus, Wallington](https://lingomap.net/en/place/orszak-trzech-kroli-most-sacred-heart-of-jesus-wallington/): 2027-01-03 13:00, Wallington
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
@@ -56,6 +57,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [South River](https://lingomap.net/en/town/south-river/)
 - [Staten Island](https://lingomap.net/en/town/staten-island/)
 - [Trenton](https://lingomap.net/en/town/trenton/)
+- [Uncasville](https://lingomap.net/en/town/uncasville/)
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
 - [West Caldwell](https://lingomap.net/en/town/west-caldwell/)
