@@ -1,7 +1,7 @@
 # Lingomap
 
 > Lingomap (https://lingomap.net) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools, kids activities and Polish community events across the United States, growing city by city and state by state.
-Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-27.
+Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-28.
 ## Data
 - [All places as JSON](https://lingomap.net/places.json): name, category, address, phone, whether Polish is confirmed
 
@@ -11,6 +11,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
 - [Noworoczne Kolędowanie w Polish Plates – West Milford](https://lingomap.net/en/place/noworoczne-koledowanie-w-polish-plates-west-milford/): 2027-01-16 14:00 i 18:30, West Milford
+- [Rekolekcje dla młodzieży – Amerykańska Częstochowa, Doylestown](https://lingomap.net/en/place/rekolekcje-dla-mlodziezy-amerykanska-czestochowa-doylestown/): 2027-01-23, Doylestown
 - [Bal charytatywny – Akademia Młodej Polonii](https://lingomap.net/en/place/bal-charytatywny-akademia-mlodej-polonii/): 2027-01-30, Moonachie
 - [Bal Walentynkowy „Winter Wonderland” – Polska Szkoła im. św. Faustyny](https://lingomap.net/en/place/bal-walentynkowy-winter-wonderland-polska-szkola-im-sw-faustyny/): 2027-01-30 19:30, Howard Beach
 
@@ -21,6 +22,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Clark](https://lingomap.net/en/town/clark/)
 - [Clifton](https://lingomap.net/en/town/clifton/)
 - [Cranford](https://lingomap.net/en/town/cranford/)
+- [Doylestown](https://lingomap.net/en/town/doylestown/)
 - [East Brunswick](https://lingomap.net/en/town/east-brunswick/)
 - [Elizabeth](https://lingomap.net/en/town/elizabeth/)
 - [Elmwood Park](https://lingomap.net/en/town/elmwood-park/)
