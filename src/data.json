@@ -4545,5 +4545,54 @@
   "lang": [
    "pl"
   ]
+ },
+ {
+  "id": "zespol-piesni-i-tanca-galopka",
+  "k": "svc",
+  "n": "Zespół Pieśni i Tańca „Galopka”",
+  "s": [
+   "Polski zespół folklorystyczny: taniec ludowy, koncerty, festiwale, wyjazdy",
+   "Polish folk song and dance ensemble: folk dance, concerts, festivals, trips"
+  ],
+  "a": "St. Joseph's Parish, 7 Parker Ave",
+  "t": "Passaic",
+  "p": "",
+  "w": "",
+  "ig": "galopka_passaic",
+  "o": "próby w parafii St. Joseph · grupa zaawansowana: wtorki 19:30 · grupa początkująca: czwartki 19:30 · od stycznia 2027 nabór uzupełniający dla panów · pinezka orientacyjna",
+  "v": true,
+  "lat": 40.8611,
+  "lng": -74.1226,
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [],
+  "d": "",
+  "end": "",
+  "tm": "",
+  "wk": [
+   {
+    "day": 2,
+    "tm": "19:30",
+    "pl": "grupa zaawansowana",
+    "en": "advanced group"
+   },
+   {
+    "day": 4,
+    "tm": "19:30",
+    "pl": "grupa początkująca",
+    "en": "beginner group"
+   }
+  ],
+  "added": "2026-12-28",
+  "eng": false,
+  "st": "NJ",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  }
 ]
