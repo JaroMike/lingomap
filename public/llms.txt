@@ -23,6 +23,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Bal Karnawałowy „Karnawał Lata 80!” – Polska Szkoła im. św. Jadwigi Królowej, Ridgewood](https://lingomap.net/en/place/bal-karnawalowy-karnawal-lata-80-polska-szkola-im-sw-jadwigi-krolowej-ridgewood/): 2027-01-30 18:30–1:00, Ridgewood
 - [35. Finał WOŚP – Wisła Club, Garfield](https://lingomap.net/en/place/35-final-wosp-wisla-club-garfield/): 2027-01-31 13:00, Garfield
 - [Bal Walentynkowy – Polska Szkoła w Copiague (East Islip)](https://lingomap.net/en/place/bal-walentynkowy-polska-szkola-w-copiague-east-islip/): 2027-02-06 19:00–1:00, East Islip
+- [Bal Walentynkowy „Havana Nights” – Polska Szkoła w Manville](https://lingomap.net/en/place/bal-walentynkowy-havana-nights-polska-szkola-w-manville/): 2027-02-06 19:00–1:00, Manville
 
 ## Towns
 - [Bayonne](https://lingomap.net/en/town/bayonne/)
