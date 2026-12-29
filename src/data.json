@@ -4862,5 +4862,43 @@
   "lang": [
    "pl"
   ]
+ },
+ {
+  "id": "koncert-piotra-rubika-parafia-sw-stanislawa-kostki-brooklyn",
+  "k": "fest",
+  "n": "Koncert Piotra Rubika – parafia św. Stanisława Kostki, Brooklyn",
+  "s": [
+   "Koncert Piotra Rubika; bilety: dorośli $90, dzieci $55",
+   "Piotr Rubik concert; tickets: adults $90, children $55"
+  ],
+  "a": "St. Stanislaus Kostka, 607 Humboldt St (Greenpoint)",
+  "t": "Brooklyn",
+  "p": "(917) 690-3134",
+  "w": "",
+  "ig": "",
+  "o": "sobota 9.01.2027 · 19:00 · parafia świętego Stanisława Kostki w Nowym Jorku · organizator: Polska Szkoła Sobotnia (Brooklyn) · bilety: dorośli $90, dzieci $55 · tel. 917-690-3134 albo w szkole w piątek i sobotę w trakcie zajęć u Dyrektor Doroty Andraki · adres parafii do potwierdzenia · pinezka orientacyjna",
+  "v": true,
+  "lat": 40.7243,
+  "lng": -73.9433,
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [
+   "rubik-koncert-brooklyn-2027.jpg"
+  ],
+  "d": "2027-01-09",
+  "end": "2027-01-09",
+  "tm": "19:00",
+  "wk": [],
+  "added": "2026-12-28",
+  "eng": false,
+  "st": "NY",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  }
 ]
