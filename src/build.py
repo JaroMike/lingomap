@@ -204,7 +204,7 @@ for d in raw:
     places.append({"id": sl, "k": d["k"], "n": d["n"], "s": d["s"], "a": d["a"], "t": d["t"],
                    "p": d.get("p", ""), "w": d.get("w", ""), "ig": d.get("ig", ""), "o": d.get("o", ""), "v": bool(d["v"]),
                    "lat": round(d["y"], 5), "lng": round(d["x"], 5), "approx": approx,
-                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng")), "st": d.get("st", "NJ"), "sc": d.get("sc", []), "lic": d.get("lic", ""), "lang": d.get("lang", [])})
+                   "f": d.get("f", "") >= date.today().isoformat(), "fd": d.get("f", ""), "desc": d.get("desc", ""), "hrs": d.get("hrs", ""), "img": d.get("img", []), "d": d.get("d", ""), "end": d.get("end", ""), "tm": d.get("tm", ""), "wk": d.get("wk", []), "added": d.get("added", ""), "eng": bool(d.get("eng")), "st": d.get("st", "NJ"), "sc": d.get("sc", []), "lic": d.get("lic", ""), "zip": d.get("zip", ""), "lang": d.get("lang", [])})
 places.sort(key=lambda p: not p["f"])  # wyróżnione na górze list
 towns = sorted({p["t"] for p in places})
 json.dump(places, open("data.json", "w"), ensure_ascii=False, indent=1)
@@ -223,7 +223,7 @@ def where(p):
     a = p["a"].strip()
     base = re.sub(r"\(.*?\)", "", a).strip().rstrip(",").strip()
     if base.lower() == p["t"].lower(): return a
-    return f'{a}, {p["t"]}'
+    return f'{a}, {p["t"]}' + (f', {p["st"]} {p["zip"]}' if p.get("zip") else '')
 
 def slugify_path(s): return s
 
@@ -346,6 +346,7 @@ def json_ld_place(p, L):
     addr = {"@type": "PostalAddress", "addressLocality": p["t"], "addressRegion": p.get("st", "NJ"), "addressCountry": "US"}
     street = re.sub(r"\(.*?\)", "", p["a"]).strip()
     if street and street.lower() != p["t"].lower() and not is_priv(p): addr["streetAddress"] = street
+    if p.get("zip"): addr["postalCode"] = p["zip"]
     img = [SITE + "/zdjecia/" + i for i in p["img"]]
     if p["d"]:  # wydarzenie
         j = {"@context": "https://schema.org", "@type": "Event", "name": p["n"], "url": SITE + url_place(p, L),
@@ -707,7 +708,7 @@ for L in ("pl", "en"):
     for p in places:
         u = url_place(p, L)
         rows = [(t["category"], f'<a href="{url_cat(p["k"], L)}">{e(CAT[p["k"]][L])}</a>'),
-                (t["address"], (f'{e(p["a"])}' + ('' if where(p) == p["a"] else ', ') if not is_priv(p) else e(p["a"]) + ', ') + (f'<a href="{url_town(p["t"], L)}">{e(p["t"])}</a>' if where(p) != p["a"] or is_priv(p) else ''))]
+                (t["address"], (f'{e(p["a"])}' + ('' if where(p) == p["a"] else ', ') if not is_priv(p) else e(p["a"]) + ', ') + (f'<a href="{url_town(p["t"], L)}">{e(p["t"])}</a>' if where(p) != p["a"] or is_priv(p) else '') + (f', {p["st"]} {p["zip"]}' if p.get("zip") else ''))]
         if p["d"]:
             y, m, d = map(int, p["d"].split("-"))
             wd = f'{DN[L][date(y, m, d).weekday()]}, {d} {MN[L][m-1]} {y}' + (f' – {int(p["end"][8:10])} {MN[L][int(p["end"][5:7])-1]}' if p["end"] and p["end"] != p["d"] else "") + (f' · {e(p["tm"])}' if p["tm"] else "")
@@ -1084,7 +1085,9 @@ if os.path.isdir("social_img"): shutil.copytree("social_img", os.path.join(OUT, 
 if os.path.isdir("posts_img"): shutil.copytree("posts_img", os.path.join(OUT, "posts"), dirs_exist_ok=True)
 if os.path.isdir("market_img"): shutil.copytree("market_img", os.path.join(OUT, "market-img"), dirs_exist_ok=True)
 
-open(f"{OUT}/_redirects", "w").write("/nowa/ / 301\n/nowa/mapa/ /mapa/ 301\n")
+open(f"{OUT}/_redirects", "w").write("/nowa/ / 301\n/nowa/mapa/ /mapa/ 301\n"
+    "/miejsce/steel-associates-kancelaria-imigracyjna-steelniepeka/ /miejsce/steel-associates-a-professional-law-corporation/ 301\n"
+    "/en/place/steel-associates-kancelaria-imigracyjna-steelniepeka/ /en/place/steel-associates-a-professional-law-corporation/ 301\n")
 open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
      "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{lm}</lastmod></url>\n" for u, lm in sitemap) + "</urlset>\n")
