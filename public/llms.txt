@@ -21,6 +21,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Bal charytatywny – Akademia Młodej Polonii](https://lingomap.net/en/place/bal-charytatywny-akademia-mlodej-polonii/): 2027-01-30, Moonachie
 - [Bal Walentynkowy „Winter Wonderland” – Polska Szkoła im. św. Faustyny](https://lingomap.net/en/place/bal-walentynkowy-winter-wonderland-polska-szkola-im-sw-faustyny/): 2027-01-30 19:30, Howard Beach
 - [Bal Karnawałowy „Karnawał Lata 80!” – Polska Szkoła im. św. Jadwigi Królowej, Ridgewood](https://lingomap.net/en/place/bal-karnawalowy-karnawal-lata-80-polska-szkola-im-sw-jadwigi-krolowej-ridgewood/): 2027-01-30 18:30–1:00, Ridgewood
+- [35. Finał WOŚP – Wisła Club, Garfield](https://lingomap.net/en/place/35-final-wosp-wisla-club-garfield/): 2027-01-31 13:00, Garfield
 - [Bal Walentynkowy – Polska Szkoła w Copiague (East Islip)](https://lingomap.net/en/place/bal-walentynkowy-polska-szkola-w-copiague-east-islip/): 2027-02-06 19:00–1:00, East Islip
 
 ## Towns
@@ -154,7 +155,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [PSD im. św. Kazimierza Królewicza](https://lingomap.net/en/place/psd-im-sw-kazimierza-krolewicza/): Polish Saturday school, grades K–8, Newark (speaks Polish)
 - [Polska Szkoła im. Władysława Reymonta](https://lingomap.net/en/place/polska-szkola-im-wladyslawa-reymonta/): Polish Saturday school, Bayonne (speaks Polish)
 - [Polish Festival – Linden](https://lingomap.net/en/place/polish-festival-linden/): Family festival, kids activities (September), Linden (speaks Polish)
-- [35. Finał WOŚP – Garfield](https://lingomap.net/en/place/35-final-wosp-garfield/): Family charity event: 35th WOŚP finale, Jan 31, 2027 in Poland; local events usually the same weekend, Garfield (speaks Polish)
 - [Teofil Głębocki, Polish Lawyer's Office](https://lingomap.net/en/place/teofil-glebocki-polish-lawyer-s-office/): Attorney, Polish & US matters, Clifton (speaks Polish)
 - [Welt & Kuzemczak, LLC](https://lingomap.net/en/place/welt-kuzemczak-llc/): Law firm, real estate, Clifton (speaks Polish)
 - [Kiczek & Rachinsky, LLC](https://lingomap.net/en/place/kiczek-rachinsky-llc/): Law firm, estates, real estate, Bayonne (speaks Polish)
