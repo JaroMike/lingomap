@@ -19,6 +19,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Bal charytatywny – Akademia Młodej Polonii](https://lingomap.net/en/place/bal-charytatywny-akademia-mlodej-polonii/): 2027-01-30, Moonachie
 - [Bal Walentynkowy „Winter Wonderland” – Polska Szkoła im. św. Faustyny](https://lingomap.net/en/place/bal-walentynkowy-winter-wonderland-polska-szkola-im-sw-faustyny/): 2027-01-30 19:30, Howard Beach
 - [Bal Karnawałowy „Karnawał Lata 80!” – Polska Szkoła im. św. Jadwigi Królowej, Ridgewood](https://lingomap.net/en/place/bal-karnawalowy-karnawal-lata-80-polska-szkola-im-sw-jadwigi-krolowej-ridgewood/): 2027-01-30 18:30–1:00, Ridgewood
+- [Bal Walentynkowy – Polska Szkoła w Copiague (East Islip)](https://lingomap.net/en/place/bal-walentynkowy-polska-szkola-w-copiague-east-islip/): 2027-02-06 19:00–1:00, East Islip
 
 ## Towns
 - [Bayonne](https://lingomap.net/en/town/bayonne/)
@@ -30,6 +31,7 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Cranford](https://lingomap.net/en/town/cranford/)
 - [Doylestown](https://lingomap.net/en/town/doylestown/)
 - [East Brunswick](https://lingomap.net/en/town/east-brunswick/)
+- [East Islip](https://lingomap.net/en/town/east-islip/)
 - [Elizabeth](https://lingomap.net/en/town/elizabeth/)
 - [Elmwood Park](https://lingomap.net/en/town/elmwood-park/)
 - [Fair Lawn](https://lingomap.net/en/town/fair-lawn/)

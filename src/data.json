@@ -4824,5 +4824,43 @@
    "pl",
    "en"
   ]
+ },
+ {
+  "id": "bal-walentynkowy-polska-szkola-w-copiague-east-islip",
+  "k": "fest",
+  "n": "Bal Walentynkowy – Polska Szkoła w Copiague (East Islip)",
+  "s": [
+   "Bal walentynkowy komitetu rodzicielskiego polskiej szkoły: ciepły obiad, open bar, desery, loteria fantowa 50/50, DJ Danny; $150 od osoby",
+   "Polish school Valentine's ball: hot dinner, open bar, desserts, 50/50 raffle, DJ Danny; $150 per person"
+  ],
+  "a": "Carleton Hall, 103 Carleton Ave",
+  "t": "East Islip",
+  "p": "",
+  "w": "",
+  "ig": "",
+  "o": "sobota 6.02.2027 · 19:00–1:00 · organizator: Komitet Rodzicielski Polskiej Szkoły w Copiague · ciepły obiad, open bar, desery i przekąski, loteria fantowa 50/50 · gra DJ Danny · $150 od osoby · cały zysk z balu zostaje dla dzieci z polskiej szkoły · pinezka orientacyjna",
+  "v": true,
+  "lat": 40.732,
+  "lng": -73.186,
+  "approx": true,
+  "f": false,
+  "fd": "",
+  "desc": "",
+  "hrs": "",
+  "img": [
+   "bal-walentynkowy-copiague-2027.jpg"
+  ],
+  "d": "2027-02-06",
+  "end": "2027-02-06",
+  "tm": "19:00–1:00",
+  "wk": [],
+  "added": "2026-12-28",
+  "eng": false,
+  "st": "NY",
+  "sc": [],
+  "lic": "",
+  "lang": [
+   "pl"
+  ]
  }
 ]
