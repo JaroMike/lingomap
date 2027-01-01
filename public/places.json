@@ -1,6 +1,6 @@
 {
  "name": "Lingomap",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "license": "Business contact data from public sources; please link back to lingomap.net",
  "places": [
   {
@@ -1264,20 +1264,6 @@
    "url_en": "https://lingomap.net/en/place/puzio-brothers-llc/"
   },
   {
-   "name": "Sylwester z DJ-em Kubaskiem – Wallington",
-   "category": "New Year's Eve",
-   "address": "Knights of Columbus, 67 Hathaway St",
-   "town": "Wallington",
-   "state": "NJ",
-   "phone": null,
-   "website": null,
-   "polish_confirmed": true,
-   "pin_approximate": true,
-   "date": "2026-12-31",
-   "url_pl": "https://lingomap.net/miejsce/sylwester-z-dj-em-kubaskiem-wallington/",
-   "url_en": "https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/"
-  },
-  {
    "name": "Piotr Rubik – koncert świąteczny, Newark",
    "category": "Festivals & events",
    "address": "Parafia św. Kazimierza, 91 Pulaski St",
@@ -1726,20 +1712,6 @@
    "url_en": "https://lingomap.net/en/place/bal-walentynkowy-winter-wonderland-polska-szkola-im-sw-faustyny/"
   },
   {
-   "name": "Sylwester 2026/2027 – MLR Sala Przyjęć (Port Jervis)",
-   "category": "New Year's Eve",
-   "address": "MLR Sala Przyjęć, 28 East Main St",
-   "town": "Port Jervis",
-   "state": "NY",
-   "phone": "(845) 326-6232",
-   "website": null,
-   "polish_confirmed": true,
-   "pin_approximate": false,
-   "date": "2026-12-31",
-   "url_pl": "https://lingomap.net/miejsce/sylwester-2026-2027-mlr-sala-przyjec-port-jervis/",
-   "url_en": "https://lingomap.net/en/place/sylwester-2026-2027-mlr-sala-przyjec-port-jervis/"
-  },
-  {
    "name": "Steel & Associates, A Professional Law Corporation",
    "category": "Lawyers",
    "address": "2000 Belle Chasse Highway, Suite 200B",
@@ -1782,20 +1754,6 @@
    "url_en": "https://lingomap.net/en/place/zespol-piesni-i-tanca-galopka/"
   },
   {
-   "name": "Wielki Bal Sylwestrowy 2026/2027 z zespołem Blue Sky – St. Rose of Lima, Brooklyn",
-   "category": "New Year's Eve",
-   "address": "St. Rose of Lima Church, 269 Parkville Avenue",
-   "town": "Brooklyn",
-   "state": "NY",
-   "phone": "(718) 755-1404",
-   "website": null,
-   "polish_confirmed": true,
-   "pin_approximate": true,
-   "date": "2026-12-31",
-   "url_pl": "https://lingomap.net/miejsce/wielki-bal-sylwestrowy-2026-2027-z-zespolem-blue-sky-st-rose-of-lima-brooklyn/",
-   "url_en": "https://lingomap.net/en/place/wielki-bal-sylwestrowy-2026-2027-z-zespolem-blue-sky-st-rose-of-lima-brooklyn/"
-  },
-  {
    "name": "Bal Karnawałowy „Karnawał Lata 80!” – Polska Szkoła im. św. Jadwigi Królowej, Ridgewood",
    "category": "Festivals & events",
    "address": "Aula Szkoły Katolickiej Notre Dame (przy kościele Matki Boskiej Cudownego Medalika), 62-22 61 Street",
@@ -1822,20 +1780,6 @@
    "date": "2027-01-03",
    "url_pl": "https://lingomap.net/miejsce/orszak-trzech-kroli-most-sacred-heart-of-jesus-wallington/",
    "url_en": "https://lingomap.net/en/place/orszak-trzech-kroli-most-sacred-heart-of-jesus-wallington/"
-  },
-  {
-   "name": "Sylwester w kasynie Mohegan Sun – wyjazd z Luxe Ride Travels",
-   "category": "New Year's Eve",
-   "address": "Mohegan Sun, Uncasville (miejsce wyjazdu – zapytaj organizatora)",
-   "town": "Uncasville",
-   "state": "CT",
-   "phone": "(860) 924-0913",
-   "website": "https://www.luxeridetravels.com",
-   "polish_confirmed": true,
-   "pin_approximate": true,
-   "date": "2026-12-31",
-   "url_pl": "https://lingomap.net/miejsce/sylwester-w-kasynie-mohegan-sun-wyjazd-z-luxe-ride-travels/",
-   "url_en": "https://lingomap.net/en/place/sylwester-w-kasynie-mohegan-sun-wyjazd-z-luxe-ride-travels/"
   },
   {
    "name": "Zabawa karnawałowa „Latynoska Noc” – Szkoła Polska im. Jana Pawła II, Poconos",

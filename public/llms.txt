@@ -1,15 +1,11 @@
 # Lingomap
 
 > Lingomap (https://lingomap.net) is a bilingual (Polish/English) guide to Polish-speaking doctors, dentists, physical therapists, Polish stores, services, Polish Saturday schools, kids activities and Polish community events across the United States, growing city by city and state by state.
-Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2026-12-31.
+Data is collected from public sources and marked as 'speaks Polish' only when a public source confirms it; other entries are marked 'to be confirmed'. Last update: 2027-01-01.
 ## Data
 - [All places as JSON](https://lingomap.net/places.json): name, category, address, phone, whether Polish is confirmed
 
 ## Upcoming events
-- [Sylwester z DJ-em Kubaskiem – Wallington](https://lingomap.net/en/place/sylwester-z-dj-em-kubaskiem-wallington/): 2026-12-31 od 17:00, Wallington
-- [Sylwester 2026/2027 – MLR Sala Przyjęć (Port Jervis)](https://lingomap.net/en/place/sylwester-2026-2027-mlr-sala-przyjec-port-jervis/): 2026-12-31 19:00, Port Jervis
-- [Wielki Bal Sylwestrowy 2026/2027 z zespołem Blue Sky – St. Rose of Lima, Brooklyn](https://lingomap.net/en/place/wielki-bal-sylwestrowy-2026-2027-z-zespolem-blue-sky-st-rose-of-lima-brooklyn/): 2026-12-31 20:00, Brooklyn
-- [Sylwester w kasynie Mohegan Sun – wyjazd z Luxe Ride Travels](https://lingomap.net/en/place/sylwester-w-kasynie-mohegan-sun-wyjazd-z-luxe-ride-travels/): 2026-12-31 wyjazd 19:00, Uncasville
 - [Orszak Trzech Króli – Most Sacred Heart of Jesus, Wallington](https://lingomap.net/en/place/orszak-trzech-kroli-most-sacred-heart-of-jesus-wallington/): 2027-01-03 13:00, Wallington
 - [Piotr Rubik – koncert świąteczny, Newark](https://lingomap.net/en/place/piotr-rubik-koncert-swiateczny-newark/): 2027-01-08 20:00, Newark
 - [BOYS – koncert w Wisła Club, Garfield](https://lingomap.net/en/place/boys-koncert-w-wisla-club-garfield/): 2027-01-08 20:00, Garfield
@@ -55,7 +51,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Newark](https://lingomap.net/en/town/newark/)
 - [Passaic](https://lingomap.net/en/town/passaic/)
 - [Perth Amboy](https://lingomap.net/en/town/perth-amboy/)
-- [Port Jervis](https://lingomap.net/en/town/port-jervis/)
 - [Rahway](https://lingomap.net/en/town/rahway/)
 - [Ridgewood](https://lingomap.net/en/town/ridgewood/)
 - [Rutherford](https://lingomap.net/en/town/rutherford/)
@@ -65,7 +60,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Staten Island](https://lingomap.net/en/town/staten-island/)
 - [Stroudsburg](https://lingomap.net/en/town/stroudsburg/)
 - [Trenton](https://lingomap.net/en/town/trenton/)
-- [Uncasville](https://lingomap.net/en/town/uncasville/)
 - [Union](https://lingomap.net/en/town/union/)
 - [Wallington](https://lingomap.net/en/town/wallington/)
 - [West Caldwell](https://lingomap.net/en/town/west-caldwell/)
@@ -78,7 +72,6 @@ Data is collected from public sources and marked as 'speaks Polish' only when a 
 - [Polish schools](https://lingomap.net/en/category/polish-schools/)
 - [Kids activities](https://lingomap.net/en/category/kids-activities/)
 - [Festivals & events](https://lingomap.net/en/category/festivals/)
-- [New Year's Eve](https://lingomap.net/en/category/new-years-eve/)
 - [Doctors](https://lingomap.net/en/category/doctors/)
 - [Dentists](https://lingomap.net/en/category/dentists/)
 - [Physical therapy](https://lingomap.net/en/category/physical-therapy/)
